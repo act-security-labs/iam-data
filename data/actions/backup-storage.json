@@ -7,6 +7,22 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "deletechunk": {
+    "name": "DeleteChunk",
+    "description": "Grants permission to delete a chunk from a backup job",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deleteobject": {
+    "name": "DeleteObject",
+    "description": "Grants permission to delete an object from a backup job",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "deleteobjects": {
     "name": "DeleteObjects",
     "description": "Grants permission to delete objects",
@@ -39,6 +55,14 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "getchunks": {
+    "name": "GetChunks",
+    "description": "Grants permission to get multiple chunks of data from a recovery point for a restore job",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "getincrementalbasebackup": {
     "name": "GetIncrementalBaseBackup",
     "description": "Grants permission to get incremental base backup",
@@ -58,6 +82,22 @@
   "listchunks": {
     "name": "ListChunks",
     "description": "Grants permission to list data from a recovery point for a restore job",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listinprocesschunks": {
+    "name": "ListInProcessChunks",
+    "description": "Grants permission to list the chunks uploaded so far for an in-progress backup job",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listinprocessobjects": {
+    "name": "ListInProcessObjects",
+    "description": "Grants permission to list the objects uploaded so far for an in-progress backup job",
     "accessLevel": "Write",
     "resourceTypes": [],
     "conditionKeys": [],
@@ -90,6 +130,14 @@
   "putchunk": {
     "name": "PutChunk",
     "description": "Grants permission to upload data to an AWS Backup-managed recovery point for a backup job",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "putchunks": {
+    "name": "PutChunks",
+    "description": "Grants permission to upload multiple chunks of data to an AWS Backup-managed recovery point for a backup job",
     "accessLevel": "Write",
     "resourceTypes": [],
     "conditionKeys": [],
