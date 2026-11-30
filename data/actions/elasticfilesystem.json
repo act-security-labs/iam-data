@@ -28,7 +28,8 @@
     ],
     "conditionKeys": [
       "elasticfilesystem:AccessPointArn",
-      "elasticfilesystem:AccessedViaMountTarget"
+      "elasticfilesystem:AccessedViaMountTarget",
+      "elasticfilesystem:AccessedViaRegionalEndpoint"
     ],
     "dependentActions": []
   },
@@ -46,7 +47,8 @@
     ],
     "conditionKeys": [
       "elasticfilesystem:AccessPointArn",
-      "elasticfilesystem:AccessedViaMountTarget"
+      "elasticfilesystem:AccessedViaMountTarget",
+      "elasticfilesystem:AccessedViaRegionalEndpoint"
     ],
     "dependentActions": []
   },
@@ -64,7 +66,8 @@
     ],
     "conditionKeys": [
       "elasticfilesystem:AccessPointArn",
-      "elasticfilesystem:AccessedViaMountTarget"
+      "elasticfilesystem:AccessedViaMountTarget",
+      "elasticfilesystem:AccessedViaRegionalEndpoint"
     ],
     "dependentActions": []
   },

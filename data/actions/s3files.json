@@ -12,7 +12,9 @@
       }
     ],
     "conditionKeys": [
-      "s3files:AccessPointArn"
+      "s3files:AccessPointArn",
+      "s3files:AccessedViaMountTarget",
+      "s3files:AccessedViaRegionalEndpoint"
     ],
     "dependentActions": []
   },
@@ -29,7 +31,9 @@
       }
     ],
     "conditionKeys": [
-      "s3files:AccessPointArn"
+      "s3files:AccessPointArn",
+      "s3files:AccessedViaMountTarget",
+      "s3files:AccessedViaRegionalEndpoint"
     ],
     "dependentActions": []
   },
@@ -46,7 +50,9 @@
       }
     ],
     "conditionKeys": [
-      "s3files:AccessPointArn"
+      "s3files:AccessPointArn",
+      "s3files:AccessedViaMountTarget",
+      "s3files:AccessedViaRegionalEndpoint"
     ],
     "dependentActions": []
   },
