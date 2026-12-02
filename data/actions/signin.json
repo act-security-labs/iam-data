@@ -162,8 +162,7 @@
       }
     ],
     "conditionKeys": [
-      "signin:MaxSigninSessionDuration",
-      "signin:PutSignInDurationBlock"
+      "signin:MaxSigninSessionDuration"
     ],
     "dependentActions": []
   },

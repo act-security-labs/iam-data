@@ -7,9 +7,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -24,9 +22,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -41,9 +37,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -58,9 +52,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -75,9 +67,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -92,9 +82,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -109,9 +97,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -126,9 +112,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -143,9 +127,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -160,9 +142,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -177,9 +157,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -194,9 +172,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -211,9 +187,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -228,9 +202,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -264,9 +236,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -281,9 +251,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -298,9 +266,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -315,9 +281,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -332,9 +296,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -349,9 +311,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -366,9 +326,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -383,9 +341,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -408,9 +364,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -425,9 +379,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -442,9 +394,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -459,9 +409,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -476,9 +424,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -501,9 +447,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -518,9 +462,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -535,9 +477,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -552,9 +492,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -569,9 +507,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -586,9 +522,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -603,9 +537,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -620,9 +552,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -637,9 +567,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -654,9 +582,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -671,9 +597,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -688,9 +612,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -705,9 +627,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -722,9 +642,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -739,9 +657,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -756,9 +672,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -773,9 +687,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -790,9 +702,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -807,9 +717,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -824,9 +732,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -841,9 +747,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -858,9 +762,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -875,9 +777,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -892,9 +792,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -909,9 +807,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -926,9 +822,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -943,9 +837,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -960,9 +852,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -977,9 +867,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -994,9 +882,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -1011,9 +897,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -1028,9 +912,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -1061,9 +943,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -1078,9 +958,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -1095,9 +973,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -1120,9 +996,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -1137,9 +1011,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -1154,9 +1026,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -1171,9 +1041,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -1188,9 +1056,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -1205,9 +1071,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -1222,9 +1086,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -1239,9 +1101,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -1256,9 +1116,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -1273,9 +1131,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -1298,9 +1154,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -1315,9 +1169,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -1332,9 +1184,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -1349,9 +1199,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -1366,9 +1214,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -1383,15 +1229,14 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:RequestTag/${TagKey}",
-          "aws:ResourceTag/${TagKey}",
-          "aws:TagKeys"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
-    "conditionKeys": [],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
     "dependentActions": []
   },
   "untagresource": {
@@ -1402,14 +1247,13 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}",
-          "aws:TagKeys"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
-    "conditionKeys": [],
+    "conditionKeys": [
+      "aws:TagKeys"
+    ],
     "dependentActions": []
   },
   "updatecomment": {
@@ -1420,9 +1264,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -1437,9 +1279,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -1454,9 +1294,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -1471,9 +1309,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -1488,9 +1324,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -1505,9 +1339,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -1522,9 +1354,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -1539,9 +1369,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -1556,9 +1384,7 @@
       {
         "name": "environment",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],

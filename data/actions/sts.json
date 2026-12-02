@@ -398,7 +398,8 @@
       "sts:IdentityTokenAudience",
       "sts:IdentityTokenScope",
       "sts:SigningAlgorithm",
-      "sts:SubjectMode"
+      "sts:SubjectMode",
+      "sts:TokenType"
     ],
     "dependentActions": []
   }

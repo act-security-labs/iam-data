@@ -248,7 +248,9 @@
         "dependentActions": []
       }
     ],
-    "conditionKeys": [],
+    "conditionKeys": [
+      "iam:RequestSigninSessionDuration"
+    ],
     "dependentActions": []
   },
   "createopenidconnectprovider": {
@@ -324,6 +326,7 @@
       "aws:RequestTag/${TagKey}",
       "aws:TagKeys",
       "iam:PermissionsBoundary",
+      "iam:RequestSigninSessionDuration",
       "iam:RoleTemplateARN"
     ],
     "dependentActions": []
@@ -2553,7 +2556,9 @@
         "dependentActions": []
       }
     ],
-    "conditionKeys": [],
+    "conditionKeys": [
+      "iam:RequestSigninSessionDuration"
+    ],
     "dependentActions": []
   },
   "updateopenidconnectprovider": {
@@ -2605,7 +2610,8 @@
       }
     ],
     "conditionKeys": [
-      "iam:PermissionsBoundary"
+      "iam:PermissionsBoundary",
+      "iam:RequestSigninSessionDuration"
     ],
     "dependentActions": []
   },

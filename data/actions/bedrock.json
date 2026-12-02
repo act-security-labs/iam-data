@@ -2964,7 +2964,8 @@
       "bedrock:ModelArn",
       "bedrock:ProjectArn",
       "bedrock:PromptRouterArn",
-      "bedrock:ServiceTier"
+      "bedrock:ServiceTier",
+      "bedrock:SmartRouterArn"
     ],
     "dependentActions": []
   },
@@ -3046,7 +3047,8 @@
       "bedrock:ModelArn",
       "bedrock:ProjectArn",
       "bedrock:PromptRouterArn",
-      "bedrock:ServiceTier"
+      "bedrock:ServiceTier",
+      "bedrock:SmartRouterArn"
     ],
     "dependentActions": []
   },
