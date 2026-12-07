@@ -108,6 +108,14 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "completeuserassociation": {
+    "name": "CompleteUserAssociation",
+    "description": "Grants permission to complete the caller's per-user association connection",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "createaccessprofile": {
     "name": "CreateAccessProfile",
     "description": "Grants permission to create an access profile",
@@ -396,6 +404,14 @@
         "dependentActions": []
       }
     ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deleteuserassociation": {
+    "name": "DeleteUserAssociation",
+    "description": "Grants permission to delete the caller's per-user association connection",
+    "accessLevel": "Write",
+    "resourceTypes": [],
     "conditionKeys": [],
     "dependentActions": []
   },
@@ -835,6 +851,14 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "getuserassociation": {
+    "name": "GetUserAssociation",
+    "description": "Grants permission to get the caller's per-user association connection",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "initiatechatforcase": {
     "name": "InitiateChatForCase",
     "description": "Grants permission to initiate a chat for a case",
@@ -847,6 +871,22 @@
         "dependentActions": []
       }
     ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "initiateserviceregistration": {
+    "name": "InitiateServiceRegistration",
+    "description": "Grants permission to initiate the OAuth registration flow for a third-party service",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "initiateuserassociation": {
+    "name": "InitiateUserAssociation",
+    "description": "Grants permission to initiate the caller's per-user association connection",
+    "accessLevel": "Write",
+    "resourceTypes": [],
     "conditionKeys": [],
     "dependentActions": []
   },
@@ -1274,6 +1314,14 @@
         "dependentActions": []
       }
     ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listuserassociations": {
+    "name": "ListUserAssociations",
+    "description": "Grants permission to list the caller's per-user association connections",
+    "accessLevel": "List",
+    "resourceTypes": [],
     "conditionKeys": [],
     "dependentActions": []
   },
@@ -1735,6 +1783,14 @@
         "dependentActions": []
       }
     ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updateuserassociation": {
+    "name": "UpdateUserAssociation",
+    "description": "Grants permission to update the caller's per-user association connection",
+    "accessLevel": "Write",
+    "resourceTypes": [],
     "conditionKeys": [],
     "dependentActions": []
   },

@@ -1,0 +1,30 @@
+{
+  "appliance": {
+    "key": "Appliance",
+    "arn": "arn:${Partition}:backup-external:${Region}:${Account}:appliance:${ApplianceId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  },
+  "appliancenode": {
+    "key": "ApplianceNode",
+    "arn": "arn:${Partition}:backup-external:${Region}:${Account}:appliance-node:${ApplianceNodeId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  },
+  "resourceprovider": {
+    "key": "ResourceProvider",
+    "arn": "arn:${Partition}:backup-external:${Region}:${Account}:resource-provider:${ResourceProviderId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  },
+  "resourcetarget": {
+    "key": "ResourceTarget",
+    "arn": "arn:${Partition}:backup-external:${Region}:${Account}:resource-target:${ResourceTargetId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  }
+}

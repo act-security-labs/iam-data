@@ -76,5 +76,19 @@
     "conditionKeys": [
       "aws:ResourceTag/${TagKey}"
     ]
+  },
+  "sse-connect": {
+    "key": "sse-connect",
+    "arn": "arn:${Partition}:networkmanager::${Account}:sse-connect/${ResourceId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  },
+  "sse-connect-tgw-attachment": {
+    "key": "sse-connect-tgw-attachment",
+    "arn": "arn:${Partition}:networkmanager::${Account}:sse-connect-tgw-attachment/${ResourceId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
   }
 }

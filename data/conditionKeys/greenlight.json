@@ -1,0 +1,12 @@
+{
+  "greenlight:simulationeventsourcebucket": {
+    "key": "greenlight:SimulationEventSourceBucket",
+    "description": "Filters access by the name of the Amazon S3 bucket that SimulatePolicies reads its events from, when the events are an S3 object",
+    "type": "String"
+  },
+  "greenlight:simulationresultsbucket": {
+    "key": "greenlight:SimulationResultsBucket",
+    "description": "Filters access by the name of the Amazon S3 bucket that SimulatePolicies writes its results to",
+    "type": "String"
+  }
+}

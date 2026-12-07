@@ -24,6 +24,11 @@
     "description": "Filters access by whether the file system is accessed via mount targets",
     "type": "Bool"
   },
+  "elasticfilesystem:accessedviaregionalendpoint": {
+    "key": "elasticfilesystem:AccessedViaRegionalEndpoint",
+    "description": "Filters access by whether the file system is accessed via an endpoint",
+    "type": "Bool"
+  },
   "elasticfilesystem:createaction": {
     "key": "elasticfilesystem:CreateAction",
     "description": "Filters access by the name of a resource-creating API action",

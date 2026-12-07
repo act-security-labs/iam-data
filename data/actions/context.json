@@ -1,0 +1,1059 @@
+{
+  "allowvendedlogdeliveryforresource": {
+    "name": "AllowVendedLogDeliveryForResource",
+    "description": "Grants permission to configure vended log delivery for an agent context",
+    "accessLevel": "Permissions management, Write",
+    "resourceTypes": [
+      {
+        "name": "agent-context",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deleteevaluation": {
+    "name": "DeleteEvaluation",
+    "description": "Grants permission to delete an evaluation",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "evaluation",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getagentcontextdata": {
+    "name": "GetAgentContextData",
+    "description": "Grants permission to retrieve an overview of the data in an agent context",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "agent-context",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getagentcontextgraph": {
+    "name": "GetAgentContextGraph",
+    "description": "Grants permission to retrieve the top nodes of an agent context and the edges between them",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "agent-context",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getagentcontextstatistics": {
+    "name": "GetAgentContextStatistics",
+    "description": "Grants permission to retrieve the node, edge, and curation proposal counts of an agent context, its ingestion counts, and the backfill status of its connections",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "agent-context",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getagentcontexttracestatistics": {
+    "name": "GetAgentContextTraceStatistics",
+    "description": "Grants permission to retrieve the trace analysis statistics of an agent context",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "agent-context",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getevaluation": {
+    "name": "GetEvaluation",
+    "description": "Grants permission to retrieve an evaluation",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "evaluation",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getsampleagentcontextjob": {
+    "name": "GetSampleAgentContextJob",
+    "description": "Grants permission to retrieve the sample agent context job in your account",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "ingestagentcontext": {
+    "name": "IngestAgentContext",
+    "description": "Grants permission to deliver ingestion payloads to the agent contexts subscribed to a data source",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "agent-context",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "context:SourceArn"
+    ],
+    "dependentActions": []
+  },
+  "listevaluations": {
+    "name": "ListEvaluations",
+    "description": "Grants permission to list the evaluations of an agent context",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "agent-context",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "passconnection": {
+    "name": "PassConnection",
+    "description": "Grants permission to link a connection to an agent context",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "connection",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
+    "dependentActions": []
+  },
+  "startevaluation": {
+    "name": "StartEvaluation",
+    "description": "Grants permission to start an evaluation of an agent context",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "agent-context",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "startsampleagentcontextjob": {
+    "name": "StartSampleAgentContextJob",
+    "description": "Grants permission to start a job that fills your sample agent context with sample data",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updateontology": {
+    "name": "UpdateOntology",
+    "description": "Grants permission to update an ontology",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "ontology",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "acceptcurationproposal": {
+    "name": "AcceptCurationProposal",
+    "description": "Grants permission to accept a curation proposal",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "agent-context",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "agenticretrieve": {
+    "name": "AgenticRetrieve",
+    "description": "Grants permission to retrieve ranked context from an agent context for a natural-language question",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "agent-context",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "agenticretrievestream": {
+    "name": "AgenticRetrieveStream",
+    "description": "Grants permission to stream an answer to a natural language question from an agent context",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "agent-context",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "associatecurationpolicy": {
+    "name": "AssociateCurationPolicy",
+    "description": "Grants permission to associate a curation policy with an agent context",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "agent-context",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "curation-policy",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "cancelontologyinduction": {
+    "name": "CancelOntologyInduction",
+    "description": "Grants permission to cancel an ontology induction",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "ontology-induction",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "canceltask": {
+    "name": "CancelTask",
+    "description": "Grants permission to cancel a task",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "task",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "createagentcontext": {
+    "name": "CreateAgentContext",
+    "description": "Grants permission to create an agent context",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "agent-context",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
+    "dependentActions": []
+  },
+  "createchangeset": {
+    "name": "CreateChangeSet",
+    "description": "Grants permission to create a change set for an agent context",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "agent-context",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "createconnection": {
+    "name": "CreateConnection",
+    "description": "Grants permission to create a connection to a data source",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "connection",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
+    "dependentActions": []
+  },
+  "createcurationpolicy": {
+    "name": "CreateCurationPolicy",
+    "description": "Grants permission to create a curation policy",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "curation-policy",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
+    "dependentActions": []
+  },
+  "createcurationpolicyversion": {
+    "name": "CreateCurationPolicyVersion",
+    "description": "Grants permission to create a version of a curation policy",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "curation-policy",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "createontology": {
+    "name": "CreateOntology",
+    "description": "Grants permission to create an ontology",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "ontology",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
+    "dependentActions": []
+  },
+  "deleteagentcontext": {
+    "name": "DeleteAgentContext",
+    "description": "Grants permission to delete an agent context",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "agent-context",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deleteconnection": {
+    "name": "DeleteConnection",
+    "description": "Grants permission to delete a connection",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "connection",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deletecurationpolicy": {
+    "name": "DeleteCurationPolicy",
+    "description": "Grants permission to delete a curation policy",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "curation-policy",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deleteontology": {
+    "name": "DeleteOntology",
+    "description": "Grants permission to delete an ontology",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "ontology",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deleteontologyinduction": {
+    "name": "DeleteOntologyInduction",
+    "description": "Grants permission to delete an ontology induction",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "ontology-induction",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deleteresourcepolicy": {
+    "name": "DeleteResourcePolicy",
+    "description": "Grants permission to delete the resource-based policy of an agent context",
+    "accessLevel": "Permissions management, Write",
+    "resourceTypes": [
+      {
+        "name": "agent-context",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "disassociatecurationpolicy": {
+    "name": "DisassociateCurationPolicy",
+    "description": "Grants permission to remove a curation policy from an agent context",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "agent-context",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "curation-policy",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "executesql": {
+    "name": "ExecuteSql",
+    "description": "Grants permission to run a SQL query over the data in an agent context",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "agent-context",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getagentcontext": {
+    "name": "GetAgentContext",
+    "description": "Grants permission to retrieve the configuration and status of an agent context",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "agent-context",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getchangeset": {
+    "name": "GetChangeSet",
+    "description": "Grants permission to retrieve a change set",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "agent-context",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getconnection": {
+    "name": "GetConnection",
+    "description": "Grants permission to retrieve the configuration and status of a connection",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "connection",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getcurationpolicy": {
+    "name": "GetCurationPolicy",
+    "description": "Grants permission to retrieve a curation policy",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "curation-policy",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getcurationproposal": {
+    "name": "GetCurationProposal",
+    "description": "Grants permission to retrieve a curation proposal",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "agent-context",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getontology": {
+    "name": "GetOntology",
+    "description": "Grants permission to retrieve an ontology",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "ontology",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getontologyinduction": {
+    "name": "GetOntologyInduction",
+    "description": "Grants permission to retrieve an ontology induction",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "ontology-induction",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getresourcepolicy": {
+    "name": "GetResourcePolicy",
+    "description": "Grants permission to retrieve the resource-based policy of an agent context",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "agent-context",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "gettask": {
+    "name": "GetTask",
+    "description": "Grants permission to retrieve a task",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "task",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listagentcontexts": {
+    "name": "ListAgentContexts",
+    "description": "Grants permission to list the agent contexts in your account",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listchangesetoperations": {
+    "name": "ListChangeSetOperations",
+    "description": "Grants permission to list the operations in a change set of an agent context",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "agent-context",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listchangesets": {
+    "name": "ListChangeSets",
+    "description": "Grants permission to list the change sets of an agent context",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "agent-context",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listconnections": {
+    "name": "ListConnections",
+    "description": "Grants permission to list the connections in your account",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listcurationpolicies": {
+    "name": "ListCurationPolicies",
+    "description": "Grants permission to list the curation policies in your account, or the ones associated with an agent context",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "agent-context",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listcurationproposals": {
+    "name": "ListCurationProposals",
+    "description": "Grants permission to list the curation proposals of an agent context",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "agent-context",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listontologies": {
+    "name": "ListOntologies",
+    "description": "Grants permission to list the ontologies in your account",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listontologyinductions": {
+    "name": "ListOntologyInductions",
+    "description": "Grants permission to list the ontology inductions in your account",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listtagsforresource": {
+    "name": "ListTagsForResource",
+    "description": "Grants permission to list the tags of an AWS Context resource",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "agent-context",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "connection",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "curation-policy",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "ontology",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "ontology-induction",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listtasks": {
+    "name": "ListTasks",
+    "description": "Grants permission to list the tasks of an agent context",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "agent-context",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "putresourcepolicy": {
+    "name": "PutResourcePolicy",
+    "description": "Grants permission to attach a resource-based policy to an agent context",
+    "accessLevel": "Permissions management, Write",
+    "resourceTypes": [
+      {
+        "name": "agent-context",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "puttrace": {
+    "name": "PutTrace",
+    "description": "Grants permission to submit an agent trace as feedback to AWS Context",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "agent-context",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "rejectcurationproposal": {
+    "name": "RejectCurationProposal",
+    "description": "Grants permission to reject a curation proposal",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "agent-context",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "searchagentcontext": {
+    "name": "SearchAgentContext",
+    "description": "Grants permission to search an agent context",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "agent-context",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "startontologyinduction": {
+    "name": "StartOntologyInduction",
+    "description": "Grants permission to start an ontology induction, which creates an ontology",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "ontology-induction",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
+    "dependentActions": []
+  },
+  "starttask": {
+    "name": "StartTask",
+    "description": "Grants permission to start a task on an agent context",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "agent-context",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "tagresource": {
+    "name": "TagResource",
+    "description": "Grants permission to add tags to an AWS Context resource",
+    "accessLevel": "Tagging, Write",
+    "resourceTypes": [
+      {
+        "name": "agent-context",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "connection",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "curation-policy",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "ontology",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "ontology-induction",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
+    "dependentActions": []
+  },
+  "traverseagentcontext": {
+    "name": "TraverseAgentContext",
+    "description": "Grants permission to traverse an agent context",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "agent-context",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "untagresource": {
+    "name": "UntagResource",
+    "description": "Grants permission to remove tags from an AWS Context resource",
+    "accessLevel": "Tagging, Write",
+    "resourceTypes": [
+      {
+        "name": "agent-context",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "connection",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "curation-policy",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "ontology",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "ontology-induction",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:TagKeys"
+    ],
+    "dependentActions": []
+  },
+  "updateagentcontext": {
+    "name": "UpdateAgentContext",
+    "description": "Grants permission to update the configuration of an agent context",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "agent-context",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updatechangeset": {
+    "name": "UpdateChangeSet",
+    "description": "Grants permission to update a change set of an agent context",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "agent-context",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updateconnection": {
+    "name": "UpdateConnection",
+    "description": "Grants permission to update the configuration of a connection",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "connection",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updatecurationpolicy": {
+    "name": "UpdateCurationPolicy",
+    "description": "Grants permission to update a curation policy",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "curation-policy",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  }
+}

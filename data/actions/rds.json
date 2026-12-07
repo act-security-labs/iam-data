@@ -1,4 +1,12 @@
 {
+  "addtagstodatagroup": {
+    "name": "AddTagsToDataGroup",
+    "description": "Grants permission to add tags to a data group",
+    "accessLevel": "Tagging, Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "copycustomdbengineversion": {
     "name": "CopyCustomDBEngineVersion",
     "description": "Grants permission to copy a custom engine version",
@@ -6,6 +14,21 @@
     "resourceTypes": [
       {
         "name": "cev",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "createdbclustergroupautomatedbackup": {
+    "name": "CreateDBClusterGroupAutomatedBackup",
+    "description": "Grants permission to create the automated backup of a DB cluster group when the DB cluster group is created or restored",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "cluster-group-auto-backup",
         "required": true,
         "conditionKeys": [],
         "dependentActions": []
@@ -133,6 +156,35 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "removetagsfromdatagroup": {
+    "name": "RemoveTagsFromDataGroup",
+    "description": "Grants permission to remove tags from a data group",
+    "accessLevel": "Tagging, Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "adddbclustertodbclustergroup": {
+    "name": "AddDBClusterToDBClusterGroup",
+    "description": "Grants permission to add an Aurora DB cluster to a DB cluster group",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "cluster",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "cluster-group",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "addroletodbcluster": {
     "name": "AddRoleToDBCluster",
     "description": "Grants permission to associate an Identity and Access Management (IAM) role from an Aurora DB cluster",
@@ -190,6 +242,12 @@
         "dependentActions": []
       },
       {
+        "name": "branch",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "cev",
         "required": false,
         "conditionKeys": [],
@@ -214,6 +272,24 @@
         "dependentActions": []
       },
       {
+        "name": "cluster-group",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "cluster-group-auto-backup",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "cluster-group-snapshot",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "cluster-pg",
         "required": false,
         "conditionKeys": [],
@@ -221,6 +297,12 @@
       },
       {
         "name": "cluster-snapshot",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "data-group",
         "required": false,
         "conditionKeys": [],
         "dependentActions": []
@@ -568,6 +650,31 @@
     ],
     "dependentActions": []
   },
+  "createbranch": {
+    "name": "CreateBranch",
+    "description": "Grants permission to create an Aurora branch from a DB cluster or from another branch",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "branch",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "cluster",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys",
+      "rds:req-tag/${TagKey}"
+    ],
+    "dependentActions": []
+  },
   "createcustomdbengineversion": {
     "name": "CreateCustomDBEngineVersion",
     "description": "Grants permission to create a custom engine version",
@@ -685,6 +792,52 @@
       "aws:RequestTag/${TagKey}",
       "aws:TagKeys",
       "rds:EndpointType",
+      "rds:req-tag/${TagKey}"
+    ],
+    "dependentActions": []
+  },
+  "createdbclustergroup": {
+    "name": "CreateDBClusterGroup",
+    "description": "Grants permission to create a DB cluster group",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "cluster-group",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys",
+      "rds:BackupRetentionPeriod",
+      "rds:DeletionProtection",
+      "rds:req-tag/${TagKey}"
+    ],
+    "dependentActions": []
+  },
+  "createdbclustergroupsnapshot": {
+    "name": "CreateDBClusterGroupSnapshot",
+    "description": "Grants permission to create a snapshot of a DB cluster group",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "cluster-group",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "cluster-group-snapshot",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys",
       "rds:req-tag/${TagKey}"
     ],
     "dependentActions": []
@@ -985,6 +1138,25 @@
     ],
     "dependentActions": []
   },
+  "createdatagroup": {
+    "name": "CreateDataGroup",
+    "description": "Grants permission to create a data group in a DB cluster",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "cluster",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys",
+      "rds:req-tag/${TagKey}"
+    ],
+    "dependentActions": []
+  },
   "createeventsubscription": {
     "name": "CreateEventSubscription",
     "description": "Grants permission to create an RDS event notification subscription",
@@ -1123,6 +1295,27 @@
     ],
     "dependentActions": []
   },
+  "deletebranch": {
+    "name": "DeleteBranch",
+    "description": "Grants permission to delete an Aurora branch",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "branch",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "cluster",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "deletecustomdbengineversion": {
     "name": "DeleteCustomDBEngineVersion",
     "description": "Grants permission to delete an existing custom engine version",
@@ -1181,6 +1374,51 @@
     "resourceTypes": [
       {
         "name": "cluster-endpoint",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deletedbclustergroup": {
+    "name": "DeleteDBClusterGroup",
+    "description": "Grants permission to delete a DB cluster group",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "cluster-group",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deletedbclustergroupautomatedbackup": {
+    "name": "DeleteDBClusterGroupAutomatedBackup",
+    "description": "Grants permission to delete the automated backup of a DB cluster group",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "cluster-group-auto-backup",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deletedbclustergroupsnapshot": {
+    "name": "DeleteDBClusterGroupSnapshot",
+    "description": "Grants permission to delete a DB cluster group snapshot",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "cluster-group-snapshot",
         "required": true,
         "conditionKeys": [],
         "dependentActions": []
@@ -1354,6 +1592,21 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "deletedatagroup": {
+    "name": "DeleteDataGroup",
+    "description": "Grants permission to delete a data group",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "cluster",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "deleteeventsubscription": {
     "name": "DeleteEventSubscription",
     "description": "Grants permission to delete an RDS event notification subscription",
@@ -1491,6 +1744,27 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "describebranches": {
+    "name": "DescribeBranches",
+    "description": "Grants permission to return information about Aurora branches",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "branch",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "cluster",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "describecertificates": {
     "name": "DescribeCertificates",
     "description": "Grants permission to list the set of CA certificates provided by Amazon RDS for this AWS account",
@@ -1571,6 +1845,72 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "describedbclustergroupautomatedbackupmembers": {
+    "name": "DescribeDBClusterGroupAutomatedBackupMembers",
+    "description": "Grants permission to return information about the member DB cluster automated backups of DB cluster group automated backups",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "cluster-group-auto-backup",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "describedbclustergroupautomatedbackups": {
+    "name": "DescribeDBClusterGroupAutomatedBackups",
+    "description": "Grants permission to return information about automated backups for current and deleted DB cluster groups",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "cluster-group-auto-backup",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "describedbclustergroupsnapshots": {
+    "name": "DescribeDBClusterGroupSnapshots",
+    "description": "Grants permission to return information about DB cluster group snapshots",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "cluster-group",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "cluster-group-snapshot",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "describedbclustergroups": {
+    "name": "DescribeDBClusterGroups",
+    "description": "Grants permission to return information about DB cluster groups",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "cluster-group",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "describedbclusterparametergroups": {
     "name": "DescribeDBClusterParameterGroups",
     "description": "Grants permission to return a list of DBClusterParameterGroup descriptions",
@@ -1604,6 +1944,21 @@
   "describedbclustersnapshotattributes": {
     "name": "DescribeDBClusterSnapshotAttributes",
     "description": "Grants permission to return a list of DB cluster snapshot attribute names and values for a manual DB cluster snapshot",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "cluster-snapshot",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "describedbclustersnapshotdatagroups": {
+    "name": "DescribeDBClusterSnapshotDataGroups",
+    "description": "Grants permission to list the data groups contained in a DB cluster snapshot",
     "accessLevel": "List",
     "resourceTypes": [
       {
@@ -1930,6 +2285,42 @@
       {
         "name": "subgrp",
         "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "describedatagrouprestorewindows": {
+    "name": "DescribeDataGroupRestoreWindows",
+    "description": "Grants permission to list restore windows for a data group",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "cluster",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "cluster-auto-backup",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "describedatagroups": {
+    "name": "DescribeDataGroups",
+    "description": "Grants permission to list data groups",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "cluster",
+        "required": true,
         "conditionKeys": [],
         "dependentActions": []
       }
@@ -2276,6 +2667,12 @@
         "dependentActions": []
       },
       {
+        "name": "branch",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "cev",
         "required": false,
         "conditionKeys": [],
@@ -2300,6 +2697,24 @@
         "dependentActions": []
       },
       {
+        "name": "cluster-group",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "cluster-group-auto-backup",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "cluster-group-snapshot",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "cluster-pg",
         "required": false,
         "conditionKeys": [],
@@ -2307,6 +2722,12 @@
       },
       {
         "name": "cluster-snapshot",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "data-group",
         "required": false,
         "conditionKeys": [],
         "dependentActions": []
@@ -2544,6 +2965,25 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "modifydbclustergroup": {
+    "name": "ModifyDBClusterGroup",
+    "description": "Grants permission to modify the settings of a DB cluster group",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "cluster-group",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "rds:BackupRetentionPeriod",
+      "rds:DeletionProtection",
+      "rds:EngineVersion"
+    ],
+    "dependentActions": []
+  },
   "modifydbclusterparametergroup": {
     "name": "ModifyDBClusterParameterGroup",
     "description": "Grants permission to modify the parameters of a DB cluster parameter group",
@@ -2755,6 +3195,21 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "modifydatagroup": {
+    "name": "ModifyDataGroup",
+    "description": "Grants permission to modify a data group",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "cluster",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "modifyeventsubscription": {
     "name": "ModifyEventSubscription",
     "description": "Grants permission to modify an existing RDS event notification subscription",
@@ -2837,6 +3292,21 @@
       "rds:ManageMasterUserPassword",
       "rds:TenantDatabaseName"
     ],
+    "dependentActions": []
+  },
+  "movedatagroup": {
+    "name": "MoveDataGroup",
+    "description": "Grants permission to move a data group to another DB cluster",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "cluster",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
     "dependentActions": []
   },
   "promotereadreplica": {
@@ -2954,6 +3424,27 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "removedbclusterfromdbclustergroup": {
+    "name": "RemoveDBClusterFromDBClusterGroup",
+    "description": "Grants permission to remove an Aurora DB cluster from a DB cluster group",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "cluster",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "cluster-group",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "removefromglobalcluster": {
     "name": "RemoveFromGlobalCluster",
     "description": "Grants permission to detach an Aurora secondary cluster from an Aurora global database cluster or DocumentDB global cluster",
@@ -3032,6 +3523,12 @@
         "dependentActions": []
       },
       {
+        "name": "branch",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "cev",
         "required": false,
         "conditionKeys": [],
@@ -3056,6 +3553,24 @@
         "dependentActions": []
       },
       {
+        "name": "cluster-group",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "cluster-group-auto-backup",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "cluster-group-snapshot",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "cluster-pg",
         "required": false,
         "conditionKeys": [],
@@ -3063,6 +3578,12 @@
       },
       {
         "name": "cluster-snapshot",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "data-group",
         "required": false,
         "conditionKeys": [],
         "dependentActions": []
@@ -3267,6 +3788,12 @@
         "dependentActions": []
       },
       {
+        "name": "cluster-group-snapshot",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "cluster-pg",
         "required": true,
         "conditionKeys": [],
@@ -3308,6 +3835,58 @@
     ],
     "dependentActions": []
   },
+  "restoredbclustergroupfromsnapshot": {
+    "name": "RestoreDBClusterGroupFromSnapshot",
+    "description": "Grants permission to create a DB cluster group from a DB cluster group snapshot",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "cluster-group",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "cluster-group-snapshot",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys",
+      "rds:DeletionProtection",
+      "rds:req-tag/${TagKey}"
+    ],
+    "dependentActions": []
+  },
+  "restoredbclustergrouptopointintime": {
+    "name": "RestoreDBClusterGroupToPointInTime",
+    "description": "Grants permission to restore a DB cluster group to a point in time",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "cluster-group",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "cluster-group-auto-backup",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys",
+      "rds:DeletionProtection",
+      "rds:req-tag/${TagKey}"
+    ],
+    "dependentActions": []
+  },
   "restoredbclustertopointintime": {
     "name": "RestoreDBClusterToPointInTime",
     "description": "Grants permission to restore a DB cluster to an arbitrary point in time",
@@ -3321,6 +3900,12 @@
       },
       {
         "name": "cluster-auto-backup",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "cluster-group-auto-backup",
         "required": false,
         "conditionKeys": [],
         "dependentActions": []
@@ -3514,6 +4099,21 @@
       "rds:PubliclyAccessible",
       "rds:req-tag/${TagKey}"
     ],
+    "dependentActions": []
+  },
+  "resyncintegration": {
+    "name": "ResyncIntegration",
+    "description": "Grants permission to resynchronize the data in an integration",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "integration",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
     "dependentActions": []
   },
   "revokedbsecuritygroupingress": {

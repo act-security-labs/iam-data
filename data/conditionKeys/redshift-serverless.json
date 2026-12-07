@@ -34,6 +34,11 @@
     "description": "Filters access by the recovery point identifier",
     "type": "String"
   },
+  "redshift-serverless:roletype": {
+    "key": "redshift-serverless:roleType",
+    "description": "Filters access by the system-defined role in a role association request",
+    "type": "String"
+  },
   "redshift-serverless:snapshotid": {
     "key": "redshift-serverless:snapshotId",
     "description": "Filters access by the snapshot identifier",

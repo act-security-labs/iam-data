@@ -12,5 +12,12 @@
     "conditionKeys": [
       "aws:ResourceTag/${TagKey}"
     ]
+  },
+  "payments-manager-integration": {
+    "key": "payments-manager-integration",
+    "arn": "arn:${Partition}:payments::${Account}:payments-manager-integration/${IntegrationId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
   }
 }

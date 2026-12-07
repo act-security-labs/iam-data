@@ -539,6 +539,21 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "getqueryresultstream": {
+    "name": "GetQueryResultStream",
+    "description": "Grants permission to get the query results stream",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "workgroup",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "getqueryresults": {
     "name": "GetQueryResults",
     "description": "Grants permission to get the query results",

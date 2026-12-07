@@ -1,4 +1,16 @@
 {
+  "entitled-repository": {
+    "key": "entitled-repository",
+    "arn": "arn:${Partition}:ecr-public:::entitled-repository/${RegistryAlias}/${RepositoryName}"
+  },
+  "premium-repository": {
+    "key": "premium-repository",
+    "arn": "arn:${Partition}:ecr-public::${Account}:premium-repository/${RepositoryName}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}",
+      "ecr-public:ResourceTag/${TagKey}"
+    ]
+  },
   "registry": {
     "key": "registry",
     "arn": "arn:${Partition}:ecr-public::${Account}:registry/${RegistryId}"

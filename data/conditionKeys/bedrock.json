@@ -14,6 +14,41 @@
     "description": "Filters access by creating requests based on the presence of mandatory tags in the request",
     "type": "ArrayOfString"
   },
+  "bedrock:anthropicagentscreatorrolearn": {
+    "key": "bedrock:AnthropicAgentsCreatorRoleArn",
+    "description": "Filters access by the ARN of the IAM role that created the session, as aws:PrincipalArn names a role",
+    "type": "ARN"
+  },
+  "bedrock:anthropicagentsoverridemcpservers": {
+    "key": "bedrock:AnthropicAgentsOverrideMcpServers",
+    "description": "Filters access by whether a session request includes MCP servers for its agent, even null or an empty list",
+    "type": "Bool"
+  },
+  "bedrock:anthropicagentsoverridemodel": {
+    "key": "bedrock:AnthropicAgentsOverrideModel",
+    "description": "Filters access by whether a session create includes a model for its agent; the model itself is authorized as an inference-profile resource",
+    "type": "Bool"
+  },
+  "bedrock:anthropicagentsoverrideskills": {
+    "key": "bedrock:AnthropicAgentsOverrideSkills",
+    "description": "Filters access by whether a session request includes skills for its agent, even null or an empty list; always false on UpdateAnthropicSession, which cannot change skills",
+    "type": "Bool"
+  },
+  "bedrock:anthropicagentsoverridesystem": {
+    "key": "bedrock:AnthropicAgentsOverrideSystem",
+    "description": "Filters access by whether a session create includes a system prompt for its agent, even null or an empty prompt",
+    "type": "Bool"
+  },
+  "bedrock:anthropicagentsoverridetools": {
+    "key": "bedrock:AnthropicAgentsOverrideTools",
+    "description": "Filters access by whether a session request includes tools for its agent, even null or an empty list",
+    "type": "Bool"
+  },
+  "bedrock:anthropicmemorystoreaccess": {
+    "key": "bedrock:AnthropicMemoryStoreAccess",
+    "description": "Filters access by the requested memory store attachment mode for CreateSession, ReadOnly or ReadWrite, evaluated separately for each store",
+    "type": "String"
+  },
   "bedrock:bearertokentype": {
     "key": "bedrock:BearerTokenType",
     "description": "Filters access by the Short-term or Long-term bearer tokens",
@@ -63,6 +98,11 @@
     "key": "bedrock:ServiceTier",
     "description": "Filters access by the specified ServiceTier",
     "type": "String"
+  },
+  "bedrock:smartrouterarn": {
+    "key": "bedrock:SmartRouterArn",
+    "description": "Filters access by the specified smart router",
+    "type": "ARN"
   },
   "bedrock:thirdpartyknowledgebasecredentialssecretarn": {
     "key": "bedrock:ThirdPartyKnowledgeBaseCredentialsSecretArn",

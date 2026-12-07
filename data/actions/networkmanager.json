@@ -1,4 +1,34 @@
 {
+  "listfindings": {
+    "name": "ListFindings",
+    "description": "Grants permission to list the findings for a network scope",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "network-scope",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "querytopology": {
+    "name": "QueryTopology",
+    "description": "Grants permission to query the network topology of a network scope",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "network-scope",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "acceptattachment": {
     "name": "AcceptAttachment",
     "description": "Grants permission to accept creation of an attachment between a source and destination in a core network",
@@ -107,6 +137,24 @@
       }
     ],
     "conditionKeys": [],
+    "dependentActions": []
+  },
+  "associatenetworkscopeprincipal": {
+    "name": "AssociateNetworkScopePrincipal",
+    "description": "Grants permission to associate a principal with a network scope",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "network-scope",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}",
+      "networkmanager:ManagedBy"
+    ],
     "dependentActions": []
   },
   "associatetransitgatewayconnectpeer": {
@@ -322,6 +370,17 @@
     ],
     "dependentActions": []
   },
+  "createnetworkscope": {
+    "name": "CreateNetworkScope",
+    "description": "Grants permission to create a network scope",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
+    "dependentActions": []
+  },
   "createsite": {
     "name": "CreateSite",
     "description": "Grants permission to create a new site",
@@ -356,6 +415,60 @@
       "aws:RequestTag/${TagKey}",
       "aws:TagKeys",
       "networkmanager:vpnConnectionArn"
+    ],
+    "dependentActions": []
+  },
+  "createsseconnect": {
+    "name": "CreateSseConnect",
+    "description": "Grants permission to create an SSE Connect",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
+    "dependentActions": []
+  },
+  "createsseconnectattachment": {
+    "name": "CreateSseConnectAttachment",
+    "description": "Grants permission to create an SSE Connect attachment",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "core-network",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "sse-connect",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
+    "dependentActions": []
+  },
+  "createsseconnecttransitgatewayattachment": {
+    "name": "CreateSseConnectTransitGatewayAttachment",
+    "description": "Grants permission to create an SSE Connect transit gateway attachment",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "sse-connect",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys",
+      "networkmanager:tgwArn"
     ],
     "dependentActions": []
   },
@@ -587,6 +700,24 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "deletenetworkscope": {
+    "name": "DeleteNetworkScope",
+    "description": "Grants permission to delete a network scope",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "network-scope",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}",
+      "networkmanager:ManagedBy"
+    ],
+    "dependentActions": []
+  },
   "deletepeering": {
     "name": "DeletePeering",
     "description": "Grants permission to delete a peering",
@@ -630,6 +761,36 @@
       },
       {
         "name": "site",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deletesseconnect": {
+    "name": "DeleteSseConnect",
+    "description": "Grants permission to delete an SSE Connect",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "sse-connect",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deletesseconnecttransitgatewayattachment": {
+    "name": "DeleteSseConnectTransitGatewayAttachment",
+    "description": "Grants permission to delete an SSE Connect transit gateway attachment",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "sse-connect-tgw-attachment",
         "required": true,
         "conditionKeys": [],
         "dependentActions": []
@@ -745,6 +906,24 @@
       }
     ],
     "conditionKeys": [],
+    "dependentActions": []
+  },
+  "disassociatenetworkscopeprincipal": {
+    "name": "DisassociateNetworkScopePrincipal",
+    "description": "Grants permission to disassociate a principal from a network scope",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "network-scope",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}",
+      "networkmanager:ManagedBy"
+    ],
     "dependentActions": []
   },
   "disassociatetransitgatewayconnectpeer": {
@@ -1116,6 +1295,24 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "getnetworkscope": {
+    "name": "GetNetworkScope",
+    "description": "Grants permission to retrieve a network scope",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "network-scope",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}",
+      "networkmanager:ManagedBy"
+    ],
+    "dependentActions": []
+  },
   "getnetworktelemetry": {
     "name": "GetNetworkTelemetry",
     "description": "Grants permission to retrieve network telemetry objects for the global network",
@@ -1190,6 +1387,66 @@
       {
         "name": "site",
         "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getsseconnect": {
+    "name": "GetSseConnect",
+    "description": "Grants permission to retrieve an SSE Connect",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "sse-connect",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getsseconnectattachment": {
+    "name": "GetSseConnectAttachment",
+    "description": "Grants permission to retrieve an SSE Connect attachment",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "attachment",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getsseconnectroutes": {
+    "name": "GetSseConnectRoutes",
+    "description": "Grants permission to retrieve routes for an SSE Connect in an SSE Region",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "sse-connect",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getsseconnecttransitgatewayattachment": {
+    "name": "GetSseConnectTransitGatewayAttachment",
+    "description": "Grants permission to retrieve an SSE Connect transit gateway attachment",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "sse-connect-tgw-attachment",
+        "required": true,
         "conditionKeys": [],
         "dependentActions": []
       }
@@ -1398,6 +1655,14 @@
     ],
     "dependentActions": []
   },
+  "listcorenetworkdryrunroutes": {
+    "name": "ListCoreNetworkDryRunRoutes",
+    "description": "Grants permission to list core network dry run routes",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "listcorenetworkpolicyversions": {
     "name": "ListCoreNetworkPolicyVersions",
     "description": "Grants permission to list core network policy versions",
@@ -1451,6 +1716,39 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "listnetworkscopeprincipals": {
+    "name": "ListNetworkScopePrincipals",
+    "description": "Grants permission to list the principals associated with a network scope",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "network-scope",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}",
+      "networkmanager:ManagedBy"
+    ],
+    "dependentActions": []
+  },
+  "listnetworkscopes": {
+    "name": "ListNetworkScopes",
+    "description": "Grants permission to list network scopes",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "network-scope",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "listorganizationserviceaccessstatus": {
     "name": "ListOrganizationServiceAccessStatus",
     "description": "Grants permission to list organization service access status",
@@ -1462,6 +1760,30 @@
   "listpeerings": {
     "name": "ListPeerings",
     "description": "Grants permission to describe peerings",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listsseregions": {
+    "name": "ListSSERegions",
+    "description": "Grants permission to list the Regions available for an SSE vendor",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listsseconnecttransitgatewayattachments": {
+    "name": "ListSseConnectTransitGatewayAttachments",
+    "description": "Grants permission to list SSE Connect transit gateway attachments",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listsseconnects": {
+    "name": "ListSseConnects",
+    "description": "Grants permission to list SSE Connects",
     "accessLevel": "List",
     "resourceTypes": [],
     "conditionKeys": [],
@@ -1663,6 +1985,21 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "startcorenetworkpolicydryrun": {
+    "name": "StartCoreNetworkPolicyDryRun",
+    "description": "Grants permission to start a core network dry run",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "core-network",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "startorganizationserviceaccessupdate": {
     "name": "StartOrganizationServiceAccessUpdate",
     "description": "Grants permission to start organization service access update",
@@ -1756,6 +2093,18 @@
         "required": false,
         "conditionKeys": [],
         "dependentActions": []
+      },
+      {
+        "name": "sse-connect",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "sse-connect-tgw-attachment",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
       }
     ],
     "conditionKeys": [
@@ -1832,6 +2181,18 @@
       },
       {
         "name": "site",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "sse-connect",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "sse-connect-tgw-attachment",
         "required": false,
         "conditionKeys": [],
         "dependentActions": []
@@ -2001,6 +2362,24 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "updatenetworkscope": {
+    "name": "UpdateNetworkScope",
+    "description": "Grants permission to update a network scope",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "network-scope",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}",
+      "networkmanager:ManagedBy"
+    ],
+    "dependentActions": []
+  },
   "updatesite": {
     "name": "UpdateSite",
     "description": "Grants permission to update a site",
@@ -2014,6 +2393,21 @@
       },
       {
         "name": "site",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updatesseconnect": {
+    "name": "UpdateSseConnect",
+    "description": "Grants permission to update an SSE Connect",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "sse-connect",
         "required": true,
         "conditionKeys": [],
         "dependentActions": []

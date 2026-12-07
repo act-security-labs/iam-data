@@ -87,5 +87,19 @@
       "aws:ResourceTag/${TagKey}",
       "iam:ResourceTag/${TagKey}"
     ]
+  },
+  "workload-identity-provider": {
+    "key": "workload-identity-provider",
+    "arn": "arn:${Partition}:iam::${AccountOrOrganizationId}:workload-identity-provider/${WorkloadIdentityProviderName}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  },
+  "workload-identity-template": {
+    "key": "workload-identity-template",
+    "arn": "arn:${Partition}:iam::${AccountOrOrganizationId}:workload-identity-template/${WorkloadIdentityTemplateName}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
   }
 }

@@ -1,4 +1,19 @@
 {
+  "dbconnect": {
+    "name": "DbConnect",
+    "description": "Grants permission to connect to Amazon Redshift Serverless with express configuration through the regional endpoint",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "expressConfiguration",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "describeonetimecredit": {
     "name": "DescribeOneTimeCredit",
     "description": "Grants permission to see on the Amazon Redshift Serverless console the remaining number of free trial credits and their expiration date",
@@ -115,6 +130,23 @@
     "accessLevel": "Write",
     "resourceTypes": [],
     "conditionKeys": [],
+    "dependentActions": []
+  },
+  "createroleassociation": {
+    "name": "CreateRoleAssociation",
+    "description": "Grants permission to associate an IAM principal with an Amazon Redshift system-defined role on Amazon Redshift Serverless with express configuration",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "expressConfiguration",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "redshift-serverless:roleType"
+    ],
     "dependentActions": []
   },
   "createscheduledaction": {
@@ -250,6 +282,23 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "deleteroleassociation": {
+    "name": "DeleteRoleAssociation",
+    "description": "Grants permission to remove the association between an IAM principal and an Amazon Redshift system-defined role on Amazon Redshift Serverless with express configuration",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "expressConfiguration",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "redshift-serverless:roleType"
+    ],
+    "dependentActions": []
+  },
   "deletescheduledaction": {
     "name": "DeleteScheduledAction",
     "description": "Grants permission to delete a scheduled action from Amazon Redshift Serverless",
@@ -310,8 +359,14 @@
     "accessLevel": "Write",
     "resourceTypes": [
       {
+        "name": "expressConfiguration",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "workgroup",
-        "required": true,
+        "required": false,
         "conditionKeys": [],
         "dependentActions": []
       }
@@ -346,6 +401,14 @@
         "dependentActions": []
       }
     ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getexpressconfiguration": {
+    "name": "GetExpressConfiguration",
+    "description": "Grants permission to get the configuration of Amazon Redshift Serverless with express configuration",
+    "accessLevel": "Read",
+    "resourceTypes": [],
     "conditionKeys": [],
     "dependentActions": []
   },
@@ -565,6 +628,21 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "listroleassociations": {
+    "name": "ListRoleAssociations",
+    "description": "Grants permission to list the role associations on Amazon Redshift Serverless with express configuration",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "expressConfiguration",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "listscheduledactions": {
     "name": "ListScheduledActions",
     "description": "Grants permission to list scheduled actions",
@@ -616,6 +694,12 @@
     "description": "Grants permission to list the tags assigned to a resource",
     "accessLevel": "List",
     "resourceTypes": [
+      {
+        "name": "expressConfiguration",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
       {
         "name": "namespace",
         "required": false,
@@ -744,6 +828,12 @@
     "accessLevel": "Tagging, Write",
     "resourceTypes": [
       {
+        "name": "expressConfiguration",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "namespace",
         "required": false,
         "conditionKeys": [],
@@ -780,6 +870,12 @@
     "description": "Grants permission to remove a tag or set of tags from a resource",
     "accessLevel": "Tagging, Write",
     "resourceTypes": [
+      {
+        "name": "expressConfiguration",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
       {
         "name": "namespace",
         "required": false,
@@ -837,6 +933,14 @@
         "dependentActions": []
       }
     ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updateexpressconfiguration": {
+    "name": "UpdateExpressConfiguration",
+    "description": "Grants permission to update the configuration of Amazon Redshift Serverless with express configuration",
+    "accessLevel": "Write",
+    "resourceTypes": [],
     "conditionKeys": [],
     "dependentActions": []
   },

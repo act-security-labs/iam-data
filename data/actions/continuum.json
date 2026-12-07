@@ -113,6 +113,50 @@
     ],
     "dependentActions": []
   },
+  "createpackagedecision": {
+    "name": "CreatePackageDecision",
+    "description": "Grants permission to create a Supply Chain package decision",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "createsupplychainpolicy": {
+    "name": "CreateSupplyChainPolicy",
+    "description": "Grants permission to create a Supply Chain policy",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "supply-chain-policy",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
+    "dependentActions": []
+  },
+  "createsupplychainpolicyexception": {
+    "name": "CreateSupplyChainPolicyException",
+    "description": "Grants permission to create a Supply Chain policy exception",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "supply-chain-policy-exception",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
+    "dependentActions": []
+  },
   "deletecollector": {
     "name": "DeleteCollector",
     "description": "Grants permission to delete a collector",
@@ -150,6 +194,36 @@
     "resourceTypes": [
       {
         "name": "integrations",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deletesupplychainpolicy": {
+    "name": "DeleteSupplyChainPolicy",
+    "description": "Grants permission to delete a Supply Chain policy",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "supply-chain-policy",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deletesupplychainpolicyexception": {
+    "name": "DeleteSupplyChainPolicyException",
+    "description": "Grants permission to delete a Supply Chain policy exception",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "supply-chain-policy-exception",
         "required": true,
         "conditionKeys": [],
         "dependentActions": []
@@ -297,6 +371,14 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "getpackagedecision": {
+    "name": "GetPackageDecision",
+    "description": "Grants permission to retrieve a Supply Chain package decision",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "getresourcepolicy": {
     "name": "GetResourcePolicy",
     "description": "Grants permission to get the resource policy attached to a resource",
@@ -309,6 +391,59 @@
         "dependentActions": []
       }
     ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getsupplychainmanagedpolicy": {
+    "name": "GetSupplyChainManagedPolicy",
+    "description": "Grants permission to retrieve a service-managed Supply Chain policy",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "supply-chain-managed-policy",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getsupplychainpolicy": {
+    "name": "GetSupplyChainPolicy",
+    "description": "Grants permission to retrieve a Supply Chain policy",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "supply-chain-policy",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getsupplychainpolicyexception": {
+    "name": "GetSupplyChainPolicyException",
+    "description": "Grants permission to retrieve a Supply Chain policy exception",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "supply-chain-policy-exception",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getvulnerability": {
+    "name": "GetVulnerability",
+    "description": "Grants permission to retrieve Supply Chain vulnerability metadata",
+    "accessLevel": "Read",
+    "resourceTypes": [],
     "conditionKeys": [],
     "dependentActions": []
   },
@@ -417,6 +552,14 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "listdecisionevidence": {
+    "name": "ListDecisionEvidence",
+    "description": "Grants permission to list the evidence recorded for a Supply Chain package decision",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "listenvironments": {
     "name": "ListEnvironments",
     "description": "Grants permission to list environments",
@@ -447,6 +590,65 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "listpackagedecisions": {
+    "name": "ListPackageDecisions",
+    "description": "Grants permission to list Supply Chain package decisions",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listsupplychainpolicies": {
+    "name": "ListSupplyChainPolicies",
+    "description": "Grants permission to list Supply Chain policies",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "supply-chain-policy",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listsupplychainpolicyexceptions": {
+    "name": "ListSupplyChainPolicyExceptions",
+    "description": "Grants permission to list Supply Chain policy exceptions",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "supply-chain-policy-exception",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listtagsforresource": {
+    "name": "ListTagsForResource",
+    "description": "Grants permission to list tags for a Continuum resource",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "supply-chain-policy",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "supply-chain-policy-exception",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "putresourcepolicy": {
     "name": "PutResourcePolicy",
     "description": "Grants permission to attach a resource policy to a resource",
@@ -468,6 +670,53 @@
     "accessLevel": "Write",
     "resourceTypes": [],
     "conditionKeys": [],
+    "dependentActions": []
+  },
+  "tagresource": {
+    "name": "TagResource",
+    "description": "Grants permission to add tags to a Continuum resource",
+    "accessLevel": "Tagging, Write",
+    "resourceTypes": [
+      {
+        "name": "supply-chain-policy",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "supply-chain-policy-exception",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
+    "dependentActions": []
+  },
+  "untagresource": {
+    "name": "UntagResource",
+    "description": "Grants permission to remove tags from a Continuum resource",
+    "accessLevel": "Tagging, Write",
+    "resourceTypes": [
+      {
+        "name": "supply-chain-policy",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "supply-chain-policy-exception",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:TagKeys"
+    ],
     "dependentActions": []
   },
   "updatecollector": {
@@ -515,6 +764,36 @@
     "resourceTypes": [
       {
         "name": "integrations",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updatesupplychainpolicy": {
+    "name": "UpdateSupplyChainPolicy",
+    "description": "Grants permission to update a Supply Chain policy",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "supply-chain-policy",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updatesupplychainpolicyexception": {
+    "name": "UpdateSupplyChainPolicyException",
+    "description": "Grants permission to update a Supply Chain policy exception",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "supply-chain-policy-exception",
         "required": true,
         "conditionKeys": [],
         "dependentActions": []

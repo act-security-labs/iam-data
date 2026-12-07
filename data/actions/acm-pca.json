@@ -11,6 +11,21 @@
     ],
     "dependentActions": []
   },
+  "createcertificateauthorityassociation": {
+    "name": "CreateCertificateAuthorityAssociation",
+    "description": "Grants permission to associate a service-affiliated AWS Private CA with a resource of the affiliated service",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "certificate-authority",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "createcertificateauthorityauditreport": {
     "name": "CreateCertificateAuthorityAuditReport",
     "description": "Grants permission to create an audit report for an AWS Private CA",
@@ -24,6 +39,24 @@
       }
     ],
     "conditionKeys": [],
+    "dependentActions": []
+  },
+  "createcertificateauthorityreplica": {
+    "name": "CreateCertificateAuthorityReplica",
+    "description": "Grants permission to create a replica of a multi-Region AWS Private CA in another Region, including each replica that BatchCreateCertificateAuthorityReplica creates",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "certificate-authority",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "acm-pca:ReplicaRegion",
+      "aws:ResourceTag/${TagKey}"
+    ],
     "dependentActions": []
   },
   "createpermission": {
@@ -44,6 +77,21 @@
   "deletecertificateauthority": {
     "name": "DeleteCertificateAuthority",
     "description": "Grants permission to delete an AWS Private CA and its associated private key and configuration",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "certificate-authority",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deletecertificateauthorityassociation": {
+    "name": "DeleteCertificateAuthorityAssociation",
+    "description": "Grants permission to delete an association between a service-affiliated AWS Private CA and a resource of the affiliated service",
     "accessLevel": "Write",
     "resourceTypes": [
       {
@@ -247,6 +295,36 @@
     "description": "Grants permission to retrieve a list of the AWS Private CA certificate authority ARNs, and a summary of the status of each CA in the calling account",
     "accessLevel": "List",
     "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listcertificateauthorityassociations": {
+    "name": "ListCertificateAuthorityAssociations",
+    "description": "Grants permission to list the associations of a service-affiliated AWS Private CA",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "certificate-authority",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listcertificateauthorityreplicas": {
+    "name": "ListCertificateAuthorityReplicas",
+    "description": "Grants permission to list the replicas of a multi-Region AWS Private CA",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "certificate-authority",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
     "conditionKeys": [],
     "dependentActions": []
   },

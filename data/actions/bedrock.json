@@ -205,6 +205,36 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "selectmodel": {
+    "name": "SelectModel",
+    "description": "Grants permission to select a foundation model for a request using the specified Bedrock smart router",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "smart-router",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "sendknowledgebaseentities": {
+    "name": "SendKnowledgeBaseEntities",
+    "description": "Grants permission to send entities from a knowledge base to AWS services like Context",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "knowledge-base",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "agenticretrievestream": {
     "name": "AgenticRetrieveStream",
     "description": "Grants permission to perform agentic retrieve with streaming from retrievers",
@@ -227,6 +257,66 @@
       {
         "name": "guardrail-profile",
         "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "archiveanthropicagent": {
+    "name": "ArchiveAnthropicAgent",
+    "description": "Grants permission to archive an Anthropic managed agent",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "anthropic-agent",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "archiveanthropicmemorystore": {
+    "name": "ArchiveAnthropicMemoryStore",
+    "description": "Grants permission to archive a memory store",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "anthropic-memory-store",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "archiveanthropicsession": {
+    "name": "ArchiveAnthropicSession",
+    "description": "Grants permission to archive an Anthropic managed agent session",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "anthropic-session",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "archiveanthropicsessionthread": {
+    "name": "ArchiveAnthropicSessionThread",
+    "description": "Grants permission to archive a thread of an Anthropic managed agent session",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "anthropic-session",
+        "required": true,
         "conditionKeys": [],
         "dependentActions": []
       }
@@ -468,6 +558,173 @@
       "aws:RequestTag/${TagKey}",
       "aws:TagKeys"
     ],
+    "dependentActions": []
+  },
+  "createanthropicagent": {
+    "name": "CreateAnthropicAgent",
+    "description": "Grants permission to create an Anthropic managed agent",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "agentcore-gateway",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "anthropic-agent",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "inference-profile",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "s3-object",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
+    "dependentActions": []
+  },
+  "createanthropicmemory": {
+    "name": "CreateAnthropicMemory",
+    "description": "Grants permission to create a memory in a memory store",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "anthropic-memory-store",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "createanthropicmemorystore": {
+    "name": "CreateAnthropicMemoryStore",
+    "description": "Grants permission to create a memory store in a project",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "anthropic-memory-store",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
+    "dependentActions": []
+  },
+  "createanthropicsession": {
+    "name": "CreateAnthropicSession",
+    "description": "Grants permission to create an Anthropic managed agent session from an agent, with its environment, memory stores and overrides",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "agentcore-gateway",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "agentcore-runtime",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "anthropic-agent",
+        "required": true,
+        "conditionKeys": [
+          "bedrock:AnthropicAgentsOverrideMcpServers",
+          "bedrock:AnthropicAgentsOverrideModel",
+          "bedrock:AnthropicAgentsOverrideSkills",
+          "bedrock:AnthropicAgentsOverrideSystem",
+          "bedrock:AnthropicAgentsOverrideTools"
+        ],
+        "dependentActions": []
+      },
+      {
+        "name": "anthropic-memory-store",
+        "required": false,
+        "conditionKeys": [
+          "bedrock:AnthropicMemoryStoreAccess"
+        ],
+        "dependentActions": []
+      },
+      {
+        "name": "anthropic-self-hosted",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "anthropic-session",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "inference-profile",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "s3-object",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
+    "dependentActions": []
+  },
+  "createanthropicsessionattachment": {
+    "name": "CreateAnthropicSessionAttachment",
+    "description": "Grants permission to attach a self-hosted tool runner to an Anthropic managed agent session and get the activation it starts with",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "anthropic-session",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "createanthropicsessionconnection": {
+    "name": "CreateAnthropicSessionConnection",
+    "description": "Grants permission to connect a tool runner to an Anthropic managed agent session, to run the session's tool calls",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "anthropic-session",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
     "dependentActions": []
   },
   "createautomatedreasoningpolicy": {
@@ -1070,6 +1327,42 @@
     ],
     "dependentActions": []
   },
+  "createsmartrouter": {
+    "name": "CreateSmartRouter",
+    "description": "Grants permission to create a Bedrock smart router",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "application-inference-profile",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "foundation-model",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "inference-profile",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "smart-router",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
+    "dependentActions": []
+  },
   "deleteaccountdataretentionstorage": {
     "name": "DeleteAccountDataRetentionStorage",
     "description": "Grants permission to delete the data retention storage configuration for an account",
@@ -1145,6 +1438,51 @@
     "resourceTypes": [
       {
         "name": "agent",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deleteanthropicmemory": {
+    "name": "DeleteAnthropicMemory",
+    "description": "Grants permission to delete a memory in a memory store",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "anthropic-memory-store",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deleteanthropicmemorystore": {
+    "name": "DeleteAnthropicMemoryStore",
+    "description": "Grants permission to delete a memory store",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "anthropic-memory-store",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deleteanthropicsession": {
+    "name": "DeleteAnthropicSession",
+    "description": "Grants permission to delete an Anthropic managed agent session",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "anthropic-session",
         "required": true,
         "conditionKeys": [],
         "dependentActions": []
@@ -1580,6 +1918,21 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "deletesmartrouter": {
+    "name": "DeleteSmartRouter",
+    "description": "Grants permission to delete a Bedrock smart router",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "smart-router",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "deregistermarketplacemodelendpoint": {
     "name": "DeregisterMarketplaceModelEndpoint",
     "description": "Grants permission to deregister a marketplace model endpoint to make it unusable in Bedrock Marketplace",
@@ -1824,6 +2177,216 @@
     "resourceTypes": [
       {
         "name": "agent",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getanthropicagent": {
+    "name": "GetAnthropicAgent",
+    "description": "Grants permission to get an Anthropic managed agent",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "anthropic-agent",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getanthropicencryptionconfiguration": {
+    "name": "GetAnthropicEncryptionConfiguration",
+    "description": "Grants permission to get the encryption configuration of a project for Anthropic managed agents: its customer managed KMS key and key role",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "anthropic-encryption-configuration",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getanthropicmemories": {
+    "name": "GetAnthropicMemories",
+    "description": "Grants permission to read the memories in a memory store",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "anthropic-memory-store",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getanthropicmemory": {
+    "name": "GetAnthropicMemory",
+    "description": "Grants permission to get a memory in a memory store",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "anthropic-memory-store",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getanthropicmemorystore": {
+    "name": "GetAnthropicMemoryStore",
+    "description": "Grants permission to get a memory store",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "anthropic-memory-store",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getanthropicmemoryversion": {
+    "name": "GetAnthropicMemoryVersion",
+    "description": "Grants permission to get a memory version in a memory store",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "anthropic-memory-store",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getanthropicmemoryversions": {
+    "name": "GetAnthropicMemoryVersions",
+    "description": "Grants permission to read the memory versions in a memory store",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "anthropic-memory-store",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getanthropicsession": {
+    "name": "GetAnthropicSession",
+    "description": "Grants permission to get an Anthropic managed agent session",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "anthropic-session",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getanthropicsessionevents": {
+    "name": "GetAnthropicSessionEvents",
+    "description": "Grants permission to read the events of an Anthropic managed agent session",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "anthropic-session",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getanthropicsessioneventswithresponsestream": {
+    "name": "GetAnthropicSessionEventsWithResponseStream",
+    "description": "Grants permission to stream the events of an Anthropic managed agent session",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "anthropic-session",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getanthropicsessionthread": {
+    "name": "GetAnthropicSessionThread",
+    "description": "Grants permission to get a thread of an Anthropic managed agent session",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "anthropic-session",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getanthropicsessionthreadevents": {
+    "name": "GetAnthropicSessionThreadEvents",
+    "description": "Grants permission to read the events of a thread of an Anthropic managed agent session",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "anthropic-session",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getanthropicsessionthreadeventswithresponsestream": {
+    "name": "GetAnthropicSessionThreadEventsWithResponseStream",
+    "description": "Grants permission to stream the events of a thread of an Anthropic managed agent session",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "anthropic-session",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getanthropicsessionthreads": {
+    "name": "GetAnthropicSessionThreads",
+    "description": "Grants permission to read the threads of an Anthropic managed agent session",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "anthropic-session",
         "required": true,
         "conditionKeys": [],
         "dependentActions": []
@@ -2628,6 +3191,21 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "getsmartrouter": {
+    "name": "GetSmartRouter",
+    "description": "Grants permission to get the properties associated with a Bedrock smart router",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "smart-router",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "gettrustedaccessprogram": {
     "name": "GetTrustedAccessProgram",
     "description": "Grants permission to get a trusted access program",
@@ -2950,6 +3528,12 @@
         "dependentActions": []
       },
       {
+        "name": "smart-router",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "system-tool",
         "required": true,
         "conditionKeys": [],
@@ -3030,6 +3614,12 @@
       },
       {
         "name": "provisioned-model",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "smart-router",
         "required": true,
         "conditionKeys": [],
         "dependentActions": []
@@ -3155,6 +3745,66 @@
     "description": "Grants permission to list existing agents",
     "accessLevel": "List",
     "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listanthropicagentversions": {
+    "name": "ListAnthropicAgentVersions",
+    "description": "Grants permission to list the versions of an Anthropic managed agent",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "anthropic-agent",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listanthropicagents": {
+    "name": "ListAnthropicAgents",
+    "description": "Grants permission to list the Anthropic managed agents in a project",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "project",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listanthropicmemorystores": {
+    "name": "ListAnthropicMemoryStores",
+    "description": "Grants permission to list the memory stores in a project",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "project",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listanthropicsessions": {
+    "name": "ListAnthropicSessions",
+    "description": "Grants permission to list the Anthropic managed agent sessions in a project",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "project",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
     "conditionKeys": [],
     "dependentActions": []
   },
@@ -3697,6 +4347,14 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "listsmartrouters": {
+    "name": "ListSmartRouters",
+    "description": "Grants permission to list Bedrock smart routers that you can use",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "listtagsforresource": {
     "name": "ListTagsForResource",
     "description": "Grants permission to list tags for a Bedrock resource",
@@ -3716,6 +4374,24 @@
       },
       {
         "name": "agent-alias",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "anthropic-agent",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "anthropic-memory-store",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "anthropic-session",
         "required": true,
         "conditionKeys": [],
         "dependentActions": []
@@ -3899,6 +4575,12 @@
         "required": true,
         "conditionKeys": [],
         "dependentActions": []
+      },
+      {
+        "name": "smart-router",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
       }
     ],
     "conditionKeys": [],
@@ -3978,6 +4660,21 @@
     "description": "Grants permission to set the data retention storage configuration for an account",
     "accessLevel": "Write",
     "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "putanthropicencryptionconfiguration": {
+    "name": "PutAnthropicEncryptionConfiguration",
+    "description": "Grants permission to set or switch the customer managed KMS key and key role of a project for Anthropic managed agents",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "anthropic-encryption-configuration",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
     "conditionKeys": [],
     "dependentActions": []
   },
@@ -4111,6 +4808,21 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "redactanthropicmemoryversion": {
+    "name": "RedactAnthropicMemoryVersion",
+    "description": "Grants permission to redact a memory version in a memory store",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "anthropic-memory-store",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "registermarketplacemodelendpoint": {
     "name": "RegisterMarketplaceModelEndpoint",
     "description": "Grants permission to register a sagemaker endpoint as a marketplace model endpoint",
@@ -4154,6 +4866,21 @@
     "description": "Grants permission to send user input to perform retrieval and generation",
     "accessLevel": "Write",
     "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "sendanthropicsessionevents": {
+    "name": "SendAnthropicSessionEvents",
+    "description": "Grants permission to send events, such as a message or a tool result, to an Anthropic managed agent session",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "anthropic-session",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
     "conditionKeys": [],
     "dependentActions": []
   },
@@ -4406,6 +5133,24 @@
         "dependentActions": []
       },
       {
+        "name": "anthropic-agent",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "anthropic-memory-store",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "anthropic-session",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "application-inference-profile",
         "required": false,
         "conditionKeys": [],
@@ -4581,6 +5326,12 @@
       },
       {
         "name": "session",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "smart-router",
         "required": false,
         "conditionKeys": [],
         "dependentActions": []
@@ -4616,6 +5367,24 @@
         "dependentActions": []
       },
       {
+        "name": "anthropic-agent",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "anthropic-memory-store",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "anthropic-session",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "application-inference-profile",
         "required": false,
         "conditionKeys": [],
@@ -4791,6 +5560,12 @@
       },
       {
         "name": "session",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "smart-router",
         "required": false,
         "conditionKeys": [],
         "dependentActions": []
@@ -4876,6 +5651,102 @@
         "name": "knowledge-base",
         "required": true,
         "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updateanthropicagent": {
+    "name": "UpdateAnthropicAgent",
+    "description": "Grants permission to update an Anthropic managed agent",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "agentcore-gateway",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "anthropic-agent",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "inference-profile",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "s3-object",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updateanthropicmemory": {
+    "name": "UpdateAnthropicMemory",
+    "description": "Grants permission to update or rename a memory in a memory store",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "anthropic-memory-store",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updateanthropicmemorystore": {
+    "name": "UpdateAnthropicMemoryStore",
+    "description": "Grants permission to update a memory store",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "anthropic-memory-store",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updateanthropicsession": {
+    "name": "UpdateAnthropicSession",
+    "description": "Grants permission to update an Anthropic managed agent session",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "agentcore-gateway",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "anthropic-agent",
+        "required": true,
+        "conditionKeys": [
+          "bedrock:AnthropicAgentsOverrideMcpServers",
+          "bedrock:AnthropicAgentsOverrideSkills",
+          "bedrock:AnthropicAgentsOverrideTools"
+        ],
+        "dependentActions": []
+      },
+      {
+        "name": "anthropic-session",
+        "required": true,
+        "conditionKeys": [
+          "bedrock:AnthropicAgentsCreatorRoleArn"
+        ],
         "dependentActions": []
       }
     ],
@@ -5194,6 +6065,39 @@
     "resourceTypes": [
       {
         "name": "session",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updatesmartrouter": {
+    "name": "UpdateSmartRouter",
+    "description": "Grants permission to update a Bedrock smart router",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "application-inference-profile",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "foundation-model",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "inference-profile",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "smart-router",
         "required": true,
         "conditionKeys": [],
         "dependentActions": []

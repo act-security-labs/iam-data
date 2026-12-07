@@ -1,1 +1,6 @@
-{}
+{
+  "benefit-redemption": {
+    "key": "benefit-redemption",
+    "arn": "arn:${Partition}:startups:${Region}:${Account}:benefit-redemption/${BenefitRedemptionId}"
+  }
+}

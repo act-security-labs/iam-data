@@ -1,0 +1,51 @@
+{
+  "agent-context": {
+    "key": "agent-context",
+    "arn": "arn:${Partition}:context:${Region}:${Account}:agent-context/${AgentContextId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  },
+  "connection": {
+    "key": "connection",
+    "arn": "arn:${Partition}:context:${Region}:${Account}:connection/${ConnectionId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  },
+  "curation-policy": {
+    "key": "curation-policy",
+    "arn": "arn:${Partition}:context:${Region}:${Account}:curation-policy/${CurationPolicyId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  },
+  "evaluation": {
+    "key": "evaluation",
+    "arn": "arn:${Partition}:context:${Region}:${Account}:agent-context/${AgentContextId}/evaluation/${EvaluationId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  },
+  "ontology": {
+    "key": "ontology",
+    "arn": "arn:${Partition}:context:${Region}:${Account}:ontology/${OntologyId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  },
+  "ontology-induction": {
+    "key": "ontology-induction",
+    "arn": "arn:${Partition}:context:${Region}:${Account}:ontology-induction/${OntologyInductionId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  },
+  "task": {
+    "key": "task",
+    "arn": "arn:${Partition}:context:${Region}:${Account}:agent-context/${AgentContextId}/task/${TaskId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  }
+}

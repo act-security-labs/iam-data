@@ -1,0 +1,597 @@
+{
+  "applianceplatform": {
+    "name": "AppliancePlatform",
+    "description": "Grants permission to a backup appliance to call appliance platform operations",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "startbackupjob": {
+    "name": "StartBackupJob",
+    "description": "Grants permission to start a backup job for a resource target",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "ResourceTarget",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "startcopyjob": {
+    "name": "StartCopyJob",
+    "description": "Grants permission to copy a recovery point",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "startrestorejob": {
+    "name": "StartRestoreJob",
+    "description": "Grants permission to restore a recovery point",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "associatedisk": {
+    "name": "AssociateDisk",
+    "description": "Grants permission to associate a disk with a node of an appliance",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "Appliance",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "ApplianceNode",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "createappliance": {
+    "name": "CreateAppliance",
+    "description": "Grants permission to create an appliance, optionally tagging it on create",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "Appliance",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
+    "dependentActions": []
+  },
+  "createresourceprovider": {
+    "name": "CreateResourceProvider",
+    "description": "Grants permission to create a resource provider, optionally tagging it on create",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "Appliance",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "ResourceProvider",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "ResourceTarget",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
+    "dependentActions": []
+  },
+  "deleteappliance": {
+    "name": "DeleteAppliance",
+    "description": "Grants permission to delete an appliance",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "Appliance",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deletenode": {
+    "name": "DeleteNode",
+    "description": "Grants permission to delete a node from an appliance",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "Appliance",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "ApplianceNode",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deleteresourceprovider": {
+    "name": "DeleteResourceProvider",
+    "description": "Grants permission to delete a resource provider",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "ResourceProvider",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deleteresourcetarget": {
+    "name": "DeleteResourceTarget",
+    "description": "Grants permission to delete a resource target",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "ResourceTarget",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getactivationcredentials": {
+    "name": "GetActivationCredentials",
+    "description": "Grants permission to retrieve activation credentials for an appliance",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "Appliance",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getagentdownload": {
+    "name": "GetAgentDownload",
+    "description": "Grants permission to retrieve the agent installer download for an appliance",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "Appliance",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getagentupgradesettings": {
+    "name": "GetAgentUpgradeSettings",
+    "description": "Grants permission to retrieve agent auto-upgrade settings for an appliance",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "Appliance",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getappliance": {
+    "name": "GetAppliance",
+    "description": "Grants permission to retrieve an appliance",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "Appliance",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getappliancesizingrecommendation": {
+    "name": "GetApplianceSizingRecommendation",
+    "description": "Grants permission to calculate appliance sizing for a set of workloads",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getnode": {
+    "name": "GetNode",
+    "description": "Grants permission to retrieve a node of an appliance",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "Appliance",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "ApplianceNode",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getresourceprovider": {
+    "name": "GetResourceProvider",
+    "description": "Grants permission to retrieve a resource provider",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "ResourceProvider",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getresourcetarget": {
+    "name": "GetResourceTarget",
+    "description": "Grants permission to retrieve a resource target",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "ResourceTarget",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listappliances": {
+    "name": "ListAppliances",
+    "description": "Grants permission to list the appliances in the account",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listdisks": {
+    "name": "ListDisks",
+    "description": "Grants permission to list the disks attached to a node of an appliance",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "Appliance",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "ApplianceNode",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listnodes": {
+    "name": "ListNodes",
+    "description": "Grants permission to list the nodes belonging to an appliance",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "Appliance",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listresourceproviders": {
+    "name": "ListResourceProviders",
+    "description": "Grants permission to list the resource providers in the account",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listresourcetargets": {
+    "name": "ListResourceTargets",
+    "description": "Grants permission to list the resource targets in the account",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listtags": {
+    "name": "ListTags",
+    "description": "Grants permission to list the tags on a resource",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "Appliance",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "ApplianceNode",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "ResourceProvider",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "ResourceTarget",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "putagentupgradesettings": {
+    "name": "PutAgentUpgradeSettings",
+    "description": "Grants permission to configure agent auto-upgrade settings for an appliance",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "Appliance",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "startresourceprovideragentupgrade": {
+    "name": "StartResourceProviderAgentUpgrade",
+    "description": "Grants permission to start an agent upgrade for a resource provider",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "ResourceProvider",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "startresourceprovidermigration": {
+    "name": "StartResourceProviderMigration",
+    "description": "Grants permission to migrate a resource provider to another appliance",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "Appliance",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "ResourceProvider",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "startresourceprovidersync": {
+    "name": "StartResourceProviderSync",
+    "description": "Grants permission to start a sync of the resources under a resource provider",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "ResourceProvider",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "tagresource": {
+    "name": "TagResource",
+    "description": "Grants permission to add or overwrite tags on a resource",
+    "accessLevel": "Tagging, Write",
+    "resourceTypes": [
+      {
+        "name": "Appliance",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "ApplianceNode",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "ResourceProvider",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "ResourceTarget",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
+    "dependentActions": []
+  },
+  "untagresource": {
+    "name": "UntagResource",
+    "description": "Grants permission to remove tags from a resource",
+    "accessLevel": "Tagging, Write",
+    "resourceTypes": [
+      {
+        "name": "Appliance",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "ApplianceNode",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "ResourceProvider",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "ResourceTarget",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:TagKeys"
+    ],
+    "dependentActions": []
+  },
+  "updateappliance": {
+    "name": "UpdateAppliance",
+    "description": "Grants permission to update an appliance",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "Appliance",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updateresourceprovider": {
+    "name": "UpdateResourceProvider",
+    "description": "Grants permission to update a resource provider",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "ResourceProvider",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "ResourceTarget",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updateresourcetarget": {
+    "name": "UpdateResourceTarget",
+    "description": "Grants permission to update a resource target",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "ResourceTarget",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "verifynodes": {
+    "name": "VerifyNodes",
+    "description": "Grants permission to verify the nodes of an appliance",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "Appliance",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "ApplianceNode",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  }
+}

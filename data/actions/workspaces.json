@@ -1,4 +1,25 @@
 {
+  "allowvendedlogdeliveryforresource": {
+    "name": "AllowVendedLogDeliveryForResource",
+    "description": "Grants permission to configure vended log delivery for a WorkSpaces resource",
+    "accessLevel": "Permissions management, Write",
+    "resourceTypes": [
+      {
+        "name": "account",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "workspaceimage",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "createrootclientcertificate": {
     "name": "CreateRootClientCertificate",
     "description": "Grants permission to create a root client certificate",
@@ -168,6 +189,37 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "associateaccountmodels": {
+    "name": "AssociateAccountModels",
+    "description": "Grants permission to enable models for agentic WorkSpaces in your account",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "associateagentenforcedpolicy": {
+    "name": "AssociateAgentEnforcedPolicy",
+    "description": "Grants permission to associate an agent-enforced policy with an agentic WorkSpace",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "agentenforcedpolicy",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      },
+      {
+        "name": "workspaceid",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "associateconnectionalias": {
     "name": "AssociateConnectionAlias",
     "description": "Grants permission to associate connection aliases with directories",
@@ -210,6 +262,44 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "associateworkspaceagenticconnectors": {
+    "name": "AssociateWorkspaceAgenticConnectors",
+    "description": "Grants permission to associate agentic connectors with an agentic WorkSpace",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "workspaceid",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "associateworkspaceagenticcontexts": {
+    "name": "AssociateWorkspaceAgenticContexts",
+    "description": "Grants permission to associate agentic contexts with an agentic WorkSpace",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "agenticcontext",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      },
+      {
+        "name": "workspaceid",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "associateworkspaceapplication": {
     "name": "AssociateWorkspaceApplication",
     "description": "Grants permission to associate a workspace application with a WorkSpace",
@@ -233,6 +323,44 @@
     ],
     "dependentActions": []
   },
+  "associateworkspaceenforcedpolicy": {
+    "name": "AssociateWorkspaceEnforcedPolicy",
+    "description": "Grants permission to associate a WorkSpace-enforced policy with an agentic WorkSpace",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "workspaceenforcedpolicy",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      },
+      {
+        "name": "workspaceid",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "associateworkspacemodels": {
+    "name": "AssociateWorkspaceModels",
+    "description": "Grants permission to associate models with an agentic WorkSpace",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "workspaceid",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "authorizeiprules": {
     "name": "AuthorizeIpRules",
     "description": "Grants permission to add rules to IP access control groups",
@@ -240,6 +368,90 @@
     "resourceTypes": [
       {
         "name": "workspaceipgroup",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "batchgetagentenforcedpolicy": {
+    "name": "BatchGetAgentEnforcedPolicy",
+    "description": "Grants permission to retrieve information about agent-enforced policies",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "agentenforcedpolicy",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "batchgetagentruntime": {
+    "name": "BatchGetAgentRuntime",
+    "description": "Grants permission to retrieve information about agent runtimes for agentic WorkSpaces",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "batchgetagenticconnector": {
+    "name": "BatchGetAgenticConnector",
+    "description": "Grants permission to retrieve information about agentic connectors",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "batchgetagenticcontextmetadata": {
+    "name": "BatchGetAgenticContextMetadata",
+    "description": "Grants permission to retrieve metadata about agentic contexts",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "agenticcontext",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "batchgetagenticpersonaconfiguration": {
+    "name": "BatchGetAgenticPersonaConfiguration",
+    "description": "Grants permission to retrieve information about agentic persona configurations",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "agenticpersonaconfiguration",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "batchgetmodel": {
+    "name": "BatchGetModel",
+    "description": "Grants permission to retrieve information about models for agentic WorkSpaces",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "batchgetworkspaceenforcedpolicy": {
+    "name": "BatchGetWorkspaceEnforcedPolicy",
+    "description": "Grants permission to retrieve information about WorkSpace-enforced policies",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "workspaceenforcedpolicy",
         "required": true,
         "conditionKeys": [],
         "dependentActions": []
@@ -273,6 +485,84 @@
     "accessLevel": "Write",
     "resourceTypes": [],
     "conditionKeys": [],
+    "dependentActions": []
+  },
+  "createagentenforcedpolicy": {
+    "name": "CreateAgentEnforcedPolicy",
+    "description": "Grants permission to create an agent-enforced policy",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "agentenforcedpolicy",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
+    "dependentActions": []
+  },
+  "createagenticcontext": {
+    "name": "CreateAgenticContext",
+    "description": "Grants permission to create an agentic context",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "agenticcontext",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
+    "dependentActions": []
+  },
+  "createagenticpersonaconfiguration": {
+    "name": "CreateAgenticPersonaConfiguration",
+    "description": "Grants permission to create an agentic persona configuration",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "agentenforcedpolicy",
+        "required": false,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      },
+      {
+        "name": "agenticcontext",
+        "required": false,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      },
+      {
+        "name": "agenticpersonaconfiguration",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "workspaceenforcedpolicy",
+        "required": false,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
     "dependentActions": []
   },
   "createconnectclientaddin": {
@@ -342,7 +632,74 @@
     "name": "CreateTags",
     "description": "Grants permission to create tags for WorkSpaces resources",
     "accessLevel": "Tagging, Write",
-    "resourceTypes": [],
+    "resourceTypes": [
+      {
+        "name": "agentenforcedpolicy",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "agenticcontext",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "agenticpersonaconfiguration",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "connectionalias",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "directoryid",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "workspacebundle",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "workspaceenforcedpolicy",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "workspaceid",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "workspaceimage",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "workspaceipgroup",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "workspacespool",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
     "conditionKeys": [
       "aws:RequestTag/${TagKey}",
       "aws:TagKeys"
@@ -394,6 +751,24 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "createworkspaceenforcedpolicy": {
+    "name": "CreateWorkspaceEnforcedPolicy",
+    "description": "Grants permission to create a WorkSpace-enforced policy",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "workspaceenforcedpolicy",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
+    "dependentActions": []
+  },
   "createworkspaceimage": {
     "name": "CreateWorkspaceImage",
     "description": "Grants permission to create a new WorkSpace image",
@@ -425,6 +800,14 @@
     "description": "Grants permission to create one or more WorkSpaces",
     "accessLevel": "Write",
     "resourceTypes": [
+      {
+        "name": "agenticpersonaconfiguration",
+        "required": false,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      },
       {
         "name": "directoryid",
         "required": true,
@@ -496,6 +879,51 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "deleteagentenforcedpolicy": {
+    "name": "DeleteAgentEnforcedPolicy",
+    "description": "Grants permission to delete an agent-enforced policy",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "agentenforcedpolicy",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deleteagenticcontext": {
+    "name": "DeleteAgenticContext",
+    "description": "Grants permission to delete an agentic context",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "agenticcontext",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deleteagenticpersonaconfiguration": {
+    "name": "DeleteAgenticPersonaConfiguration",
+    "description": "Grants permission to delete an agentic persona configuration",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "agenticpersonaconfiguration",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "deleteclientbranding": {
     "name": "DeleteClientBranding",
     "description": "Grants permission to delete AWS WorkSpaces Client branding data within a directory",
@@ -560,7 +988,74 @@
     "name": "DeleteTags",
     "description": "Grants permission to delete tags from WorkSpaces resources",
     "accessLevel": "Tagging, Write",
-    "resourceTypes": [],
+    "resourceTypes": [
+      {
+        "name": "agentenforcedpolicy",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "agenticcontext",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "agenticpersonaconfiguration",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "connectionalias",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "directoryid",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "workspacebundle",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "workspaceenforcedpolicy",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "workspaceid",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "workspaceimage",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "workspaceipgroup",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "workspacespool",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
     "conditionKeys": [
       "aws:RequestTag/${TagKey}",
       "aws:TagKeys"
@@ -574,6 +1069,21 @@
     "resourceTypes": [
       {
         "name": "workspacebundle",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deleteworkspaceenforcedpolicy": {
+    "name": "DeleteWorkspaceEnforcedPolicy",
+    "description": "Grants permission to delete a WorkSpace-enforced policy",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "workspaceenforcedpolicy",
         "required": true,
         "conditionKeys": [],
         "dependentActions": []
@@ -799,7 +1309,74 @@
     "name": "DescribeTags",
     "description": "Grants permission to describe the tags for WorkSpaces resources",
     "accessLevel": "Read",
-    "resourceTypes": [],
+    "resourceTypes": [
+      {
+        "name": "agentenforcedpolicy",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "agenticcontext",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "agenticpersonaconfiguration",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "connectionalias",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "directoryid",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "workspacebundle",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "workspaceenforcedpolicy",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "workspaceid",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "workspaceimage",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "workspaceipgroup",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "workspacespool",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
     "conditionKeys": [],
     "dependentActions": []
   },
@@ -913,6 +1490,14 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "disassociateaccountmodels": {
+    "name": "DisassociateAccountModels",
+    "description": "Grants permission to disable models for agentic WorkSpaces in your account",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "disassociateconnectionalias": {
     "name": "DisassociateConnectionAlias",
     "description": "Grants permission to disassociate connection aliases from directories",
@@ -949,6 +1534,44 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "disassociateworkspaceagenticconnectors": {
+    "name": "DisassociateWorkspaceAgenticConnectors",
+    "description": "Grants permission to disassociate agentic connectors from an agentic WorkSpace",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "workspaceid",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "disassociateworkspaceagenticcontexts": {
+    "name": "DisassociateWorkspaceAgenticContexts",
+    "description": "Grants permission to disassociate agentic contexts from an agentic WorkSpace",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "agenticcontext",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      },
+      {
+        "name": "workspaceid",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "disassociateworkspaceapplication": {
     "name": "DisassociateWorkspaceApplication",
     "description": "Grants permission to disassociate a workspace application from a WorkSpace",
@@ -972,11 +1595,64 @@
     ],
     "dependentActions": []
   },
+  "disassociateworkspacemodels": {
+    "name": "DisassociateWorkspaceModels",
+    "description": "Grants permission to disassociate models from an agentic WorkSpace",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "workspaceid",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "getaccountlink": {
     "name": "GetAccountLink",
     "description": "Grants permission to retrieve a link with another AWS Account for sharing configuration for WorkSpaces BYOL",
     "accessLevel": "Read",
     "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getagenticaccountsetup": {
+    "name": "GetAgenticAccountSetup",
+    "description": "Grants permission to retrieve the status of agentic account setup",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getagenticcontext": {
+    "name": "GetAgenticContext",
+    "description": "Grants permission to retrieve the content of an agentic context",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "agenticcontext",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getagenticworkspaceconfiguration": {
+    "name": "GetAgenticWorkspaceConfiguration",
+    "description": "Grants permission to retrieve the agentic configuration of a WorkSpace",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "workspaceid",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
     "conditionKeys": [],
     "dependentActions": []
   },
@@ -1025,9 +1701,65 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "listaccountmodels": {
+    "name": "ListAccountModels",
+    "description": "Grants permission to list the models enabled for agentic WorkSpaces in your account",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listagentenforcedpolicies": {
+    "name": "ListAgentEnforcedPolicies",
+    "description": "Grants permission to list agent-enforced policies",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listagenticconnectors": {
+    "name": "ListAgenticConnectors",
+    "description": "Grants permission to list agentic connectors",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listagenticcontexts": {
+    "name": "ListAgenticContexts",
+    "description": "Grants permission to list agentic contexts",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listagenticpersonaconfigurations": {
+    "name": "ListAgenticPersonaConfigurations",
+    "description": "Grants permission to list agentic persona configurations",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "listavailablemanagementcidrranges": {
     "name": "ListAvailableManagementCidrRanges",
     "description": "Grants permission to list the available CIDR ranges for enabling Bring Your Own License (BYOL) for WorkSpaces accounts",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listsupportedmodels": {
+    "name": "ListSupportedModels",
+    "description": "Grants permission to list the models supported for agentic WorkSpaces",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listworkspaceenforcedpolicies": {
+    "name": "ListWorkspaceEnforcedPolicies",
+    "description": "Grants permission to list WorkSpace-enforced policies",
     "accessLevel": "List",
     "resourceTypes": [],
     "conditionKeys": [],
@@ -1298,6 +2030,14 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "startagenticaccountsetup": {
+    "name": "StartAgenticAccountSetup",
+    "description": "Grants permission to start agentic account setup",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "startworkspaces": {
     "name": "StartWorkspaces",
     "description": "Grants permission to start AutoStop WorkSpaces",
@@ -1408,6 +2148,14 @@
   "terminateworkspacespoolsession": {
     "name": "TerminateWorkspacesPoolSession",
     "description": "Grants permission to terminate a WorkSpaces Pool session",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updateagenticconnectoractivationstatus": {
+    "name": "UpdateAgenticConnectorActivationStatus",
+    "description": "Grants permission to activate or deactivate an agentic connector in your account",
     "accessLevel": "Write",
     "resourceTypes": [],
     "conditionKeys": [],

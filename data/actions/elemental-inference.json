@@ -36,6 +36,43 @@
     ],
     "dependentActions": []
   },
+  "createfunction": {
+    "name": "CreateFunction",
+    "description": "Grants permission to create a new inference function",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
+    "dependentActions": []
+  },
+  "createquestionset": {
+    "name": "CreateQuestionSet",
+    "description": "Grants permission to create a new question set",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
+    "dependentActions": []
+  },
+  "createquestionsetversion": {
+    "name": "CreateQuestionSetVersion",
+    "description": "Grants permission to create a version of a question set",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "question-set",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "createscheduleaction": {
     "name": "CreateScheduleAction",
     "description": "Grants permission to create a schedule action for a feed",
@@ -88,6 +125,51 @@
     "resourceTypes": [
       {
         "name": "feed",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deletefunction": {
+    "name": "DeleteFunction",
+    "description": "Grants permission to delete an inference function",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "function",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deletequestionset": {
+    "name": "DeleteQuestionSet",
+    "description": "Grants permission to delete a question set",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "question-set",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deletequestionsetversion": {
+    "name": "DeleteQuestionSetVersion",
+    "description": "Grants permission to delete a version of a question set",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "question-set",
         "required": true,
         "conditionKeys": [],
         "dependentActions": []
@@ -186,6 +268,21 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "getfunction": {
+    "name": "GetFunction",
+    "description": "Grants permission to get inference function details",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "function",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "getmetadata": {
     "name": "GetMetadata",
     "description": "Grants permission to retrieve metadata for a specific feed output",
@@ -193,6 +290,21 @@
     "resourceTypes": [
       {
         "name": "feed",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getquestionset": {
+    "name": "GetQuestionSet",
+    "description": "Grants permission to get question set details",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "question-set",
         "required": true,
         "conditionKeys": [],
         "dependentActions": []
@@ -212,6 +324,37 @@
   "listfeeds": {
     "name": "ListFeeds",
     "description": "Grants permission to list feeds in the account",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listfunctions": {
+    "name": "ListFunctions",
+    "description": "Grants permission to list inference functions in the account",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listquestionsetversions": {
+    "name": "ListQuestionSetVersions",
+    "description": "Grants permission to list the versions of a question set",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "question-set",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listquestionsets": {
+    "name": "ListQuestionSets",
+    "description": "Grants permission to list question sets in the account",
     "accessLevel": "List",
     "resourceTypes": [],
     "conditionKeys": [],
@@ -288,6 +431,12 @@
         "dependentActions": []
       },
       {
+        "name": "function",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "question-set",
         "required": false,
         "conditionKeys": [],
@@ -313,6 +462,12 @@
       },
       {
         "name": "feed",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "function",
         "required": false,
         "conditionKeys": [],
         "dependentActions": []
@@ -351,6 +506,36 @@
     "resourceTypes": [
       {
         "name": "feed",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updatefunction": {
+    "name": "UpdateFunction",
+    "description": "Grants permission to update inference function configuration",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "function",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updatequestionset": {
+    "name": "UpdateQuestionSet",
+    "description": "Grants permission to update a question set",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "question-set",
         "required": true,
         "conditionKeys": [],
         "dependentActions": []

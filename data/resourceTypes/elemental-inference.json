@@ -12,5 +12,19 @@
     "conditionKeys": [
       "aws:ResourceTag/${TagKey}"
     ]
+  },
+  "function": {
+    "key": "function",
+    "arn": "arn:${Partition}:elemental-inference:${Region}:${Account}:function/${Id}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  },
+  "question-set": {
+    "key": "question-set",
+    "arn": "arn:${Partition}:elemental-inference:${Region}:${Account}:question-set/${Id}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
   }
 }

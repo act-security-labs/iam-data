@@ -41,7 +41,7 @@
   },
   "bedrock-agentcore:discoveryurl": {
     "key": "bedrock-agentcore:DiscoveryUrl",
-    "description": "Filters access by the authorizerConfiguration.customJWTAuthorizer.discoveryUrl attribute of a Gateway",
+    "description": "Filters access by the authorizerConfiguration.customJWTAuthorizer.discoveryUrl attribute of a Gateway or a Payment Manager",
     "type": "String"
   },
   "bedrock-agentcore:gatewayauthorizertype": {

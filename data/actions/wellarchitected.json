@@ -7,6 +7,14 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "listagentcontextsuggestions": {
+    "name": "ListAgentContextSuggestions",
+    "description": "Grants permission to list application context suggestions for the calling account in the AWS Well-Architected Agent console",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "associatelenses": {
     "name": "AssociateLenses",
     "description": "Grants permission to associate a lens to the specified workload",

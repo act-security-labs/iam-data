@@ -41,6 +41,21 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "putrecordvisibilityconfiguration": {
+    "name": "PutRecordVisibilityConfiguration",
+    "description": "Grants permission to set, replace, or remove a registry's record visibility configuration through CreateRegistry or UpdateRegistry",
+    "accessLevel": "Permissions management, Write",
+    "resourceTypes": [
+      {
+        "name": "registry",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "putresourcepolicy": {
     "name": "PutResourcePolicy",
     "description": "Grants permission to set a resource-based policy for a specified resource",
@@ -368,6 +383,21 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "quarantineregisteredworkload": {
+    "name": "QuarantineRegisteredWorkload",
+    "description": "Grants permission to quarantine the workload that a registry record describes, denying its invocation until the quarantine is lifted",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "registry-record",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "searchdiscoverableregistryrecords": {
     "name": "SearchDiscoverableRegistryRecords",
     "description": "Grants permission to search for registry records",
@@ -426,6 +456,21 @@
       "aws:RequestTag/${TagKey}",
       "aws:TagKeys"
     ],
+    "dependentActions": []
+  },
+  "unquarantineregisteredworkload": {
+    "name": "UnquarantineRegisteredWorkload",
+    "description": "Grants permission to lift the quarantine on the workload that a registry record describes, restoring its invocation",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "registry-record",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
     "dependentActions": []
   },
   "untagresource": {

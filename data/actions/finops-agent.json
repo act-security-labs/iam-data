@@ -46,7 +46,7 @@
   },
   "createagentspace": {
     "name": "CreateAgentSpace",
-    "description": "Grants permission to create a new FinOps Agent workspace",
+    "description": "Grants permission to create a new Ops Agent for FinOps workspace",
     "accessLevel": "Write",
     "resourceTypes": [],
     "conditionKeys": [],
@@ -90,7 +90,7 @@
   },
   "createconversation": {
     "name": "CreateConversation",
-    "description": "Grants permission to create a new conversation with the FinOps Agent",
+    "description": "Grants permission to create a new conversation with the agent",
     "accessLevel": "Write",
     "resourceTypes": [
       {
@@ -128,7 +128,7 @@
   },
   "createonetimeloginsession": {
     "name": "CreateOneTimeLoginSession",
-    "description": "Grants permission to create a one-time login session for the FinOps Agent web application",
+    "description": "Grants permission to create a one-time login session for the Ops Agent for FinOps web application",
     "accessLevel": "Write",
     "resourceTypes": [
       {
@@ -173,7 +173,7 @@
   },
   "deleteagentspace": {
     "name": "DeleteAgentSpace",
-    "description": "Grants permission to delete a FinOps Agent workspace",
+    "description": "Grants permission to delete an Ops Agent for FinOps workspace",
     "accessLevel": "Write",
     "resourceTypes": [
       {
@@ -278,7 +278,7 @@
   },
   "getagentspace": {
     "name": "GetAgentSpace",
-    "description": "Grants permission to view details of a FinOps Agent workspace",
+    "description": "Grants permission to view details of an Ops Agent for FinOps workspace",
     "accessLevel": "Read",
     "resourceTypes": [
       {
@@ -398,7 +398,7 @@
   },
   "getorganizationaccess": {
     "name": "GetOrganizationAccess",
-    "description": "Grants permission to view the organization-wide access setting for FinOps Agent",
+    "description": "Grants permission to view the organization-wide access setting in AWS Ops Agent for FinOps",
     "accessLevel": "Read",
     "resourceTypes": [],
     "conditionKeys": [],
@@ -436,7 +436,7 @@
   },
   "listagentspaces": {
     "name": "ListAgentSpaces",
-    "description": "Grants permission to list all FinOps Agent workspaces in the account",
+    "description": "Grants permission to list all Ops Agent for FinOps workspaces in the account",
     "accessLevel": "List",
     "resourceTypes": [],
     "conditionKeys": [],
@@ -617,7 +617,7 @@
   },
   "updateagentspace": {
     "name": "UpdateAgentSpace",
-    "description": "Grants permission to update a FinOps Agent workspace configuration",
+    "description": "Grants permission to update an Ops Agent for FinOps workspace configuration",
     "accessLevel": "Write",
     "resourceTypes": [
       {
@@ -677,7 +677,7 @@
   },
   "updateorganizationaccess": {
     "name": "UpdateOrganizationAccess",
-    "description": "Grants permission to enable or disable organization-wide access for FinOps Agent",
+    "description": "Grants permission to enable or disable organization-wide access in AWS Ops Agent for FinOps",
     "accessLevel": "Write",
     "resourceTypes": [],
     "conditionKeys": [],

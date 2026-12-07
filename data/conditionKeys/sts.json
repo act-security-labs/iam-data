@@ -499,6 +499,11 @@
     "description": "Filters access by TaskPolicyARN",
     "type": "ARN"
   },
+  "sts:tokentype": {
+    "key": "sts:TokenType",
+    "description": "Filters access by the token type that is passed in the request",
+    "type": "String"
+  },
   "sts:transitivetagkeys": {
     "key": "sts:TransitiveTagKeys",
     "description": "Filters access by the transitive tag keys that are passed in the request",

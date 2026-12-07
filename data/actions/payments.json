@@ -37,6 +37,32 @@
     ],
     "dependentActions": []
   },
+  "createpaymentsmanagerintegration": {
+    "name": "CreatePaymentsManagerIntegration",
+    "description": "Grants permission to create an AWS Payments Manager integration",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
+    "dependentActions": []
+  },
+  "createpaymentsmanagerintegrationuser": {
+    "name": "CreatePaymentsManagerIntegrationUser",
+    "description": "Grants permission to add a user to an AWS Payments Manager integration",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "payments-manager-integration",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "deleteconnectedaccount": {
     "name": "DeleteConnectedAccount",
     "description": "Grants permission to delete a connected account",
@@ -57,6 +83,36 @@
     "description": "Grants permission to delete a payment instrument",
     "accessLevel": "Write",
     "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deletepaymentsmanagerintegration": {
+    "name": "DeletePaymentsManagerIntegration",
+    "description": "Grants permission to delete an AWS Payments Manager integration",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "payments-manager-integration",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deletepaymentsmanagerintegrationuser": {
+    "name": "DeletePaymentsManagerIntegrationUser",
+    "description": "Grants permission to remove a user from an AWS Payments Manager integration",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "payments-manager-integration",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
     "conditionKeys": [],
     "dependentActions": []
   },
@@ -112,6 +168,21 @@
     "description": "Grants permission to view payment information, such as payment status, payment history, payments due, financing details, financial records and account balances, including through the GetFinancialRecord, BatchGetFinancialRecord, ListFinancialRecords, and GetAccountBalance APIs",
     "accessLevel": "Read",
     "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getpaymentsmanagerintegration": {
+    "name": "GetPaymentsManagerIntegration",
+    "description": "Grants permission to get information about an AWS Payments Manager integration",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "payments-manager-integration",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
     "conditionKeys": [],
     "dependentActions": []
   },
@@ -171,6 +242,29 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "listpaymentsmanagerintegrationusers": {
+    "name": "ListPaymentsManagerIntegrationUsers",
+    "description": "Grants permission to list users of an AWS Payments Manager integration",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "payments-manager-integration",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listpaymentsmanagerintegrations": {
+    "name": "ListPaymentsManagerIntegrations",
+    "description": "Grants permission to list AWS Payments Manager integrations",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "listtagsforresource": {
     "name": "ListTagsForResource",
     "description": "Grants permission to list tags on a payment resource",
@@ -184,6 +278,12 @@
       },
       {
         "name": "payment-instrument",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "payments-manager-integration",
         "required": false,
         "conditionKeys": [],
         "dependentActions": []
@@ -216,6 +316,12 @@
         "required": false,
         "conditionKeys": [],
         "dependentActions": []
+      },
+      {
+        "name": "payments-manager-integration",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
       }
     ],
     "conditionKeys": [
@@ -237,6 +343,12 @@
       },
       {
         "name": "payment-instrument",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "payments-manager-integration",
         "required": false,
         "conditionKeys": [],
         "dependentActions": []
@@ -268,6 +380,21 @@
     "description": "Grants permission to update payment preferences (preferred payment currency, preferred payment method, etc.)",
     "accessLevel": "Write",
     "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updatepaymentsmanagerintegration": {
+    "name": "UpdatePaymentsManagerIntegration",
+    "description": "Grants permission to update an AWS Payments Manager integration",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "payments-manager-integration",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
     "conditionKeys": [],
     "dependentActions": []
   },

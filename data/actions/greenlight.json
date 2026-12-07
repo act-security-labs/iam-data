@@ -1,0 +1,29 @@
+{
+  "analyzepolicies": {
+    "name": "AnalyzePolicies",
+    "description": "Grants permission to analyze a policy set for redundant policies, actions that can never be called, and actions that are unrestricted",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "checkaction": {
+    "name": "CheckAction",
+    "description": "Grants permission to check whether a call, or a class of calls, is always or sometimes permitted or denied by a policy set",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "simulatepolicies": {
+    "name": "SimulatePolicies",
+    "description": "Grants permission to simulate a set of policies against a sequence of agent tool calls",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [
+      "greenlight:SimulationEventSourceBucket",
+      "greenlight:SimulationResultsBucket"
+    ],
+    "dependentActions": []
+  }
+}

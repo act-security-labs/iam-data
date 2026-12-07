@@ -1175,6 +1175,26 @@
     ],
     "dependentActions": []
   },
+  "getbenefitqualification": {
+    "name": "GetBenefitQualification",
+    "description": "Grants permission to get the qualification status of a benefit in AWS Partner Central",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "Benefit",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}",
+      "partnercentral:Catalog",
+      "partnercentral:FulfillmentTypes",
+      "partnercentral:Programs"
+    ],
+    "dependentActions": []
+  },
   "getbusinessplan": {
     "name": "GetBusinessPlan",
     "description": "Grants permission to retrieve business plan details in AWS Partner Central",

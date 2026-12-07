@@ -807,9 +807,25 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "preparepunchoutorder": {
+    "name": "PreparePunchoutOrder",
+    "description": "Grants permission to prepare a punchout order that sends an approved agreement request to a procurement system",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "putprocurementsystemconfiguration": {
     "name": "PutProcurementSystemConfiguration",
     "description": "Grants permission to create or update the Procurement System integration configuration (e.g. Coupa) for the individual account, or for the entire AWS Organization if one exists. This action can only be performed by the master account if using an AWS Organization",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "resolvepunchoutconnection": {
+    "name": "ResolvePunchoutConnection",
+    "description": "Grants permission to resolve the procurement system connections that an agreement request can be submitted to through punchout",
     "accessLevel": "Write",
     "resourceTypes": [],
     "conditionKeys": [],

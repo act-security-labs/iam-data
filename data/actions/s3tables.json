@@ -1,4 +1,19 @@
 {
+  "getstoragelensdashboard": {
+    "name": "GetStorageLensDashboard",
+    "description": "Grants permission to get an Amazon S3 Storage Lens for Tables dashboard",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "StorageLens",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "gettabledata": {
     "name": "GetTableData",
     "description": "Grants permission to read metadata and data objects from a table storage endpoint using S3 APIs",
@@ -51,6 +66,25 @@
       "s3tables:KMSKeyArn",
       "s3tables:SSEAlgorithm",
       "s3tables:namespace"
+    ],
+    "dependentActions": []
+  },
+  "puttablestorageclass": {
+    "name": "PutTableStorageClass",
+    "description": "Grants permission to set or update the storage class configuration for a table",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "Table",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "s3tables:StorageClass",
+      "s3tables:namespace",
+      "s3tables:tableName"
     ],
     "dependentActions": []
   },
@@ -148,6 +182,23 @@
     ],
     "conditionKeys": [
       "s3tables:namespace"
+    ],
+    "dependentActions": []
+  },
+  "deletestoragelensconfiguration": {
+    "name": "DeleteStorageLensConfiguration",
+    "description": "Grants permission to delete an Amazon S3 Storage Lens for Tables configuration",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "StorageLens",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
     ],
     "dependentActions": []
   },
@@ -298,6 +349,24 @@
     ],
     "dependentActions": []
   },
+  "getchannel": {
+    "name": "GetChannel",
+    "description": "Grants permission to get the current state of a table's channel",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "Table",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "s3tables:namespace",
+      "s3tables:tableName"
+    ],
+    "dependentActions": []
+  },
   "getnamespace": {
     "name": "GetNamespace",
     "description": "Grants permission to get a namespace",
@@ -312,6 +381,23 @@
     ],
     "conditionKeys": [
       "s3tables:namespace"
+    ],
+    "dependentActions": []
+  },
+  "getstoragelensconfiguration": {
+    "name": "GetStorageLensConfiguration",
+    "description": "Grants permission to get an Amazon S3 Storage Lens for Tables configuration",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "StorageLens",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
     ],
     "dependentActions": []
   },
@@ -668,6 +754,14 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "liststoragelensconfigurations": {
+    "name": "ListStorageLensConfigurations",
+    "description": "Grants permission to list Amazon S3 Storage Lens for Tables configurations",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "listtablebuckets": {
     "name": "ListTableBuckets",
     "description": "Grants permission to list table buckets",
@@ -725,6 +819,12 @@
     "accessLevel": "List",
     "resourceTypes": [
       {
+        "name": "StorageLens",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "Table",
         "required": false,
         "conditionKeys": [],
@@ -740,6 +840,25 @@
     "conditionKeys": [
       "aws:ResourceTag/${TagKey}",
       "s3tables:TableBucketTag/${TagKey}"
+    ],
+    "dependentActions": []
+  },
+  "putstoragelensconfiguration": {
+    "name": "PutStorageLensConfiguration",
+    "description": "Grants permission to create or update an Amazon S3 Storage Lens for Tables configuration",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "StorageLens",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:ResourceTag/${TagKey}",
+      "aws:TagKeys"
     ],
     "dependentActions": []
   },
@@ -925,25 +1044,6 @@
     ],
     "dependentActions": []
   },
-  "puttablestorageclass": {
-    "name": "PutTableStorageClass",
-    "description": "Grants permission to set or update the storage class configuration for a table",
-    "accessLevel": "Write",
-    "resourceTypes": [
-      {
-        "name": "Table",
-        "required": true,
-        "conditionKeys": [],
-        "dependentActions": []
-      }
-    ],
-    "conditionKeys": [
-      "s3tables:StorageClass",
-      "s3tables:namespace",
-      "s3tables:tableName"
-    ],
-    "dependentActions": []
-  },
   "renametable": {
     "name": "RenameTable",
     "description": "Grants permission to rename a table or move a table across namespaces",
@@ -1009,6 +1109,12 @@
     "accessLevel": "Tagging, Write",
     "resourceTypes": [
       {
+        "name": "StorageLens",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "Table",
         "required": false,
         "conditionKeys": [],
@@ -1034,6 +1140,12 @@
     "description": "Grants permission to untag a S3 Tables resource",
     "accessLevel": "Tagging, Write",
     "resourceTypes": [
+      {
+        "name": "StorageLens",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
       {
         "name": "Table",
         "required": false,

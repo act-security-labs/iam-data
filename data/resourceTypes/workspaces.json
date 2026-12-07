@@ -1,4 +1,29 @@
 {
+  "account": {
+    "key": "account",
+    "arn": "arn:${Partition}:workspaces:${Region}:${Account}:account/${AccountId}"
+  },
+  "agentenforcedpolicy": {
+    "key": "agentenforcedpolicy",
+    "arn": "arn:${Partition}:workspaces:${Region}:${Account}:agent-enforced-policy/${AgentEnforcedPolicyId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  },
+  "agenticcontext": {
+    "key": "agenticcontext",
+    "arn": "arn:${Partition}:workspaces:${Region}:${Account}:agenticcontext/${AgenticContextId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  },
+  "agenticpersonaconfiguration": {
+    "key": "agenticpersonaconfiguration",
+    "arn": "arn:${Partition}:workspaces:${Region}:${Account}:agenticpersonaconfiguration/${AgenticPersonaConfigurationId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  },
   "certificateid": {
     "key": "certificateid",
     "arn": "arn:${Partition}:workspaces:${Region}:${Account}:workspacecertificate/${CertificateId}",
@@ -30,6 +55,13 @@
   "workspacebundle": {
     "key": "workspacebundle",
     "arn": "arn:${Partition}:workspaces:${Region}:${Account}:workspacebundle/${BundleId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  },
+  "workspaceenforcedpolicy": {
+    "key": "workspaceenforcedpolicy",
+    "arn": "arn:${Partition}:workspaces:${Region}:${Account}:workspace-enforced-policy/${WorkspaceEnforcedPolicyId}",
     "conditionKeys": [
       "aws:ResourceTag/${TagKey}"
     ]

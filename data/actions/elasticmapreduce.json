@@ -728,6 +728,14 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "getsystemtablesconfiguration": {
+    "name": "GetSystemTablesConfiguration",
+    "description": "Grants permission to retrieve the Amazon EMR system tables configuration for the AWS account in the Region",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "listbootstrapactions": {
     "name": "ListBootstrapActions",
     "description": "Grants permission to get details about the bootstrap actions associated with a cluster",
@@ -969,6 +977,14 @@
         "dependentActions": []
       }
     ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "putsystemtablesconfiguration": {
+    "name": "PutSystemTablesConfiguration",
+    "description": "Grants permission to enable or disable Amazon EMR system tables for the AWS account in the Region",
+    "accessLevel": "Write",
+    "resourceTypes": [],
     "conditionKeys": [],
     "dependentActions": []
   },

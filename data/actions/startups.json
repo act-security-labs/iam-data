@@ -1,9 +1,47 @@
 {
+  "getbenefitredemption": {
+    "name": "GetBenefitRedemption",
+    "description": "Grants permission to read a benefit redemption request",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "benefit-redemption",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "getspendsummary": {
     "name": "GetSpendSummary",
     "description": "Grants permission to summarize billing, cost, and cost forecast information for which you have permissions",
     "accessLevel": "Read",
     "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listbenefitredemptions": {
+    "name": "ListBenefitRedemptions",
+    "description": "Grants permission to list benefit redemption requests",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "startbenefitredemption": {
+    "name": "StartBenefitRedemption",
+    "description": "Grants permission to request a startup-exclusive benefit",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "benefit-redemption",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
     "conditionKeys": [],
     "dependentActions": []
   }

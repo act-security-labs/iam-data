@@ -145,6 +145,30 @@
     ],
     "dependentActions": []
   },
+  "deletemembercertificate": {
+    "name": "DeleteMemberCertificate",
+    "description": "Grants permission to delete a certificate in a member account",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [
+      "acm:MemberAccountId",
+      "acm:MemberRegion",
+      "acm:MemberResourceArn"
+    ],
+    "dependentActions": []
+  },
+  "deletemembercertificateauthority": {
+    "name": "DeleteMemberCertificateAuthority",
+    "description": "Grants permission to delete a certificate authority in a member account",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [
+      "acm:MemberAccountId",
+      "acm:MemberRegion",
+      "acm:MemberResourceArn"
+    ],
+    "dependentActions": []
+  },
   "describeacmeaccount": {
     "name": "DescribeAcmeAccount",
     "description": "Grants permission to retrieve details of an ACME account",
@@ -285,6 +309,22 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "getinventoryconfiguration": {
+    "name": "GetInventoryConfiguration",
+    "description": "Grants permission to retrieve the certificate inventory configuration for the organization",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getinventoryinsights": {
+    "name": "GetInventoryInsights",
+    "description": "Grants permission to retrieve certificate inventory insights for the organization",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "importcertificate": {
     "name": "ImportCertificate",
     "description": "Grants permission to import a 3rd party certificate into AWS Certificate Manager (ACM)",
@@ -385,6 +425,30 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "listinventoryfindings": {
+    "name": "ListInventoryFindings",
+    "description": "Grants permission to retrieve certificate inventory health findings for the organization",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listinventoryrelatedresources": {
+    "name": "ListInventoryRelatedResources",
+    "description": "Grants permission to list related resources for a certificate in the organization inventory",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listinventoryusages": {
+    "name": "ListInventoryUsages",
+    "description": "Grants permission to list certificate usages in the organization inventory",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "listtagsforcertificate": {
     "name": "ListTagsForCertificate",
     "description": "Grants permission to lists the tags that have been associated with a certificate",
@@ -441,6 +505,14 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "putinventoryconfiguration": {
+    "name": "PutInventoryConfiguration",
+    "description": "Grants permission to update the certificate inventory configuration for the organization",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "removetagsfromcertificate": {
     "name": "RemoveTagsFromCertificate",
     "description": "Grants permission to remove one or more tags from a certificate",
@@ -474,6 +546,18 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "renewmembercertificate": {
+    "name": "RenewMemberCertificate",
+    "description": "Grants permission to renew a certificate in a member account",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [
+      "acm:MemberAccountId",
+      "acm:MemberRegion",
+      "acm:MemberResourceArn"
+    ],
+    "dependentActions": []
+  },
   "requestcertificate": {
     "name": "RequestCertificate",
     "description": "Grants permission to requests a public or private certificate",
@@ -505,6 +589,18 @@
       }
     ],
     "conditionKeys": [],
+    "dependentActions": []
+  },
+  "restoremembercertificateauthority": {
+    "name": "RestoreMemberCertificateAuthority",
+    "description": "Grants permission to restore a certificate authority in a member account",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [
+      "acm:MemberAccountId",
+      "acm:MemberRegion",
+      "acm:MemberResourceArn"
+    ],
     "dependentActions": []
   },
   "revokeacmeaccount": {
@@ -559,9 +655,41 @@
     ],
     "dependentActions": []
   },
+  "revokemembercertificate": {
+    "name": "RevokeMemberCertificate",
+    "description": "Grants permission to revoke a certificate in a member account",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [
+      "acm:MemberAccountId",
+      "acm:MemberRegion",
+      "acm:MemberResourceArn"
+    ],
+    "dependentActions": []
+  },
+  "revokememberissuedcertificate": {
+    "name": "RevokeMemberIssuedCertificate",
+    "description": "Grants permission to revoke a certificate issued by a certificate authority in a member account",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [
+      "acm:MemberAccountId",
+      "acm:MemberRegion",
+      "acm:MemberResourceArn"
+    ],
+    "dependentActions": []
+  },
   "searchcertificates": {
     "name": "SearchCertificates",
     "description": "Grants permission to retrieve a list of certificates matching search criteria",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "searchinventory": {
+    "name": "SearchInventory",
+    "description": "Grants permission to search certificate inventory across the organization",
     "accessLevel": "List",
     "resourceTypes": [],
     "conditionKeys": [],
@@ -703,6 +831,30 @@
     ],
     "conditionKeys": [
       "acm:ValidationMethod"
+    ],
+    "dependentActions": []
+  },
+  "updatemembercertificateauthority": {
+    "name": "UpdateMemberCertificateAuthority",
+    "description": "Grants permission to update a certificate authority in a member account",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [
+      "acm:MemberAccountId",
+      "acm:MemberRegion",
+      "acm:MemberResourceArn"
+    ],
+    "dependentActions": []
+  },
+  "updatemembercertificateoptions": {
+    "name": "UpdateMemberCertificateOptions",
+    "description": "Grants permission to update certificate options in a member account",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [
+      "acm:MemberAccountId",
+      "acm:MemberRegion",
+      "acm:MemberResourceArn"
     ],
     "dependentActions": []
   }

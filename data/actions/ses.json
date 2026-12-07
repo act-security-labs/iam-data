@@ -433,6 +433,12 @@
         "dependentActions": []
       },
       {
+        "name": "multi-region-endpoint",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "template",
         "required": false,
         "conditionKeys": [],
@@ -723,6 +729,12 @@
         "dependentActions": []
       },
       {
+        "name": "multi-region-endpoint",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "template",
         "required": false,
         "conditionKeys": [],
@@ -785,6 +797,12 @@
       },
       {
         "name": "mailmanager-archive",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "multi-region-endpoint",
         "required": false,
         "conditionKeys": [],
         "dependentActions": []
@@ -2758,8 +2776,7 @@
       }
     ],
     "conditionKeys": [
-      "aws:RequestTag/${TagKey}",
-      "aws:TagKeys",
+      "aws:ResourceTag/${TagKey}",
       "ses:ApiVersion"
     ],
     "dependentActions": []
@@ -3584,7 +3601,7 @@
       },
       {
         "name": "template",
-        "required": true,
+        "required": false,
         "conditionKeys": [],
         "dependentActions": []
       }

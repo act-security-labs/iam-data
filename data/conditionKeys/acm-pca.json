@@ -1,8 +1,183 @@
 {
+  "acm-pca:replicaregion": {
+    "key": "acm-pca:ReplicaRegion",
+    "description": "Filters access by the AWS Region in which a replica of a multi-Region CA is created",
+    "type": "String"
+  },
   "acm-pca:templatearn": {
     "key": "acm-pca:TemplateArn",
     "description": "Filters access by the arn of the certificate template used in Issue Certificate request",
     "type": "ARN"
+  },
+  "acm-pca:x509ext/basicconstraints/ca": {
+    "key": "acm-pca:x509Ext/BasicConstraints/CA",
+    "description": "Filters access by the CA flag in the Basic Constraints extension of the To-Be-Signed certificate",
+    "type": "Bool"
+  },
+  "acm-pca:x509ext/basicconstraints/critical": {
+    "key": "acm-pca:x509Ext/BasicConstraints/critical",
+    "description": "Filters access by whether the Basic Constraints extension is marked critical in the To-Be-Signed certificate",
+    "type": "Bool"
+  },
+  "acm-pca:x509ext/basicconstraints/pathlen": {
+    "key": "acm-pca:x509Ext/BasicConstraints/pathLen",
+    "description": "Filters access by the path length constraint in the Basic Constraints extension of the To-Be-Signed certificate",
+    "type": "Numeric"
+  },
+  "acm-pca:x509ext/basicconstraints/present": {
+    "key": "acm-pca:x509Ext/BasicConstraints/present",
+    "description": "Filters access by whether the Basic Constraints extension is present in the To-Be-Signed certificate",
+    "type": "Bool"
+  },
+  "acm-pca:x509ext/extendedkeyusage": {
+    "key": "acm-pca:x509Ext/ExtendedKeyUsage",
+    "description": "Filters access by the Extended Key Usage purposes, as OIDs and RFC 5280 names, in the To-Be-Signed certificate",
+    "type": "ArrayOfString"
+  },
+  "acm-pca:x509ext/extendedkeyusage/count": {
+    "key": "acm-pca:x509Ext/ExtendedKeyUsage/count",
+    "description": "Filters access by the number of Extended Key Usage purposes in the To-Be-Signed certificate",
+    "type": "Numeric"
+  },
+  "acm-pca:x509ext/extendedkeyusage/critical": {
+    "key": "acm-pca:x509Ext/ExtendedKeyUsage/critical",
+    "description": "Filters access by whether the Extended Key Usage extension is marked critical in the To-Be-Signed certificate",
+    "type": "Bool"
+  },
+  "acm-pca:x509ext/extendedkeyusage/present": {
+    "key": "acm-pca:x509Ext/ExtendedKeyUsage/present",
+    "description": "Filters access by whether the Extended Key Usage extension is present in the To-Be-Signed certificate",
+    "type": "Bool"
+  },
+  "acm-pca:x509ext/keyusage": {
+    "key": "acm-pca:x509Ext/KeyUsage",
+    "description": "Filters access by the Key Usage values in the To-Be-Signed certificate",
+    "type": "ArrayOfString"
+  },
+  "acm-pca:x509ext/keyusage/critical": {
+    "key": "acm-pca:x509Ext/KeyUsage/critical",
+    "description": "Filters access by whether the Key Usage extension is marked critical in the To-Be-Signed certificate",
+    "type": "Bool"
+  },
+  "acm-pca:x509ext/keyusage/present": {
+    "key": "acm-pca:x509Ext/KeyUsage/present",
+    "description": "Filters access by whether the Key Usage extension is present in the To-Be-Signed certificate",
+    "type": "Bool"
+  },
+  "acm-pca:x509key/algorithm": {
+    "key": "acm-pca:x509Key/algorithm",
+    "description": "Filters access by the public key algorithm in the To-Be-Signed certificate",
+    "type": "String"
+  },
+  "acm-pca:x509key/curve": {
+    "key": "acm-pca:x509Key/curve",
+    "description": "Filters access by the elliptic curve name for EC and SM2 keys in the To-Be-Signed certificate, whether the curve is designated by OID or by explicit parameters that match a named curve",
+    "type": "String"
+  },
+  "acm-pca:x509key/namedcurve": {
+    "key": "acm-pca:x509Key/namedCurve",
+    "description": "Filters access by whether the EC or SM2 public key in the To-Be-Signed certificate designates its curve by a named curve OID rather than by explicit parameters",
+    "type": "Bool"
+  },
+  "acm-pca:x509key/size": {
+    "key": "acm-pca:x509Key/size",
+    "description": "Filters access by the public key size in bits in the To-Be-Signed certificate",
+    "type": "Numeric"
+  },
+  "acm-pca:x509san/dns": {
+    "key": "acm-pca:x509SAN/DNS",
+    "description": "Filters access by the DNS names in the Subject Alternative Name extension of the To-Be-Signed certificate",
+    "type": "ArrayOfString"
+  },
+  "acm-pca:x509san/ip": {
+    "key": "acm-pca:x509SAN/IP",
+    "description": "Filters access by the IP addresses in the Subject Alternative Name extension of the To-Be-Signed certificate",
+    "type": "ArrayOfIPAddress"
+  },
+  "acm-pca:x509san/name/cn": {
+    "key": "acm-pca:x509SAN/Name/CN",
+    "description": "Filters access by the Directory Name Common Name in the Subject Alternative Name extension of the To-Be-Signed certificate",
+    "type": "ArrayOfString"
+  },
+  "acm-pca:x509san/othername/${oid}": {
+    "key": "acm-pca:x509SAN/OtherName/${OID}",
+    "description": "Filters access by the OtherName values keyed by type-id OID in the Subject Alternative Name extension of the To-Be-Signed certificate",
+    "type": "ArrayOfString"
+  },
+  "acm-pca:x509san/rfc822": {
+    "key": "acm-pca:x509SAN/RFC822",
+    "description": "Filters access by the email addresses in the Subject Alternative Name extension of the To-Be-Signed certificate",
+    "type": "ArrayOfString"
+  },
+  "acm-pca:x509san/uri": {
+    "key": "acm-pca:x509SAN/URI",
+    "description": "Filters access by the URIs in the Subject Alternative Name extension of the To-Be-Signed certificate",
+    "type": "ArrayOfString"
+  },
+  "acm-pca:x509san/count": {
+    "key": "acm-pca:x509SAN/count",
+    "description": "Filters access by the number of Subject Alternative Name entries in the To-Be-Signed certificate",
+    "type": "Numeric"
+  },
+  "acm-pca:x509san/critical": {
+    "key": "acm-pca:x509SAN/critical",
+    "description": "Filters access by whether the Subject Alternative Name extension is marked critical in the To-Be-Signed certificate",
+    "type": "Bool"
+  },
+  "acm-pca:x509san/present": {
+    "key": "acm-pca:x509SAN/present",
+    "description": "Filters access by whether the Subject Alternative Name extension is present in the To-Be-Signed certificate",
+    "type": "Bool"
+  },
+  "acm-pca:x509signature/algorithm": {
+    "key": "acm-pca:x509Signature/algorithm",
+    "description": "Filters access by the signature algorithm in the To-Be-Signed certificate",
+    "type": "String"
+  },
+  "acm-pca:x509subject/c": {
+    "key": "acm-pca:x509Subject/C",
+    "description": "Filters access by the Subject Country in the To-Be-Signed certificate",
+    "type": "ArrayOfString"
+  },
+  "acm-pca:x509subject/cn": {
+    "key": "acm-pca:x509Subject/CN",
+    "description": "Filters access by the Subject Common Name in the To-Be-Signed certificate",
+    "type": "ArrayOfString"
+  },
+  "acm-pca:x509subject/o": {
+    "key": "acm-pca:x509Subject/O",
+    "description": "Filters access by the Subject Organization in the To-Be-Signed certificate",
+    "type": "ArrayOfString"
+  },
+  "acm-pca:x509subject/ou": {
+    "key": "acm-pca:x509Subject/OU",
+    "description": "Filters access by the Subject Organizational Unit in the To-Be-Signed certificate",
+    "type": "ArrayOfString"
+  },
+  "acm-pca:x509subject/empty": {
+    "key": "acm-pca:x509Subject/empty",
+    "description": "Filters access by whether the Subject has no populated relative distinguished name in the To-Be-Signed certificate",
+    "type": "Bool"
+  },
+  "acm-pca:x509validity/durationdays": {
+    "key": "acm-pca:x509Validity/durationDays",
+    "description": "Filters access by the validity period duration in days of the To-Be-Signed certificate",
+    "type": "Numeric"
+  },
+  "acm-pca:x509validity/durationhours": {
+    "key": "acm-pca:x509Validity/durationHours",
+    "description": "Filters access by the validity period duration in hours of the To-Be-Signed certificate",
+    "type": "Numeric"
+  },
+  "acm-pca:x509validity/notafter": {
+    "key": "acm-pca:x509Validity/notAfter",
+    "description": "Filters access by the validity end date in the To-Be-Signed certificate",
+    "type": "Date"
+  },
+  "acm-pca:x509validity/notbefore": {
+    "key": "acm-pca:x509Validity/notBefore",
+    "description": "Filters access by the validity start date in the To-Be-Signed certificate",
+    "type": "Date"
   },
   "aws:requesttag/${tagkey}": {
     "key": "aws:RequestTag/${TagKey}",

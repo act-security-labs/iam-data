@@ -1,0 +1,65 @@
+{
+  "clientmount": {
+    "name": "ClientMount",
+    "description": "Grants permission to allow an NFS client read-access to a file system using an endpoint",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "file-system",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "s3files:AccessedViaMountTarget",
+      "s3files:AccessedViaRegionalEndpoint",
+      "s3files:AccessPointArn"
+    ],
+    "dependentActions": []
+  },
+  "clientrootaccess": {
+    "name": "ClientRootAccess",
+    "description": "Grants permission to allow an NFS client root-access to a file system using an endpoint",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "file-system",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "s3files:AccessedViaMountTarget",
+      "s3files:AccessedViaRegionalEndpoint",
+      "s3files:AccessPointArn"
+    ],
+    "dependentActions": []
+  },
+  "clientwrite": {
+    "name": "ClientWrite",
+    "description": "Grants permission to allow an NFS client write-access to a file system using an endpoint",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "file-system",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "s3files:AccessedViaMountTarget",
+      "s3files:AccessedViaRegionalEndpoint",
+      "s3files:AccessPointArn"
+    ],
+    "dependentActions": []
+  }
+}

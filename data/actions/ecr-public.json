@@ -1,12 +1,60 @@
 {
+  "getpremiumimage": {
+    "name": "GetPremiumImage",
+    "description": "Grants permission to pull images from a premium repository",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "entitled-repository",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "premium-repository",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "associaterepositories": {
+    "name": "AssociateRepositories",
+    "description": "Grants permission to associate a premium repository with a repository",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "premium-repository",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "repository",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "batchchecklayeravailability": {
     "name": "BatchCheckLayerAvailability",
     "description": "Grants permission to check the availability of multiple image layers in a specified registry and repository",
     "accessLevel": "Read",
     "resourceTypes": [
       {
+        "name": "premium-repository",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "repository",
-        "required": true,
+        "required": false,
         "conditionKeys": [],
         "dependentActions": []
       }
@@ -20,8 +68,14 @@
     "accessLevel": "Write",
     "resourceTypes": [
       {
+        "name": "premium-repository",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "repository",
-        "required": true,
+        "required": false,
         "conditionKeys": [],
         "dependentActions": []
       }
@@ -35,13 +89,37 @@
     "accessLevel": "Write",
     "resourceTypes": [
       {
+        "name": "premium-repository",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "repository",
-        "required": true,
+        "required": false,
         "conditionKeys": [],
         "dependentActions": []
       }
     ],
     "conditionKeys": [],
+    "dependentActions": []
+  },
+  "createpremiumrepository": {
+    "name": "CreatePremiumRepository",
+    "description": "Grants permission to create a premium repository",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "premium-repository",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
     "dependentActions": []
   },
   "createrepository": {
@@ -60,6 +138,36 @@
       "aws:RequestTag/${TagKey}",
       "aws:TagKeys"
     ],
+    "dependentActions": []
+  },
+  "deletepremiumrepository": {
+    "name": "DeletePremiumRepository",
+    "description": "Grants permission to delete a premium repository",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "premium-repository",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deletepremiumrepositorypolicy": {
+    "name": "DeletePremiumRepositoryPolicy",
+    "description": "Grants permission to delete the repository policy from a specified premium repository",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "premium-repository",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
     "dependentActions": []
   },
   "deleterepository": {
@@ -92,14 +200,80 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "describeentitledimagetags": {
+    "name": "DescribeEntitledImageTags",
+    "description": "Grants permission to describe the image tags in a premium repository that the account is entitled to pull",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "entitled-repository",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "describeentitledimages": {
+    "name": "DescribeEntitledImages",
+    "description": "Grants permission to describe the images in a premium repository that the account is entitled to pull",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "entitled-repository",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "describeentitledrepositories": {
+    "name": "DescribeEntitledRepositories",
+    "description": "Grants permission to describe the premium repositories that the account is entitled to pull",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "entitled-repository",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "describeimagescanfindings": {
+    "name": "DescribeImageScanFindings",
+    "description": "Grants permission to describe the image scan findings for an image in a repository",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "premium-repository",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "describeimagetags": {
     "name": "DescribeImageTags",
     "description": "Grants permission to describe all the image tags for a given repository",
     "accessLevel": "List",
     "resourceTypes": [
       {
+        "name": "premium-repository",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "repository",
-        "required": true,
+        "required": false,
         "conditionKeys": [],
         "dependentActions": []
       }
@@ -113,8 +287,29 @@
     "accessLevel": "Read",
     "resourceTypes": [
       {
+        "name": "premium-repository",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "repository",
-        "required": true,
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "describepremiumrepositories": {
+    "name": "DescribePremiumRepositories",
+    "description": "Grants permission to describe premium repositories in a registry",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "premium-repository",
+        "required": false,
         "conditionKeys": [],
         "dependentActions": []
       }
@@ -152,11 +347,77 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "disassociaterepositories": {
+    "name": "DisassociateRepositories",
+    "description": "Grants permission to disassociate a premium repository from a repository",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "premium-repository",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "repository",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "getauthorizationtoken": {
     "name": "GetAuthorizationToken",
     "description": "Grants permission to retrieve a token that is valid for a specified registry for 12 hours",
     "accessLevel": "Read",
     "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getdownloadurlforpublisherreport": {
+    "name": "GetDownloadUrlForPublisherReport",
+    "description": "Grants permission to retrieve the download URL for a publisher report",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "registry",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getpremiumrepositorycatalogdata": {
+    "name": "GetPremiumRepositoryCatalogData",
+    "description": "Grants permission to retrieve the catalog data associated with a premium repository",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "premium-repository",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getpremiumrepositorypolicy": {
+    "name": "GetPremiumRepositoryPolicy",
+    "description": "Grants permission to retrieve the repository policy for a specified premium repository",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "premium-repository",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
     "conditionKeys": [],
     "dependentActions": []
   },
@@ -211,7 +472,28 @@
     "accessLevel": "Write",
     "resourceTypes": [
       {
+        "name": "premium-repository",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "repository",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listpublisherreports": {
+    "name": "ListPublisherReports",
+    "description": "Grants permission to list the publisher reports for a registry",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "registry",
         "required": true,
         "conditionKeys": [],
         "dependentActions": []
@@ -226,8 +508,14 @@
     "accessLevel": "Read",
     "resourceTypes": [
       {
+        "name": "premium-repository",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "repository",
-        "required": true,
+        "required": false,
         "conditionKeys": [],
         "dependentActions": []
       }
@@ -241,7 +529,43 @@
     "accessLevel": "Write",
     "resourceTypes": [
       {
+        "name": "premium-repository",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "repository",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "putpremiumrepositorycatalogdata": {
+    "name": "PutPremiumRepositoryCatalogData",
+    "description": "Grants permission to update the catalog data associated with a premium repository",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "premium-repository",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "putpremiumrepositoryproducts": {
+    "name": "PutPremiumRepositoryProducts",
+    "description": "Grants permission to update the AWS Marketplace products associated with a premium repository",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "premium-repository",
         "required": true,
         "conditionKeys": [],
         "dependentActions": []
@@ -280,6 +604,42 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "setimagestatus": {
+    "name": "SetImageStatus",
+    "description": "Grants permission to set the status of an image in a repository",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "premium-repository",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "repository",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "setpremiumrepositorypolicy": {
+    "name": "SetPremiumRepositoryPolicy",
+    "description": "Grants permission to apply a repository policy on a specified premium repository to control access permissions",
+    "accessLevel": "Permissions management, Write",
+    "resourceTypes": [
+      {
+        "name": "premium-repository",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "setrepositorypolicy": {
     "name": "SetRepositoryPolicy",
     "description": "Grants permission to apply a repository policy on a specified repository to control access permissions",
@@ -295,14 +655,41 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "setrepositorystate": {
+    "name": "SetRepositoryState",
+    "description": "Grants permission to set the state of a repository",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "premium-repository",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "repository",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "tagresource": {
     "name": "TagResource",
     "description": "Grants permission to tag an Amazon ECR resource",
     "accessLevel": "Tagging, Write",
     "resourceTypes": [
       {
+        "name": "premium-repository",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "repository",
-        "required": true,
+        "required": false,
         "conditionKeys": [],
         "dependentActions": []
       }
@@ -319,8 +706,14 @@
     "accessLevel": "Tagging, Write",
     "resourceTypes": [
       {
+        "name": "premium-repository",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "repository",
-        "required": true,
+        "required": false,
         "conditionKeys": [],
         "dependentActions": []
       }
@@ -336,8 +729,14 @@
     "accessLevel": "Write",
     "resourceTypes": [
       {
+        "name": "premium-repository",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "repository",
-        "required": true,
+        "required": false,
         "conditionKeys": [],
         "dependentActions": []
       }

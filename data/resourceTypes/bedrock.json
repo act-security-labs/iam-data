@@ -20,6 +20,44 @@
       "aws:ResourceTag/${TagKey}"
     ]
   },
+  "agentcore-gateway": {
+    "key": "agentcore-gateway",
+    "arn": "arn:${Partition}:bedrock-agentcore:${Region}:${Account}:gateway/${GatewayId}"
+  },
+  "agentcore-runtime": {
+    "key": "agentcore-runtime",
+    "arn": "arn:${Partition}:bedrock-agentcore:${Region}:${Account}:runtime/${RuntimeId}"
+  },
+  "anthropic-agent": {
+    "key": "anthropic-agent",
+    "arn": "arn:${Partition}:bedrock:${Region}:${Account}:project/${ProjectId}/anthropic-agent/${AgentId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  },
+  "anthropic-encryption-configuration": {
+    "key": "anthropic-encryption-configuration",
+    "arn": "arn:${Partition}:bedrock:${Region}:${Account}:project/${ProjectId}/anthropic-encryption-configuration/default"
+  },
+  "anthropic-memory-store": {
+    "key": "anthropic-memory-store",
+    "arn": "arn:${Partition}:bedrock:${Region}:${Account}:project/${ProjectId}/anthropic-memory-store/${MemoryStoreId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  },
+  "anthropic-self-hosted": {
+    "key": "anthropic-self-hosted",
+    "arn": "arn:${Partition}:bedrock:${Region}:${Account}:project/${ProjectId}/anthropic-self-hosted"
+  },
+  "anthropic-session": {
+    "key": "anthropic-session",
+    "arn": "arn:${Partition}:bedrock:${Region}:${Account}:project/${ProjectId}/anthropic-session/${SessionId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}",
+      "bedrock:AnthropicAgentsCreatorRoleArn"
+    ]
+  },
   "application-inference-profile": {
     "key": "application-inference-profile",
     "arn": "arn:${Partition}:bedrock:${Region}:${Account}:application-inference-profile/${ResourceId}",
@@ -251,9 +289,20 @@
       "aws:ResourceTag/${TagKey}"
     ]
   },
+  "s3-object": {
+    "key": "s3-object",
+    "arn": "arn:${Partition}:s3:::${BucketName}/${ObjectName}"
+  },
   "session": {
     "key": "session",
     "arn": "arn:${Partition}:bedrock:${Region}:${Account}:session/${SessionId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  },
+  "smart-router": {
+    "key": "smart-router",
+    "arn": "arn:${Partition}:bedrock:${Region}:${Account}:smart-router/${ResourceId}",
     "conditionKeys": [
       "aws:ResourceTag/${TagKey}"
     ]

@@ -1,4 +1,44 @@
 {
+  "associateworkloadidentitytemplate": {
+    "name": "AssociateWorkloadIdentityTemplate",
+    "description": "Grants permission to associate a workload identity template with an organization-scoped workload identity provider",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "workload-identity-provider",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "iam:WorkloadIdentityPathPattern",
+      "iam:WorkloadIdentityPathPrefix",
+      "iam:WorkloadIdentityProviderScope",
+      "iam:WorkloadIdentityResourceScope"
+    ],
+    "dependentActions": []
+  },
+  "disassociateworkloadidentitytemplate": {
+    "name": "DisassociateWorkloadIdentityTemplate",
+    "description": "Grants permission to disassociate a workload identity template from an organization-scoped workload identity provider",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "workload-identity-provider",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "iam:WorkloadIdentityPathPattern",
+      "iam:WorkloadIdentityPathPrefix",
+      "iam:WorkloadIdentityProviderScope",
+      "iam:WorkloadIdentityResourceScope"
+    ],
+    "dependentActions": []
+  },
   "passrole": {
     "name": "PassRole",
     "description": "Grants permission to pass a role to a service",
@@ -13,6 +53,23 @@
     ],
     "conditionKeys": [
       "iam:AssociatedResourceArn",
+      "iam:PassedToService"
+    ],
+    "dependentActions": []
+  },
+  "passworkloadidentitytemplate": {
+    "name": "PassWorkloadIdentityTemplate",
+    "description": "Grants permission to pass a workload identity template to a service",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "workload-identity-template",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
       "iam:PassedToService"
     ],
     "dependentActions": []
@@ -427,6 +484,66 @@
     ],
     "dependentActions": []
   },
+  "createworkloadidentityprovider": {
+    "name": "CreateWorkloadIdentityProvider",
+    "description": "Grants permission to create a workload identity provider",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "workload-identity-provider",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys",
+      "iam:WorkloadIdentityProviderDomain",
+      "iam:WorkloadIdentityProviderScope"
+    ],
+    "dependentActions": []
+  },
+  "createworkloadidentityprovideroutboundsigner": {
+    "name": "CreateWorkloadIdentityProviderOutboundSigner",
+    "description": "Grants permission to create an outbound signer for a workload identity provider",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "workload-identity-provider",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "iam:CertificateAuthorityAccount",
+      "iam:WorkloadIdentityProviderDomain",
+      "iam:WorkloadIdentityProviderScope"
+    ],
+    "dependentActions": []
+  },
+  "createworkloadidentitytemplate": {
+    "name": "CreateWorkloadIdentityTemplate",
+    "description": "Grants permission to create a workload identity template",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "workload-identity-template",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys",
+      "iam:WorkloadIdentityPathPattern",
+      "iam:WorkloadIdentityPathPrefix",
+      "iam:WorkloadIdentityResourceScope"
+    ],
+    "dependentActions": []
+  },
   "deactivatemfadevice": {
     "name": "DeactivateMFADevice",
     "description": "Grants permission to deactivate the specified MFA device and remove its association with the IAM user for which it was originally enabled",
@@ -799,6 +916,97 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "deleteworkloadidentityprovider": {
+    "name": "DeleteWorkloadIdentityProvider",
+    "description": "Grants permission to delete a workload identity provider",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "workload-identity-provider",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "iam:WorkloadIdentityProviderDomain",
+      "iam:WorkloadIdentityProviderScope"
+    ],
+    "dependentActions": []
+  },
+  "deleteworkloadidentityprovideroutboundsigner": {
+    "name": "DeleteWorkloadIdentityProviderOutboundSigner",
+    "description": "Grants permission to delete an outbound signer from a workload identity provider",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "workload-identity-provider",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "iam:CertificateAuthorityAccount",
+      "iam:WorkloadIdentityProviderDomain",
+      "iam:WorkloadIdentityProviderScope"
+    ],
+    "dependentActions": []
+  },
+  "deleteworkloadidentityproviderresourcepolicy": {
+    "name": "DeleteWorkloadIdentityProviderResourcePolicy",
+    "description": "Grants permission to delete the resource policy of an organization-scoped workload identity provider",
+    "accessLevel": "Permissions management, Write",
+    "resourceTypes": [
+      {
+        "name": "workload-identity-provider",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "iam:WorkloadIdentityProviderDomain",
+      "iam:WorkloadIdentityProviderScope"
+    ],
+    "dependentActions": []
+  },
+  "deleteworkloadidentitytemplate": {
+    "name": "DeleteWorkloadIdentityTemplate",
+    "description": "Grants permission to delete a workload identity template",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "workload-identity-template",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "iam:WorkloadIdentityPathPrefix",
+      "iam:WorkloadIdentityResourceScope"
+    ],
+    "dependentActions": []
+  },
+  "deleteworkloadidentitytemplateattestationpolicy": {
+    "name": "DeleteWorkloadIdentityTemplateAttestationPolicy",
+    "description": "Grants permission to delete the attestation policy of a workload identity template",
+    "accessLevel": "Permissions management, Write",
+    "resourceTypes": [
+      {
+        "name": "workload-identity-template",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "iam:WorkloadIdentityPathPrefix",
+      "iam:WorkloadIdentityResourceScope"
+    ],
+    "dependentActions": []
+  },
   "detachgrouppolicy": {
     "name": "DetachGroupPolicy",
     "description": "Grants permission to detach a managed policy from the specified IAM group",
@@ -852,6 +1060,14 @@
     ],
     "dependentActions": []
   },
+  "disableorganizationlevelresources": {
+    "name": "DisableOrganizationLevelResources",
+    "description": "Grants permission to disable organization-level workload identity resources",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "disableorganizationsrootcredentialsmanagement": {
     "name": "DisableOrganizationsRootCredentialsManagement",
     "description": "Grants permission to disable the management of member account root user credentials for an organization managed under the current account",
@@ -876,6 +1092,24 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "disableworkloadidentityprovideroutboundsigner": {
+    "name": "DisableWorkloadIdentityProviderOutboundSigner",
+    "description": "Grants permission to disable an outbound signer for a workload identity provider",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "workload-identity-provider",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "iam:WorkloadIdentityProviderDomain",
+      "iam:WorkloadIdentityProviderScope"
+    ],
+    "dependentActions": []
+  },
   "enablemfadevice": {
     "name": "EnableMFADevice",
     "description": "Grants permission to enable an MFA device and associate it with the specified IAM user",
@@ -894,6 +1128,14 @@
       "iam:FIDO-certification",
       "iam:RegisterSecurityKey"
     ],
+    "dependentActions": []
+  },
+  "enableorganizationlevelresources": {
+    "name": "EnableOrganizationLevelResources",
+    "description": "Grants permission to enable organization-level workload identity resources",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
     "dependentActions": []
   },
   "enableorganizationsrootcredentialsmanagement": {
@@ -918,6 +1160,24 @@
     "accessLevel": "Write",
     "resourceTypes": [],
     "conditionKeys": [],
+    "dependentActions": []
+  },
+  "enableworkloadidentityprovideroutboundsigner": {
+    "name": "EnableWorkloadIdentityProviderOutboundSigner",
+    "description": "Grants permission to enable an outbound signer for a workload identity provider",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "workload-identity-provider",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "iam:WorkloadIdentityProviderDomain",
+      "iam:WorkloadIdentityProviderScope"
+    ],
     "dependentActions": []
   },
   "generatecredentialreport": {
@@ -1430,6 +1690,95 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "getworkloadidentityprovider": {
+    "name": "GetWorkloadIdentityProvider",
+    "description": "Grants permission to retrieve a workload identity provider",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "workload-identity-provider",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "iam:WorkloadIdentityProviderDomain",
+      "iam:WorkloadIdentityProviderScope"
+    ],
+    "dependentActions": []
+  },
+  "getworkloadidentityproviderdeletionstatus": {
+    "name": "GetWorkloadIdentityProviderDeletionStatus",
+    "description": "Grants permission to retrieve the deletion status of a workload identity provider",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "workload-identity-provider",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "iam:WorkloadIdentityProviderScope"
+    ],
+    "dependentActions": []
+  },
+  "getworkloadidentityproviderresourcepolicy": {
+    "name": "GetWorkloadIdentityProviderResourcePolicy",
+    "description": "Grants permission to retrieve the resource policy of an organization-scoped workload identity provider",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "workload-identity-provider",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "iam:WorkloadIdentityProviderDomain",
+      "iam:WorkloadIdentityProviderScope"
+    ],
+    "dependentActions": []
+  },
+  "getworkloadidentitytemplate": {
+    "name": "GetWorkloadIdentityTemplate",
+    "description": "Grants permission to retrieve a workload identity template",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "workload-identity-template",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "iam:WorkloadIdentityPathPrefix",
+      "iam:WorkloadIdentityResourceScope"
+    ],
+    "dependentActions": []
+  },
+  "getworkloadidentitytemplateattestationpolicy": {
+    "name": "GetWorkloadIdentityTemplateAttestationPolicy",
+    "description": "Grants permission to retrieve the attestation policy of a workload identity template",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "workload-identity-template",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "iam:WorkloadIdentityPathPrefix",
+      "iam:WorkloadIdentityResourceScope"
+    ],
+    "dependentActions": []
+  },
   "listaccesskeys": {
     "name": "ListAccessKeys",
     "description": "Grants permission to list information about the access key IDs that are associated with the specified IAM user",
@@ -1916,6 +2265,88 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "listworkloadidentityprovideroutboundsigners": {
+    "name": "ListWorkloadIdentityProviderOutboundSigners",
+    "description": "Grants permission to list the outbound signers of a workload identity provider",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "workload-identity-provider",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "iam:WorkloadIdentityProviderDomain",
+      "iam:WorkloadIdentityProviderScope"
+    ],
+    "dependentActions": []
+  },
+  "listworkloadidentityprovidertags": {
+    "name": "ListWorkloadIdentityProviderTags",
+    "description": "Grants permission to list the tags attached to a workload identity provider",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "workload-identity-provider",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "iam:WorkloadIdentityProviderDomain",
+      "iam:WorkloadIdentityProviderScope"
+    ],
+    "dependentActions": []
+  },
+  "listworkloadidentityproviders": {
+    "name": "ListWorkloadIdentityProviders",
+    "description": "Grants permission to list workload identity providers",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [
+      "iam:WorkloadIdentityProviderScope"
+    ],
+    "dependentActions": []
+  },
+  "listworkloadidentitytemplatetags": {
+    "name": "ListWorkloadIdentityTemplateTags",
+    "description": "Grants permission to list the tags attached to a workload identity template",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "workload-identity-template",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "iam:WorkloadIdentityPathPrefix",
+      "iam:WorkloadIdentityResourceScope"
+    ],
+    "dependentActions": []
+  },
+  "listworkloadidentitytemplates": {
+    "name": "ListWorkloadIdentityTemplates",
+    "description": "Grants permission to list the workload identity templates of a workload identity provider",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "workload-identity-provider",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "iam:WorkloadIdentityProviderScope",
+      "iam:WorkloadIdentityResourceScope"
+    ],
+    "dependentActions": []
+  },
   "putaccountproperties": {
     "name": "PutAccountProperties",
     "description": "Grants permission to set account-level properties for IAM features",
@@ -2008,6 +2439,42 @@
     ],
     "conditionKeys": [
       "iam:PermissionsBoundary"
+    ],
+    "dependentActions": []
+  },
+  "putworkloadidentityproviderresourcepolicy": {
+    "name": "PutWorkloadIdentityProviderResourcePolicy",
+    "description": "Grants permission to create or update the resource policy of an organization-scoped workload identity provider",
+    "accessLevel": "Permissions management, Write",
+    "resourceTypes": [
+      {
+        "name": "workload-identity-provider",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "iam:WorkloadIdentityProviderDomain",
+      "iam:WorkloadIdentityProviderScope"
+    ],
+    "dependentActions": []
+  },
+  "putworkloadidentitytemplateattestationpolicy": {
+    "name": "PutWorkloadIdentityTemplateAttestationPolicy",
+    "description": "Grants permission to create or update the attestation policy of a workload identity template",
+    "accessLevel": "Permissions management, Write",
+    "resourceTypes": [
+      {
+        "name": "workload-identity-template",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "iam:WorkloadIdentityPathPrefix",
+      "iam:WorkloadIdentityResourceScope"
     ],
     "dependentActions": []
   },
@@ -2329,6 +2796,46 @@
     ],
     "dependentActions": []
   },
+  "tagworkloadidentityprovider": {
+    "name": "TagWorkloadIdentityProvider",
+    "description": "Grants permission to add tags to a workload identity provider",
+    "accessLevel": "Tagging, Write",
+    "resourceTypes": [
+      {
+        "name": "workload-identity-provider",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys",
+      "iam:WorkloadIdentityProviderDomain",
+      "iam:WorkloadIdentityProviderScope"
+    ],
+    "dependentActions": []
+  },
+  "tagworkloadidentitytemplate": {
+    "name": "TagWorkloadIdentityTemplate",
+    "description": "Grants permission to add tags to a workload identity template",
+    "accessLevel": "Tagging, Write",
+    "resourceTypes": [
+      {
+        "name": "workload-identity-template",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys",
+      "iam:WorkloadIdentityPathPrefix",
+      "iam:WorkloadIdentityResourceScope"
+    ],
+    "dependentActions": []
+  },
   "untaginstanceprofile": {
     "name": "UntagInstanceProfile",
     "description": "Grants permission to remove the specified tags from the instance profile",
@@ -2462,6 +2969,44 @@
     ],
     "conditionKeys": [
       "aws:TagKeys"
+    ],
+    "dependentActions": []
+  },
+  "untagworkloadidentityprovider": {
+    "name": "UntagWorkloadIdentityProvider",
+    "description": "Grants permission to remove tags from a workload identity provider",
+    "accessLevel": "Tagging, Write",
+    "resourceTypes": [
+      {
+        "name": "workload-identity-provider",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:TagKeys",
+      "iam:WorkloadIdentityProviderDomain",
+      "iam:WorkloadIdentityProviderScope"
+    ],
+    "dependentActions": []
+  },
+  "untagworkloadidentitytemplate": {
+    "name": "UntagWorkloadIdentityTemplate",
+    "description": "Grants permission to remove tags from a workload identity template",
+    "accessLevel": "Tagging, Write",
+    "resourceTypes": [
+      {
+        "name": "workload-identity-template",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:TagKeys",
+      "iam:WorkloadIdentityPathPrefix",
+      "iam:WorkloadIdentityResourceScope"
     ],
     "dependentActions": []
   },
@@ -2729,6 +3274,25 @@
       }
     ],
     "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updateworkloadidentityprovideroutboundsigner": {
+    "name": "UpdateWorkloadIdentityProviderOutboundSigner",
+    "description": "Grants permission to update an outbound signer for a workload identity provider",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "workload-identity-provider",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "iam:CertificateAuthorityAccount",
+      "iam:WorkloadIdentityProviderDomain",
+      "iam:WorkloadIdentityProviderScope"
+    ],
     "dependentActions": []
   },
   "uploadcloudfrontpublickey": {

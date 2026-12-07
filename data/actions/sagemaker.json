@@ -24,6 +24,23 @@
     ],
     "dependentActions": []
   },
+  "createconversation": {
+    "name": "CreateConversation",
+    "description": "Grants permission to create an agent conversation",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "user-profile",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "sagemaker:AgentType"
+    ],
+    "dependentActions": []
+  },
   "createreservedcapacity": {
     "name": "CreateReservedCapacity",
     "description": "Grants permission to create a reserved capacity",
@@ -55,6 +72,23 @@
       }
     ],
     "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deleteconversation": {
+    "name": "DeleteConversation",
+    "description": "Grants permission to delete an agent conversation",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "user-profile",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "sagemaker:AgentType"
+    ],
     "dependentActions": []
   },
   "deleteresourcepolicy": {
@@ -95,10 +129,69 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "getagentsession": {
+    "name": "GetAgentSession",
+    "description": "Grants permission to return information about an agent session",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "user-profile",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "sagemaker:AgentType"
+    ],
+    "dependentActions": []
+  },
+  "getconversation": {
+    "name": "GetConversation",
+    "description": "Grants permission to return information about an agent conversation",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "user-profile",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "sagemaker:AgentType"
+    ],
+    "dependentActions": []
+  },
   "getresourcepolicy": {
     "name": "GetResourcePolicy",
     "description": "Grants AWS Resource Access Manager permission to retrieve a resource policy on a SageMaker resource that supports cross-account sharing",
     "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "invokeagent": {
+    "name": "InvokeAgent",
+    "description": "Grants permission to invoke an agent",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "user-profile",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "sagemaker:AgentType"
+    ],
+    "dependentActions": []
+  },
+  "listconversations": {
+    "name": "ListConversations",
+    "description": "Grants permission to list agent conversations",
+    "accessLevel": "List",
     "resourceTypes": [],
     "conditionKeys": [],
     "dependentActions": []
@@ -134,6 +227,36 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "moveclusternodesfrom": {
+    "name": "MoveClusterNodesFrom",
+    "description": "Grants permission to move nodes out of a SageMaker HyperPod cluster",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "cluster",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "moveclusternodesto": {
+    "name": "MoveClusterNodesTo",
+    "description": "Grants permission to move nodes into a SageMaker HyperPod cluster",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "cluster",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "putresourcepolicy": {
     "name": "PutResourcePolicy",
     "description": "Grants AWS Resource Access Manager permission to create a resource policy on a SageMaker resource that supports cross-account sharing",
@@ -157,6 +280,57 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "sendturnaction": {
+    "name": "SendTurnAction",
+    "description": "Grants permission to send an action to an agent",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "user-profile",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "sagemaker:AgentType"
+    ],
+    "dependentActions": []
+  },
+  "startagentsession": {
+    "name": "StartAgentSession",
+    "description": "Grants permission to start an agent session",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "user-profile",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "sagemaker:AgentType"
+    ],
+    "dependentActions": []
+  },
+  "updateagentsession": {
+    "name": "UpdateAgentSession",
+    "description": "Grants permission to update an agent session",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "user-profile",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "sagemaker:AgentType"
+    ],
+    "dependentActions": []
+  },
   "updateclusterinference": {
     "name": "UpdateClusterInference",
     "description": "Grants permission to update the inference operator for a SageMaker HyperPod cluster",
@@ -170,6 +344,23 @@
       }
     ],
     "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updateconversation": {
+    "name": "UpdateConversation",
+    "description": "Grants permission to update an agent conversation",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "user-profile",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "sagemaker:AgentType"
+    ],
     "dependentActions": []
   },
   "updatesharedmodel": {
@@ -218,6 +409,21 @@
       },
       {
         "name": "experiment-trial-component",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "addcandidate": {
+    "name": "AddCandidate",
+    "description": "Grants permission to add a candidate and its evaluation results to a leaderboard",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "leaderboard",
         "required": true,
         "conditionKeys": [],
         "dependentActions": []
@@ -487,6 +693,12 @@
         "dependentActions": []
       },
       {
+        "name": "leaderboard",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "mlflow-app",
         "required": false,
         "conditionKeys": [],
@@ -518,6 +730,12 @@
       },
       {
         "name": "model-explainability-job-definition",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "model-monitor-config",
         "required": false,
         "conditionKeys": [],
         "dependentActions": []
@@ -1779,6 +1997,24 @@
     ],
     "dependentActions": []
   },
+  "createleaderboard": {
+    "name": "CreateLeaderboard",
+    "description": "Grants permission to create a leaderboard",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "leaderboard",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
+    "dependentActions": []
+  },
   "createlineagegrouppolicy": {
     "name": "CreateLineageGroupPolicy",
     "description": "Grants permission to create a lineage group policy",
@@ -1930,6 +2166,24 @@
       "sagemaker:VolumeKmsKeyArn",
       "sagemaker:VpcSecurityGroupIds",
       "sagemaker:VpcSubnets"
+    ],
+    "dependentActions": []
+  },
+  "createmodelmonitorconfig": {
+    "name": "CreateModelMonitorConfig",
+    "description": "Grants permission to create an online model monitoring configuration",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "model-monitor-config",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
     ],
     "dependentActions": []
   },
@@ -2663,6 +2917,21 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "deletecandidate": {
+    "name": "DeleteCandidate",
+    "description": "Grants permission to delete a candidate from a leaderboard",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "leaderboard",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "deletecluster": {
     "name": "DeleteCluster",
     "description": "Grants permission to delete a SageMaker HyperPod cluster",
@@ -3146,6 +3415,21 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "deleteleaderboard": {
+    "name": "DeleteLeaderboard",
+    "description": "Grants permission to delete a leaderboard",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "leaderboard",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "deletelineagegrouppolicy": {
     "name": "DeleteLineageGroupPolicy",
     "description": "Grants permission to delete a lineage group policy",
@@ -3239,6 +3523,21 @@
     "resourceTypes": [
       {
         "name": "model-explainability-job-definition",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deletemodelmonitorconfig": {
+    "name": "DeleteModelMonitorConfig",
+    "description": "Grants permission to delete an online model monitoring configuration",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "model-monitor-config",
         "required": true,
         "conditionKeys": [],
         "dependentActions": []
@@ -3725,6 +4024,12 @@
         "dependentActions": []
       },
       {
+        "name": "leaderboard",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "mlflow-app",
         "required": false,
         "conditionKeys": [],
@@ -3756,6 +4061,12 @@
       },
       {
         "name": "model-explainability-job-definition",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "model-monitor-config",
         "required": false,
         "conditionKeys": [],
         "dependentActions": []
@@ -5383,6 +5694,21 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "getcandidate": {
+    "name": "GetCandidate",
+    "description": "Grants permission to return information about a candidate on a leaderboard",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "leaderboard",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "getcapacityreservationusage": {
     "name": "GetCapacityReservationUsage",
     "description": "Grants permission to return the in-use instance counts of a specified capacity reservation",
@@ -5458,11 +5784,56 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "getleaderboard": {
+    "name": "GetLeaderboard",
+    "description": "Grants permission to return information about a leaderboard",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "leaderboard",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "getlineagegrouppolicy": {
     "name": "GetLineageGroupPolicy",
     "description": "Grants permission to retreive a lineage group policy",
     "accessLevel": "Read",
     "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getmodelmonitorconfig": {
+    "name": "GetModelMonitorConfig",
+    "description": "Grants permission to return information about an online model monitoring configuration",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "model-monitor-config",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getmodelmonitorexecution": {
+    "name": "GetModelMonitorExecution",
+    "description": "Grants permission to return information about an execution of an online model monitoring configuration",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "model-monitor-config",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
     "conditionKeys": [],
     "dependentActions": []
   },
@@ -5801,6 +6172,21 @@
     "description": "Grants permission to list AutoML jobs",
     "accessLevel": "List",
     "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listcandidates": {
+    "name": "ListCandidates",
+    "description": "Grants permission to list the candidates on a leaderboard",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "leaderboard",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
     "conditionKeys": [],
     "dependentActions": []
   },
@@ -6202,6 +6588,14 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "listleaderboards": {
+    "name": "ListLeaderboards",
+    "description": "Grants permission to list the leaderboards in the account",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "listlineagegroups": {
     "name": "ListLineageGroups",
     "description": "Grants permission to list lineage groups",
@@ -6285,6 +6679,29 @@
     "description": "Grants permission to list model metadata for inference recommendations jobs",
     "accessLevel": "List",
     "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listmodelmonitorconfigs": {
+    "name": "ListModelMonitorConfigs",
+    "description": "Grants permission to list online model monitoring configurations",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listmodelmonitorexecutions": {
+    "name": "ListModelMonitorExecutions",
+    "description": "Grants permission to list the executions of an online model monitoring configuration",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "model-monitor-config",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
     "conditionKeys": [],
     "dependentActions": []
   },
@@ -6779,6 +7196,12 @@
         "dependentActions": []
       },
       {
+        "name": "leaderboard",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "mlflow-app",
         "required": false,
         "conditionKeys": [],
@@ -6810,6 +7233,12 @@
       },
       {
         "name": "model-explainability-job-definition",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "model-monitor-config",
         "required": false,
         "conditionKeys": [],
         "dependentActions": []
@@ -8285,6 +8714,21 @@
     "resourceTypes": [
       {
         "name": "model-card",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updatemodelmonitorconfig": {
+    "name": "UpdateModelMonitorConfig",
+    "description": "Grants permission to update an online model monitoring configuration",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "model-monitor-config",
         "required": true,
         "conditionKeys": [],
         "dependentActions": []

@@ -239,6 +239,24 @@
     ],
     "dependentActions": []
   },
+  "createlocalbackupvault": {
+    "name": "CreateLocalBackupVault",
+    "description": "Grants permission to create a new local backup vault for a backup appliance",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "backupVault",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
+    "dependentActions": []
+  },
   "createlogicallyairgappedbackupvault": {
     "name": "CreateLogicallyAirGappedBackupVault",
     "description": "Grants permission to create a new logically air-gapped backup vault, a logical container where backups are stored",

@@ -422,6 +422,21 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "rebindsourceserver": {
+    "name": "RebindSourceServer",
+    "description": "Grants permission to rebind a source server to a new instance after an availability zone failover",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "SourceServerResource",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "sendagentlogsfordrs": {
     "name": "SendAgentLogsForDrs",
     "description": "Grants permission to send agent logs",

@@ -19,6 +19,16 @@
     "description": "Filters access by the ARN of the access point used to mount the file system",
     "type": "ARN"
   },
+  "s3files:accessedviamounttarget": {
+    "key": "s3files:AccessedViaMountTarget",
+    "description": "Filters access by whether the file system is accessed via mount targets",
+    "type": "Bool"
+  },
+  "s3files:accessedviaregionalendpoint": {
+    "key": "s3files:AccessedViaRegionalEndpoint",
+    "description": "Filters access by whether the file system is accessed via an endpoint",
+    "type": "Bool"
+  },
   "s3files:createaction": {
     "key": "s3files:CreateAction",
     "description": "Filters access by the name of a resource-creating API action",

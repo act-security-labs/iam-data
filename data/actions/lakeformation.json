@@ -7,6 +7,14 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "analyzeaccess": {
+    "name": "AnalyzeAccess",
+    "description": "Grants permission to analyze a principal's effective Lake Formation permissions on a resource",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "attachrlspolicy": {
     "name": "AttachRLSPolicy",
     "description": "Grants permission to attach a Lake Formation row-level security policy to a resource for one or more principals",
@@ -292,6 +300,14 @@
   "gettableobjects": {
     "name": "GetTableObjects",
     "description": "Grants permission to retrieve objects from a table",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "gettemporarygluefunctioncredentials": {
+    "name": "GetTemporaryGlueFunctionCredentials",
+    "description": "Grants permission to get temporary credentials to download the artifacts of a Glue user-defined function through Lake Formation",
     "accessLevel": "Read",
     "resourceTypes": [],
     "conditionKeys": [],

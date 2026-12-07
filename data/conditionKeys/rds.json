@@ -14,6 +14,11 @@
     "description": "Filters access by the set of tag keys in the request",
     "type": "ArrayOfString"
   },
+  "rds:backupretentionperiod": {
+    "key": "rds:BackupRetentionPeriod",
+    "description": "Filters access by the number of days for which automated backups of the DB cluster group are retained. Evaluates to the BackupRetentionPeriod request parameter when it is specified. When it isn't specified, evaluates to 7 for CreateDBClusterGroup and to the current retention period of the DB cluster group for ModifyDBClusterGroup",
+    "type": "Numeric"
+  },
   "rds:backuptarget": {
     "key": "rds:BackupTarget",
     "description": "Filters access by the type of backup target. One of: region, outposts",
@@ -39,9 +44,19 @@
     "description": "Filters access by the user-defined name of the database on the DB instance",
     "type": "String"
   },
+  "rds:deletionprotection": {
+    "key": "rds:DeletionProtection",
+    "description": "Filters access by whether deletion protection is enabled on the DB cluster group. Evaluates to the DeletionProtection request parameter when it is specified. When it isn't specified, evaluates to false for create and restore requests and to the current setting of the DB cluster group for ModifyDBClusterGroup",
+    "type": "Bool"
+  },
   "rds:endpointtype": {
     "key": "rds:EndpointType",
     "description": "Filters access by the type of the endpoint. One of: READER, WRITER, CUSTOM",
+    "type": "String"
+  },
+  "rds:engineversion": {
+    "key": "rds:EngineVersion",
+    "description": "Filters access by the target engine version specified in the EngineVersion request parameter of ModifyDBClusterGroup. The key isn't present when EngineVersion isn't specified",
     "type": "String"
   },
   "rds:managemasteruserpassword": {

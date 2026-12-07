@@ -29,6 +29,11 @@
     "description": "Filters access by the resource that the role will be used on behalf of",
     "type": "ARN"
   },
+  "iam:certificateauthorityaccount": {
+    "key": "iam:CertificateAuthorityAccount",
+    "description": "Filters access by the account that owns the certificate authority for the outbound signer",
+    "type": "String"
+  },
   "iam:delegationduration": {
     "key": "iam:DelegationDuration",
     "description": "Filters access based on the requested delegation duration",
@@ -104,6 +109,11 @@
     "description": "Filters access by the issuer values in the request: the issuer URL without the https:// prefix for OIDC providers, or a lowercase hex SHA-384 hash of each signing certificate's DER SubjectPublicKeyInfo for SAML providers",
     "type": "ArrayOfString"
   },
+  "iam:requestsigninsessionduration": {
+    "key": "iam:RequestSigninSessionDuration",
+    "description": "Filters access by the maximum sign-in session duration, in seconds, that the request sets on a role or login profile",
+    "type": "Numeric"
+  },
   "iam:resourceidentitycenterinstancearn": {
     "key": "iam:ResourceIdentityCenterInstanceArn",
     "description": "Filters access by the ARN of the IAM Identity Center instance associated with the existing IAM identity provider in the request",
@@ -138,5 +148,30 @@
     "key": "iam:TemplateArn",
     "description": "Filters access based on the requested template ARN",
     "type": "ARN"
+  },
+  "iam:workloadidentitypathpattern": {
+    "key": "iam:WorkloadIdentityPathPattern",
+    "description": "Filters access by the path pattern of the workload identity template",
+    "type": "String"
+  },
+  "iam:workloadidentitypathprefix": {
+    "key": "iam:WorkloadIdentityPathPrefix",
+    "description": "Filters access by the path prefix of the workload identity resource",
+    "type": "String"
+  },
+  "iam:workloadidentityproviderdomain": {
+    "key": "iam:WorkloadIdentityProviderDomain",
+    "description": "Filters access by the domain of the workload identity provider",
+    "type": "String"
+  },
+  "iam:workloadidentityproviderscope": {
+    "key": "iam:WorkloadIdentityProviderScope",
+    "description": "Filters access by whether the workload identity provider is scoped to an account or organization",
+    "type": "String"
+  },
+  "iam:workloadidentityresourcescope": {
+    "key": "iam:WorkloadIdentityResourceScope",
+    "description": "Filters access by whether the workload identity resource is scoped to an account or organization",
+    "type": "String"
   }
 }

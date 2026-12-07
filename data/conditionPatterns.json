@@ -56,6 +56,9 @@
   "license-manager": {
     "license-manager:ResourceTag/.+?": "license-manager:ResourceTag/${TagKey}"
   },
+  "acm-pca": {
+    "acm-pca:x509SAN/OtherName/.+?": "acm-pca:x509SAN/OtherName/${OID}"
+  },
   "ram": {
     "ram:PermissionTemplateParameter/.+?": "ram:PermissionTemplateParameter/${ParameterName}",
     "ram:ResourceTag/.+?": "ram:ResourceTag/${TagKey}"

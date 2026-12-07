@@ -1,0 +1,18 @@
+{
+  "getcatalogdiscovery": {
+    "name": "GetCatalogDiscovery",
+    "description": "Grants permission to retrieve the catalog discovery settings",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "putcatalogdiscovery": {
+    "name": "PutCatalogDiscovery",
+    "description": "Grants permission to update the catalog discovery settings",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  }
+}

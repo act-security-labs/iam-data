@@ -74,6 +74,21 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "batchgetintentforprofile": {
+    "name": "BatchGetIntentForProfile",
+    "description": "Grants permission to get predicted intents for a profile in a domain",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "intents",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "batchgetprofile": {
     "name": "BatchGetProfile",
     "description": "Grants permission to get profiles in the domain",
@@ -137,6 +152,21 @@
           "aws:RequestTag/${TagKey}",
           "aws:TagKeys"
         ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "createdomainreplicadefinition": {
+    "name": "CreateDomainReplicaDefinition",
+    "description": "Grants permission to create a domain replica definition for cross-region replication",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "domains",
+        "required": true,
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],
@@ -440,6 +470,21 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "deleteintentdefinition": {
+    "name": "DeleteIntentDefinition",
+    "description": "Grants permission to delete the intent definition for a domain",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "intents",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "deleteprofile": {
     "name": "DeleteProfile",
     "description": "Grants permission to delete a profile",
@@ -716,6 +761,21 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "getdomainreplicadefinition": {
+    "name": "GetDomainReplicaDefinition",
+    "description": "Grants permission to get a domain replica definition",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "domains",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "geteventstream": {
     "name": "GetEventStream",
     "description": "Grants permission to get a specific event stream in a domain",
@@ -768,6 +828,21 @@
     "resourceTypes": [
       {
         "name": "integrations",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getintentdefinition": {
+    "name": "GetIntentDefinition",
+    "description": "Grants permission to get the intent definition for a domain",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "intents",
         "required": true,
         "conditionKeys": [],
         "dependentActions": []
@@ -1179,6 +1254,21 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "listdomainreplicadefinitions": {
+    "name": "ListDomainReplicaDefinitions",
+    "description": "Grants permission to list the domain replica definitions in a domain",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "domains",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "listdomains": {
     "name": "ListDomains",
     "description": "Grants permission to list all the domains in an account",
@@ -1244,6 +1334,14 @@
         "dependentActions": []
       }
     ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listintenttypes": {
+    "name": "ListIntentTypes",
+    "description": "Grants permission to list the intent types available in Customer Profiles",
+    "accessLevel": "List",
+    "resourceTypes": [],
     "conditionKeys": [],
     "dependentActions": []
   },
@@ -1491,6 +1589,12 @@
         "dependentActions": []
       },
       {
+        "name": "intents",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "layouts",
         "required": false,
         "conditionKeys": [],
@@ -1600,6 +1704,24 @@
     "resourceTypes": [
       {
         "name": "integrations",
+        "required": true,
+        "conditionKeys": [
+          "aws:RequestTag/${TagKey}",
+          "aws:TagKeys"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "putintentdefinition": {
+    "name": "PutIntentDefinition",
+    "description": "Grants permission to create or update the intent definition for a domain",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "intents",
         "required": true,
         "conditionKeys": [
           "aws:RequestTag/${TagKey}",
@@ -1782,6 +1904,12 @@
         "dependentActions": []
       },
       {
+        "name": "intents",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "layouts",
         "required": false,
         "conditionKeys": [],
@@ -1866,6 +1994,12 @@
         "dependentActions": []
       },
       {
+        "name": "intents",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "layouts",
         "required": false,
         "conditionKeys": [],
@@ -1944,6 +2078,21 @@
     "resourceTypes": [
       {
         "name": "layouts",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updatedomainreplicadefinition": {
+    "name": "UpdateDomainReplicaDefinition",
+    "description": "Grants permission to update a domain replica definition",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "domains",
         "required": true,
         "conditionKeys": [],
         "dependentActions": []

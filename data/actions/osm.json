@@ -60,7 +60,7 @@
     "resourceTypes": [
       {
         "name": "space",
-        "required": true,
+        "required": false,
         "conditionKeys": [],
         "dependentActions": []
       }
@@ -216,7 +216,7 @@
     "resourceTypes": [
       {
         "name": "space",
-        "required": true,
+        "required": false,
         "conditionKeys": [],
         "dependentActions": []
       }

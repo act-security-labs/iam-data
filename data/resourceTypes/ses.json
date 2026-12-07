@@ -115,7 +115,10 @@
   },
   "multi-region-endpoint": {
     "key": "multi-region-endpoint",
-    "arn": "arn:${Partition}:ses:${Region}:${Account}:multi-region-endpoint/${EndpointName}"
+    "arn": "arn:${Partition}:ses:${Region}:${Account}:multi-region-endpoint/${EndpointName}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
   },
   "reputation-policy": {
     "key": "reputation-policy",

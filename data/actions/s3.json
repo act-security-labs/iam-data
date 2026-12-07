@@ -1475,6 +1475,28 @@
     ],
     "dependentActions": []
   },
+  "getbucketdefaultstorageclass": {
+    "name": "GetBucketDefaultStorageClass",
+    "description": "Grants permission to return the default storage class configuration of an Amazon S3 bucket",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "bucket",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "s3:ResourceAccount",
+      "s3:TlsVersion",
+      "s3:authType",
+      "s3:signatureAge",
+      "s3:signatureversion",
+      "s3:x-amz-content-sha256"
+    ],
+    "dependentActions": []
+  },
   "getbucketlocation": {
     "name": "GetBucketLocation",
     "description": "Grants permission to return the Region that an Amazon S3 bucket resides in",
@@ -1815,6 +1837,29 @@
       }
     ],
     "conditionKeys": [
+      "s3:ResourceAccount",
+      "s3:TlsVersion",
+      "s3:authType",
+      "s3:signatureAge",
+      "s3:signatureversion",
+      "s3:x-amz-content-sha256"
+    ],
+    "dependentActions": []
+  },
+  "getincompleteupload": {
+    "name": "GetIncompleteUpload",
+    "description": "Grants permission to retrieve uncommitted data from an in-progress multipart upload",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "object",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "s3:ExistingObjectTag/<key>",
       "s3:ResourceAccount",
       "s3:TlsVersion",
       "s3:authType",
@@ -3245,6 +3290,28 @@
   "putbucketcors": {
     "name": "PutBucketCORS",
     "description": "Grants permission to set the CORS configuration for an Amazon S3 bucket",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "bucket",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "s3:ResourceAccount",
+      "s3:TlsVersion",
+      "s3:authType",
+      "s3:signatureAge",
+      "s3:signatureversion",
+      "s3:x-amz-content-sha256"
+    ],
+    "dependentActions": []
+  },
+  "putbucketdefaultstorageclass": {
+    "name": "PutBucketDefaultStorageClass",
+    "description": "Grants permission to set the default storage class for an existing Amazon S3 bucket",
     "accessLevel": "Write",
     "resourceTypes": [
       {

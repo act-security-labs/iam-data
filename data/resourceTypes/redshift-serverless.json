@@ -3,6 +3,13 @@
     "key": "endpointAccess",
     "arn": "arn:${Partition}:redshift-serverless:${Region}:${Account}:managedvpcendpoint/${EndpointAccessId}"
   },
+  "expressconfiguration": {
+    "key": "expressConfiguration",
+    "arn": "arn:${Partition}:redshift-serverless:${Region}:${Account}:workgroup/express/express-default",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  },
   "managed-workgroup": {
     "key": "managed-workgroup",
     "arn": "arn:${Partition}:redshift-serverless:${Region}:${Account}:managed-workgroup/${ManagedWorkgroupName}"

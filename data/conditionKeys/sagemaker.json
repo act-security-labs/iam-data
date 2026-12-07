@@ -19,6 +19,11 @@
     "description": "Filters access by the list of all accelerator types associated with the resource in the request",
     "type": "ArrayOfString"
   },
+  "sagemaker:agenttype": {
+    "key": "sagemaker:AgentType",
+    "description": "Filters access by the agent type associated with the request",
+    "type": "String"
+  },
   "sagemaker:appnetworkaccesstype": {
     "key": "sagemaker:AppNetworkAccessType",
     "description": "Filters access by the app network access type associated with the resource in the request",

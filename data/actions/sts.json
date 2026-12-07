@@ -341,6 +341,14 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "getcertificate": {
+    "name": "GetCertificate",
+    "description": "Grants permission to obtain an X.509 SPIFFE Verifiable Identity Document (X.509-SVID) for the agent or workload identity that the calling session carries",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "getdelegatedaccesstoken": {
     "name": "GetDelegatedAccessToken",
     "description": "Returns temporary security credentials for accessing an AWS account after temporary delegation request approval. This API requires the tradeInToken provided upon request delegation approval and is intended to be used only by Amazon or AWS Partners",
@@ -386,6 +394,14 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "gettrustbundles": {
+    "name": "GetTrustBundles",
+    "description": "Grants permission to retrieve the trust bundles of a workload identity provider",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "getwebidentitytoken": {
     "name": "GetWebIdentityToken",
     "description": "Grants permission to obtain a short-lived, publicly verifiable JSON Web Token (JWT) that represents the calling IAM principal's identity",
@@ -401,6 +417,14 @@
       "sts:SubjectMode",
       "sts:TokenType"
     ],
+    "dependentActions": []
+  },
+  "issueworkloadidentitycontext": {
+    "name": "IssueWorkloadIdentityContext",
+    "description": "Grants permission to issue a context that attaches an agent or workload identity to a role session",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
     "dependentActions": []
   }
 }

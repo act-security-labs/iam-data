@@ -1,4 +1,11 @@
 {
+  "storagelens": {
+    "key": "StorageLens",
+    "arn": "arn:${Partition}:s3tables:${Region}:${Account}:storage-lens/${StorageLensId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  },
   "table": {
     "key": "Table",
     "arn": "arn:${Partition}:s3tables:${Region}:${Account}:bucket/${TableBucketName}/table/${TableID}",

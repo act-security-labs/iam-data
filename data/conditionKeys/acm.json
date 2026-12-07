@@ -29,6 +29,21 @@
     "description": "Filters access by keyAlgorithm in the request",
     "type": "String"
   },
+  "acm:memberaccountid": {
+    "key": "acm:MemberAccountId",
+    "description": "Filters access by the account ID of the member account that owns the resource",
+    "type": "String"
+  },
+  "acm:memberregion": {
+    "key": "acm:MemberRegion",
+    "description": "Filters access by the AWS Region of the resource in the member account",
+    "type": "String"
+  },
+  "acm:memberresourcearn": {
+    "key": "acm:MemberResourceArn",
+    "description": "Filters access by the ARN of the resource in the member account",
+    "type": "ARN"
+  },
   "acm:validationmethod": {
     "key": "acm:ValidationMethod",
     "description": "Filters access by validationMethod in the request. Default 'EMAIL' if no key is present in the request",

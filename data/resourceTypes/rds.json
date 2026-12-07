@@ -6,6 +6,13 @@
       "aws:ResourceTag/${TagKey}"
     ]
   },
+  "branch": {
+    "key": "branch",
+    "arn": "arn:${Partition}:rds:${Region}:${Account}:branch:${DbClusterResourceId}/${BranchResourceId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  },
   "cev": {
     "key": "cev",
     "arn": "arn:${Partition}:rds:${Region}:${Account}:cev:${Engine}/${EngineVersion}/${CustomDbEngineVersionId}",
@@ -35,6 +42,27 @@
       "aws:ResourceTag/${TagKey}"
     ]
   },
+  "cluster-group": {
+    "key": "cluster-group",
+    "arn": "arn:${Partition}:rds:${Region}:${Account}:cluster-group:${DbClusterGroupResourceId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  },
+  "cluster-group-auto-backup": {
+    "key": "cluster-group-auto-backup",
+    "arn": "arn:${Partition}:rds:${Region}:${Account}:cluster-group-auto-backup:${DbClusterGroupAutomatedBackupId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  },
+  "cluster-group-snapshot": {
+    "key": "cluster-group-snapshot",
+    "arn": "arn:${Partition}:rds:${Region}:${Account}:cluster-group-snapshot:${DbClusterGroupSnapshotResourceId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  },
   "cluster-pg": {
     "key": "cluster-pg",
     "arn": "arn:${Partition}:rds:${Region}:${Account}:cluster-pg:${ClusterParameterGroupName}",
@@ -50,6 +78,10 @@
       "aws:ResourceTag/${TagKey}",
       "rds:cluster-snapshot-tag/${TagKey}"
     ]
+  },
+  "data-group": {
+    "key": "data-group",
+    "arn": "arn:${Partition}:rds:${Region}:${Account}:data-group:${DataGroupId}"
   },
   "db": {
     "key": "db",

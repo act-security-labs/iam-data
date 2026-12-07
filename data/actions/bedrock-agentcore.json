@@ -221,6 +221,21 @@
     ],
     "dependentActions": []
   },
+  "quarantineagentruntime": {
+    "name": "QuarantineAgentRuntime",
+    "description": "Grants permission to quarantine an agent runtime",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "runtime",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "synchronizegatewaytargets": {
     "name": "SynchronizeGatewayTargets",
     "description": "Grants permission to enable search on gateways",
@@ -228,6 +243,21 @@
     "resourceTypes": [
       {
         "name": "gateway",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "unquarantineagentruntime": {
+    "name": "UnquarantineAgentRuntime",
+    "description": "Grants permission to lift the quarantine of an agent runtime",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "runtime",
         "required": true,
         "conditionKeys": [],
         "dependentActions": []
@@ -258,6 +288,21 @@
     "resourceTypes": [
       {
         "name": "dataset",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "authorizepaymentintent": {
+    "name": "AuthorizePaymentIntent",
+    "description": "Grants permission to authorize a payment intent with its payment connector",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "payment-manager",
         "required": true,
         "conditionKeys": [],
         "dependentActions": []
@@ -331,6 +376,36 @@
       "bedrock-agentcore:namespace",
       "bedrock-agentcore:sourceNamespace"
     ],
+    "dependentActions": []
+  },
+  "cancelpaymentintent": {
+    "name": "CancelPaymentIntent",
+    "description": "Grants permission to cancel a payment intent",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "payment-manager",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "capturepaymentintent": {
+    "name": "CapturePaymentIntent",
+    "description": "Grants permission to capture the authorized funds of a payment intent",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "payment-manager",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
     "dependentActions": []
   },
   "completeresourcetokenauth": {
@@ -475,6 +550,21 @@
       "aws:RequestTag/${TagKey}",
       "aws:TagKeys"
     ],
+    "dependentActions": []
+  },
+  "createbuyerapprovalurl": {
+    "name": "CreateBuyerApprovalUrl",
+    "description": "Grants permission to create a URL that collects buyer approval of a payment intent",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "payment-manager",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
     "dependentActions": []
   },
   "createcapacityprovider": {
@@ -761,6 +851,21 @@
   "createpaymentinstrument": {
     "name": "CreatePaymentInstrument",
     "description": "Grants permission to create a new payment instrument",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "payment-manager",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "createpaymentintent": {
+    "name": "CreatePaymentIntent",
+    "description": "Grants permission to create a payment intent",
     "accessLevel": "Write",
     "resourceTypes": [
       {
@@ -2103,6 +2208,21 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "getpaymentintent": {
+    "name": "GetPaymentIntent",
+    "description": "Grants permission to retrieve details of a payment intent",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "payment-manager",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "getpaymentmanager": {
     "name": "GetPaymentManager",
     "description": "Grants permission to retrieve details of a payment manager",
@@ -2544,11 +2664,38 @@
     ],
     "dependentActions": []
   },
+  "initiatepaymentintent": {
+    "name": "InitiatePaymentIntent",
+    "description": "Grants permission to initiate an approved payment intent with its payment connector",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "payment-manager",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "invokeagentruntime": {
     "name": "InvokeAgentRuntime",
     "description": "Grants permission to invoke an agent runtime endpoint",
     "accessLevel": "Write",
     "resourceTypes": [
+      {
+        "name": "harness",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "harness-endpoint",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
       {
         "name": "runtime",
         "required": true,
@@ -2571,6 +2718,18 @@
     "accessLevel": "Write",
     "resourceTypes": [
       {
+        "name": "harness",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "harness-endpoint",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "runtime",
         "required": true,
         "conditionKeys": [],
@@ -2591,6 +2750,18 @@
     "description": "Grants permission to invoke a command shell on an agent runtime endpoint over a web socket stream",
     "accessLevel": "Write",
     "resourceTypes": [
+      {
+        "name": "harness",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "harness-endpoint",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
       {
         "name": "runtime",
         "required": true,
@@ -3583,6 +3754,21 @@
       "bedrock-agentcore:namespacePath",
       "bedrock-agentcore:strategyId"
     ],
+    "dependentActions": []
+  },
+  "rotatepaymentconnectorcredentials": {
+    "name": "RotatePaymentConnectorCredentials",
+    "description": "Grants permission to rotate the service-managed credentials of a payment connector",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "payment-manager",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
     "dependentActions": []
   },
   "savebrowsersessionprofile": {

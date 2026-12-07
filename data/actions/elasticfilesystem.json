@@ -147,6 +147,21 @@
     ],
     "dependentActions": []
   },
+  "createmountsession": {
+    "name": "CreateMountSession",
+    "description": "Grants permission to create a mount session to mount a file system using an endpoint",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "file-system",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "createmounttarget": {
     "name": "CreateMountTarget",
     "description": "Grants permission to create a mount target for a file system",

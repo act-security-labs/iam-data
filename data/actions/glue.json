@@ -75,6 +75,14 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "associateglossaryterms": {
+    "name": "AssociateGlossaryTerms",
+    "description": "Grants permission to associate glossary terms with an asset",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "batchcreatepartition": {
     "name": "BatchCreatePartition",
     "description": "Grants permission to create one or more partitions",
@@ -288,6 +296,14 @@
         "dependentActions": []
       }
     ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "batchgetiterableforms": {
+    "name": "BatchGetIterableForms",
+    "description": "Grants permission to retrieve one or more items of an iterable form on an asset",
+    "accessLevel": "Read",
+    "resourceTypes": [],
     "conditionKeys": [],
     "dependentActions": []
   },
@@ -725,6 +741,22 @@
     ],
     "dependentActions": []
   },
+  "createglossary": {
+    "name": "CreateGlossary",
+    "description": "Grants permission to create a glossary",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "createglossaryterm": {
+    "name": "CreateGlossaryTerm",
+    "description": "Grants permission to create a glossary term",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "createglueidentitycenterconfiguration": {
     "name": "CreateGlueIdentityCenterConfiguration",
     "description": "Grants permission to connect Glue with Identity Center",
@@ -1159,6 +1191,22 @@
     ],
     "dependentActions": []
   },
+  "deleteasset": {
+    "name": "DeleteAsset",
+    "description": "Grants permission to delete an asset",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deleteattachment": {
+    "name": "DeleteAttachment",
+    "description": "Grants permission to delete a business metadata form attached to an asset",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "deleteblueprint": {
     "name": "DeleteBlueprint",
     "description": "Grants permission to delete a blueprint",
@@ -1448,6 +1496,30 @@
         "dependentActions": []
       }
     ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deleteformtype": {
+    "name": "DeleteFormType",
+    "description": "Grants permission to delete a form type",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deleteglossary": {
+    "name": "DeleteGlossary",
+    "description": "Grants permission to delete a glossary",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deleteglossaryterm": {
+    "name": "DeleteGlossaryTerm",
+    "description": "Grants permission to delete a glossary term",
+    "accessLevel": "Write",
+    "resourceTypes": [],
     "conditionKeys": [],
     "dependentActions": []
   },
@@ -2002,6 +2074,14 @@
     ],
     "dependentActions": []
   },
+  "disassociateglossaryterms": {
+    "name": "DisassociateGlossaryTerms",
+    "description": "Grants permission to disassociate glossary terms from an asset",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "federateauthorization": {
     "name": "FederateAuthorization",
     "description": "Grants permission to read and write redshift federated resources",
@@ -2024,6 +2104,22 @@
       "glue:EnabledForRedshiftAutoDiscovery",
       "glue:FederatedAuthorizationSource"
     ],
+    "dependentActions": []
+  },
+  "getasset": {
+    "name": "GetAsset",
+    "description": "Grants permission to retrieve an asset",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getassettype": {
+    "name": "GetAssetType",
+    "description": "Grants permission to retrieve an asset type",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
     "dependentActions": []
   },
   "getblueprint": {
@@ -2378,6 +2474,14 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "getdatacatalogexportconfiguration": {
+    "name": "GetDataCatalogExportConfiguration",
+    "description": "Grants permission to retrieve the Data Catalog export configuration",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "getdatapreviewstatement": {
     "name": "GetDataPreviewStatement",
     "description": "Grants permission to get Data Preview Statement",
@@ -2645,9 +2749,33 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "getformtype": {
+    "name": "GetFormType",
+    "description": "Grants permission to retrieve a form type",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "getgeneratedcode": {
     "name": "GetGeneratedCode",
     "description": "Transforms a directed acyclic graph (DAG) into code",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getglossary": {
+    "name": "GetGlossary",
+    "description": "Grants permission to retrieve a glossary",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getglossaryterm": {
+    "name": "GetGlossaryTerm",
+    "description": "Grants permission to retrieve a glossary term",
     "accessLevel": "Read",
     "resourceTypes": [],
     "conditionKeys": [],
@@ -2797,6 +2925,14 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "getlineagenode": {
+    "name": "GetLineageNode",
+    "description": "Grants permission to retrieve a lineage node",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "getlogparsingstatus": {
     "name": "GetLogParsingStatus",
     "description": "Grants permission to get log parsing status for SparkUI",
@@ -2868,6 +3004,14 @@
   "getmapping": {
     "name": "GetMapping",
     "description": "Grants permission to create a mapping",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getmaterializedviewrefreshtaskrun": {
+    "name": "GetMaterializedViewRefreshTaskRun",
+    "description": "Grants permission to retrieve information about a materialized view refresh task run",
     "accessLevel": "Read",
     "resourceTypes": [],
     "conditionKeys": [],
@@ -3317,6 +3461,14 @@
         "dependentActions": []
       }
     ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getsystemtable": {
+    "name": "GetSystemTable",
+    "description": "Grants permission to retrieve the provisioning state and configuration of a system table",
+    "accessLevel": "Read",
+    "resourceTypes": [],
     "conditionKeys": [],
     "dependentActions": []
   },
@@ -3778,6 +3930,14 @@
     ],
     "dependentActions": []
   },
+  "listassettypes": {
+    "name": "ListAssetTypes",
+    "description": "Grants permission to list asset types",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "listblueprints": {
     "name": "ListBlueprints",
     "description": "Grants permission to retrieve all blueprints",
@@ -3943,6 +4103,30 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "listformtypes": {
+    "name": "ListFormTypes",
+    "description": "Grants permission to list form types",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listglossaries": {
+    "name": "ListGlossaries",
+    "description": "Grants permission to list glossaries",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listglossaryterms": {
+    "name": "ListGlossaryTerms",
+    "description": "Grants permission to list glossary terms",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "listintegrationresourceproperties": {
     "name": "ListIntegrationResourceProperties",
     "description": "Grants permission to list zero-ETL integration resource properties",
@@ -3984,6 +4168,14 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "listiterableforms": {
+    "name": "ListIterableForms",
+    "description": "Grants permission to list the items of an iterable form on an asset",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "listjobupgradeanalyses": {
     "name": "ListJobUpgradeAnalyses",
     "description": "Grants permission to list upgrade analyses for a job",
@@ -4019,6 +4211,14 @@
         "dependentActions": []
       }
     ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listmaterializedviewrefreshtaskruns": {
+    "name": "ListMaterializedViewRefreshTaskRuns",
+    "description": "Grants permission to list materialized view refresh task runs for the account",
+    "accessLevel": "List",
+    "resourceTypes": [],
     "conditionKeys": [],
     "dependentActions": []
   },
@@ -4180,6 +4380,30 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "postlineageevent": {
+    "name": "PostLineageEvent",
+    "description": "Grants permission to post a lineage event",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "putasset": {
+    "name": "PutAsset",
+    "description": "Grants permission to create or replace an asset",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "putattachment": {
+    "name": "PutAttachment",
+    "description": "Grants permission to attach a business metadata form to an asset",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "putdatacatalogencryptionsettings": {
     "name": "PutDataCatalogEncryptionSettings",
     "description": "Grants permission to update catalog encryption settings",
@@ -4192,6 +4416,14 @@
         "dependentActions": []
       }
     ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "putdatacatalogexportconfiguration": {
+    "name": "PutDataCatalogExportConfiguration",
+    "description": "Grants permission to create or update the Data Catalog export configuration",
+    "accessLevel": "Write",
+    "resourceTypes": [],
     "conditionKeys": [],
     "dependentActions": []
   },
@@ -4234,6 +4466,14 @@
         "dependentActions": []
       }
     ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "putformtype": {
+    "name": "PutFormType",
+    "description": "Grants permission to create or update a form type",
+    "accessLevel": "Write",
+    "resourceTypes": [],
     "conditionKeys": [],
     "dependentActions": []
   },
@@ -4502,6 +4742,14 @@
         "dependentActions": []
       }
     ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "searchassets": {
+    "name": "SearchAssets",
+    "description": "Grants permission to search assets",
+    "accessLevel": "Read",
+    "resourceTypes": [],
     "conditionKeys": [],
     "dependentActions": []
   },
@@ -4776,6 +5024,14 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "startmaterializedviewrefreshtaskrun": {
+    "name": "StartMaterializedViewRefreshTaskRun",
+    "description": "Grants permission to start a materialized view refresh task run for a specified materialized view",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "startnotebook": {
     "name": "StartNotebook",
     "description": "Grants permission to start Glue Studio Notebooks",
@@ -4903,6 +5159,14 @@
         "dependentActions": []
       }
     ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "stopmaterializedviewrefreshtaskrun": {
+    "name": "StopMaterializedViewRefreshTaskRun",
+    "description": "Grants permission to stop a materialized view refresh task run for a specified materialized view",
+    "accessLevel": "Write",
+    "resourceTypes": [],
     "conditionKeys": [],
     "dependentActions": []
   },
@@ -5245,6 +5509,14 @@
     ],
     "dependentActions": []
   },
+  "updateasset": {
+    "name": "UpdateAsset",
+    "description": "Grants permission to update an asset",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "updateblueprint": {
     "name": "UpdateBlueprint",
     "description": "Grants permission to update a blueprint",
@@ -5519,6 +5791,22 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "updateglossary": {
+    "name": "UpdateGlossary",
+    "description": "Grants permission to update a glossary",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updateglossaryterm": {
+    "name": "UpdateGlossaryTerm",
+    "description": "Grants permission to update a glossary term",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "updateglueidentitycenterconfiguration": {
     "name": "UpdateGlueIdentityCenterConfiguration",
     "description": "Grants permission to update the managed Idc application",
@@ -5719,6 +6007,14 @@
         "dependentActions": []
       }
     ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updatesystemtable": {
+    "name": "UpdateSystemTable",
+    "description": "Grants permission to enable or disable a system table",
+    "accessLevel": "Write",
+    "resourceTypes": [],
     "conditionKeys": [],
     "dependentActions": []
   },

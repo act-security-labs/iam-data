@@ -339,6 +339,14 @@
       "sagemaker:ResourceTag/${TagKey}"
     ]
   },
+  "leaderboard": {
+    "key": "leaderboard",
+    "arn": "arn:${Partition}:sagemaker:${Region}:${Account}:leaderboard/${LeaderboardName}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}",
+      "sagemaker:ResourceTag/${TagKey}"
+    ]
+  },
   "lineage-group": {
     "key": "lineage-group",
     "arn": "arn:${Partition}:sagemaker:${Region}:${Account}:lineage-group/${LineageGroupName}",
@@ -394,6 +402,14 @@
   "model-explainability-job-definition": {
     "key": "model-explainability-job-definition",
     "arn": "arn:${Partition}:sagemaker:${Region}:${Account}:model-explainability-job-definition/${ModelExplainabilityJobDefinitionName}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}",
+      "sagemaker:ResourceTag/${TagKey}"
+    ]
+  },
+  "model-monitor-config": {
+    "key": "model-monitor-config",
+    "arn": "arn:${Partition}:sagemaker:${Region}:${Account}:model-monitor-config/${ModelMonitorConfigName}",
     "conditionKeys": [
       "aws:ResourceTag/${TagKey}",
       "sagemaker:ResourceTag/${TagKey}"
