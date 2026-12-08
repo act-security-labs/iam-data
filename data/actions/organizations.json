@@ -886,6 +886,21 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "resendonetimepasscode": {
+    "name": "ResendOneTimePasscode",
+    "description": "Grants permission to resend the one-time passcode",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "handshake",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "tagresource": {
     "name": "TagResource",
     "description": "Grants permission to add one or more tags to the specified resource",

@@ -87,6 +87,7 @@
   "cleanrooms-ml": "AWS Clean Rooms ML",
   "cloud9": "AWS Cloud9",
   "clouddirectory": "Amazon Cloud Directory",
+  "cloudextensions": "AWS Cloud Extensions",
   "cloudformation": "AWS Cloud Control API",
   "cloudfront": "Amazon CloudFront",
   "cloudfront-keyvaluestore": "Amazon CloudFront KeyValueStore",

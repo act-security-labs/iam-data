@@ -184,6 +184,22 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "batchdeleteaccountusagelimit": {
+    "name": "BatchDeleteAccountUsageLimit",
+    "description": "Grants permission to delete account usage limits for CloudWatch Logs Insights queries in the AWS account making the request",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "batchputaccountusagelimit": {
+    "name": "BatchPutAccountUsageLimit",
+    "description": "Grants permission to create or update account usage limits for CloudWatch Logs Insights queries in the AWS account making the request",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "cancelexporttask": {
     "name": "CancelExportTask",
     "description": "Grants permission to cancel an export task if it is in PENDING or RUNNING state",
@@ -1062,6 +1078,14 @@
         "dependentActions": []
       }
     ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listaccountusagelimits": {
+    "name": "ListAccountUsageLimits",
+    "description": "Grants permission to list the account usage limits for CloudWatch Logs Insights queries in the AWS account making the request, with the usage for the current month",
+    "accessLevel": "List",
+    "resourceTypes": [],
     "conditionKeys": [],
     "dependentActions": []
   },

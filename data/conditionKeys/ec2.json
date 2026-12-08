@@ -41,12 +41,12 @@
   },
   "ec2:attribute": {
     "key": "ec2:Attribute",
-    "description": "Filters access by an attribute of a resource",
+    "description": "Filters access by an attribute of a resource, this condition key is only present when updating a single attribute",
     "type": "String"
   },
   "ec2:attribute/${attributename}": {
     "key": "ec2:Attribute/${AttributeName}",
-    "description": "Filters access by an attribute being set on a resource",
+    "description": "Filters access by an attribute being set on a resource. This condition key only supports primitive top-level fields",
     "type": "String"
   },
   "ec2:authenticationtype": {

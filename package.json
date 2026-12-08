@@ -1,12 +1,12 @@
 {
   "name": "@actsecurity/iam-data",
-  "version": "0.22.202612071",
+  "version": "0.22.202612081",
   "description": "AWS IAM Data",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/act-security-labs/iam-data.git"
   },
-  "updatedAt": "2026-12-07T20:31:00.964Z",
+  "updatedAt": "2026-12-08T20:51:41.384Z",
   "exports": {
     ".": {
       "import": "./dist/esm/index.js",

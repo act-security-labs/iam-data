@@ -9,10 +9,7 @@
   },
   "delegation-request": {
     "key": "delegation-request",
-    "arn": "arn:${Partition}:iam::${Account}:delegation-request/${DelegationRequestId}",
-    "conditionKeys": [
-      "iam:DelegationRequestOwner"
-    ]
+    "arn": "arn:${Partition}:iam::${Account}:delegation-request/${DelegationRequestId}"
   },
   "federated-user": {
     "key": "federated-user",

@@ -57,14 +57,7 @@
     "name": "CreateSpace",
     "description": "Grants permission to create an OpenSearch Memory space",
     "accessLevel": "Write",
-    "resourceTypes": [
-      {
-        "name": "space",
-        "required": false,
-        "conditionKeys": [],
-        "dependentActions": []
-      }
-    ],
+    "resourceTypes": [],
     "conditionKeys": [
       "aws:RequestTag/${TagKey}",
       "aws:TagKeys"
@@ -213,14 +206,7 @@
     "name": "ListSpaces",
     "description": "Grants permission to list the OpenSearch Memory spaces in the account",
     "accessLevel": "List",
-    "resourceTypes": [
-      {
-        "name": "space",
-        "required": false,
-        "conditionKeys": [],
-        "dependentActions": []
-      }
-    ],
+    "resourceTypes": [],
     "conditionKeys": [],
     "dependentActions": []
   },

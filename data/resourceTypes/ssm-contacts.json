@@ -8,7 +8,7 @@
   },
   "contactchannel": {
     "key": "contactchannel",
-    "arn": "arn:${Partition}:ssm-contacts:${Region}:${Account}:contactchannel/${ContactAlias}/${ContactChannelId}"
+    "arn": "arn:${Partition}:ssm-contacts:${Region}:${Account}:contact-channel/${ContactAlias}/${ContactChannelId}"
   },
   "engagement": {
     "key": "engagement",

@@ -261,7 +261,7 @@
   },
   "createingestionendpoint": {
     "name": "CreateIngestionEndpoint",
-    "description": "Grants permission to create an ingestion endpoint",
+    "description": "",
     "accessLevel": "Write",
     "resourceTypes": [],
     "conditionKeys": [],
@@ -580,13 +580,15 @@
   },
   "deleteingestionendpoint": {
     "name": "DeleteIngestionEndpoint",
-    "description": "Grants permission to delete an ingestion endpoint",
+    "description": "",
     "accessLevel": "Write",
     "resourceTypes": [
       {
         "name": "ingestion-endpoint",
-        "required": true,
-        "conditionKeys": [],
+        "required": false,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
         "dependentActions": []
       }
     ],
@@ -1129,13 +1131,15 @@
   },
   "getingestionendpoint": {
     "name": "GetIngestionEndpoint",
-    "description": "Grants permission to get an ingestion endpoint",
+    "description": "",
     "accessLevel": "Read",
     "resourceTypes": [
       {
         "name": "ingestion-endpoint",
-        "required": true,
-        "conditionKeys": [],
+        "required": false,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
         "dependentActions": []
       }
     ],
@@ -1622,7 +1626,7 @@
   },
   "listingestionendpoints": {
     "name": "ListIngestionEndpoints",
-    "description": "Grants permission to list ingestion endpoints",
+    "description": "",
     "accessLevel": "List",
     "resourceTypes": [],
     "conditionKeys": [],
@@ -2933,13 +2937,15 @@
   },
   "updateingestionendpoint": {
     "name": "UpdateIngestionEndpoint",
-    "description": "Grants permission to update an ingestion endpoint",
+    "description": "",
     "accessLevel": "Write",
     "resourceTypes": [
       {
         "name": "ingestion-endpoint",
-        "required": true,
-        "conditionKeys": [],
+        "required": false,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
         "dependentActions": []
       }
     ],

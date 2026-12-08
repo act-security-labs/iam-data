@@ -1,0 +1,20 @@
+{
+  "extension": {
+    "key": "extension",
+    "arn": "arn:${Partition}:cloudextensions::aws:extensions/${ExtensionId}"
+  },
+  "profile": {
+    "key": "profile",
+    "arn": "arn:${Partition}:cloudextensions:${Region}:${Account}:profiles/${ProfileId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  },
+  "profileentry": {
+    "key": "profileentry",
+    "arn": "arn:${Partition}:cloudextensions:${Region}:${Account}:profiles/${ProfileId}/entries/${ProfileEntryId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  }
+}

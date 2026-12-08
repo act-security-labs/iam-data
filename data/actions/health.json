@@ -160,6 +160,14 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "describeservicelifecycle": {
+    "name": "DescribeServiceLifecycle",
+    "description": "Grants permission to retrieve lifecycle information for AWS services",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "describetagkeys": {
     "name": "DescribeTagKeys",
     "description": "Grants permission to retrieve the resource tag keys configured for an account",

@@ -217,6 +217,14 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "getjobsqueryresults": {
+    "name": "GetJobsQueryResults",
+    "description": "Grants permission to get AWS Elemental MediaConvert jobs queries",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "getpolicy": {
     "name": "GetPolicy",
     "description": "Grants permission to get an AWS Elemental MediaConvert policy",
@@ -355,6 +363,21 @@
     "name": "SearchJobs",
     "description": "Grants permission to search AWS Elemental MediaConvert jobs",
     "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "Queue",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "startjobsquery": {
+    "name": "StartJobsQuery",
+    "description": "Grants permission to start AWS Elemental MediaConvert jobs queries",
+    "accessLevel": "Write",
     "resourceTypes": [
       {
         "name": "Queue",

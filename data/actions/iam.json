@@ -86,7 +86,9 @@
         "dependentActions": []
       }
     ],
-    "conditionKeys": [],
+    "conditionKeys": [
+      "iam:DelegationRequestOwner"
+    ],
     "dependentActions": []
   },
   "addclientidtoopenidconnectprovider": {
@@ -146,7 +148,9 @@
         "dependentActions": []
       }
     ],
-    "conditionKeys": [],
+    "conditionKeys": [
+      "iam:DelegationRequestOwner"
+    ],
     "dependentActions": []
   },
   "attachgrouppolicy": {
@@ -670,7 +674,10 @@
         "dependentActions": []
       }
     ],
-    "conditionKeys": [],
+    "conditionKeys": [
+      "iam:ResourceIdentityCenterInstanceArn",
+      "iam:ResourceIdentityProviderIssuers"
+    ],
     "dependentActions": []
   },
   "deletepolicy": {
@@ -766,7 +773,10 @@
         "dependentActions": []
       }
     ],
-    "conditionKeys": [],
+    "conditionKeys": [
+      "iam:ResourceIdentityCenterInstanceArn",
+      "iam:ResourceIdentityProviderIssuers"
+    ],
     "dependentActions": []
   },
   "deletesshpublickey": {
@@ -1366,7 +1376,9 @@
         "dependentActions": []
       }
     ],
-    "conditionKeys": [],
+    "conditionKeys": [
+      "iam:DelegationRequestOwner"
+    ],
     "dependentActions": []
   },
   "getgroup": {
@@ -2490,7 +2502,9 @@
         "dependentActions": []
       }
     ],
-    "conditionKeys": [],
+    "conditionKeys": [
+      "iam:DelegationRequestOwner"
+    ],
     "dependentActions": []
   },
   "removeclientidfromopenidconnectprovider": {
@@ -2582,7 +2596,9 @@
         "dependentActions": []
       }
     ],
-    "conditionKeys": [],
+    "conditionKeys": [
+      "iam:DelegationRequestOwner"
+    ],
     "dependentActions": []
   },
   "setdefaultpolicyversion": {
@@ -3072,6 +3088,23 @@
     "accessLevel": "Write",
     "resourceTypes": [],
     "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updatedelegationrequest": {
+    "name": "UpdateDelegationRequest",
+    "description": "Updates an existing delegation request with additional information",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "delegation-request",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "iam:DelegationRequestOwner"
+    ],
     "dependentActions": []
   },
   "updategroup": {

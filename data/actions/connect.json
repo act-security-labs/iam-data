@@ -320,6 +320,30 @@
     ],
     "dependentActions": []
   },
+  "associatehoursofoperations": {
+    "name": "AssociateHoursOfOperations",
+    "description": "Grants permission to associate parent hours of operation with a child hours of operation in an Amazon Connect instance",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "hours-of-operation",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "instance",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}",
+      "connect:InstanceId"
+    ],
+    "dependentActions": []
+  },
   "associateinstancestorageconfig": {
     "name": "AssociateInstanceStorageConfig",
     "description": "Grants permission to associate instance storage for an existing Amazon Connect instance",
@@ -3180,6 +3204,30 @@
     ],
     "dependentActions": []
   },
+  "disassociatehoursofoperations": {
+    "name": "DisassociateHoursOfOperations",
+    "description": "Grants permission to disassociate parent hours of operation from a child hours of operation in an Amazon Connect instance",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "hours-of-operation",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "instance",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}",
+      "connect:InstanceId"
+    ],
+    "dependentActions": []
+  },
   "disassociateinstancestorageconfig": {
     "name": "DisassociateInstanceStorageConfig",
     "description": "Grants permission to disassociate instance storage for an existing Amazon Connect instance",
@@ -3980,6 +4028,30 @@
       }
     ],
     "conditionKeys": [
+      "connect:InstanceId"
+    ],
+    "dependentActions": []
+  },
+  "listchildhoursofoperations": {
+    "name": "ListChildHoursOfOperations",
+    "description": "Grants permission to list the child hours of operation of a parent hours of operation in an Amazon Connect instance",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "hours-of-operation",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "instance",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}",
       "connect:InstanceId"
     ],
     "dependentActions": []
@@ -5868,15 +5940,15 @@
     "accessLevel": "Read",
     "resourceTypes": [
       {
-        "name": "workspace",
+        "name": "instance",
         "required": true,
         "conditionKeys": [],
         "dependentActions": []
       }
     ],
     "conditionKeys": [
-      "aws:ResourceTag/${TagKey}",
-      "connect:InstanceId"
+      "connect:InstanceId",
+      "connect:SearchTag/${TagKey}"
     ],
     "dependentActions": []
   },
@@ -5910,14 +5982,7 @@
     "name": "SendOutboundEmail",
     "description": "Grants permission to send outbound email using the Amazon Connect API",
     "accessLevel": "Write",
-    "resourceTypes": [
-      {
-        "name": "instance",
-        "required": true,
-        "conditionKeys": [],
-        "dependentActions": []
-      }
-    ],
+    "resourceTypes": [],
     "conditionKeys": [
       "connect:InstanceId"
     ],

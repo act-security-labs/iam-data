@@ -1507,6 +1507,21 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "updatesmbldapssettings": {
+    "name": "UpdateSMBLdapsSettings",
+    "description": "Grants permission to update the LDAP settings for Active Directory on a file gateway",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "gateway",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "updatesmblocalgroups": {
     "name": "UpdateSMBLocalGroups",
     "description": "Grants permission to update the list of Active Directory users and groups that have special permissions for SMB file shares on the gateway",
