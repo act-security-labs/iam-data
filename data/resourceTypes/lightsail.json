@@ -98,10 +98,6 @@
       "aws:ResourceTag/${TagKey}"
     ]
   },
-  "loadbalancertlscertificate": {
-    "key": "LoadBalancerTlsCertificate",
-    "arn": "arn:${Partition}:lightsail:${Region}:${Account}:LoadBalancerTlsCertificate/${Id}"
-  },
   "relationaldatabase": {
     "key": "RelationalDatabase",
     "arn": "arn:${Partition}:lightsail:${Region}:${Account}:RelationalDatabase/${Id}",

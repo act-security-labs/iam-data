@@ -5,6 +5,7 @@
   "access-analyzer": "AWS IAM Access Analyzer",
   "account": "AWS Account Management",
   "account-access": "Account access manager",
+  "account-resolution-center": "AWS Account Resolution Center",
   "acm": "AWS Certificate Manager",
   "acm-pca": "AWS Private Certificate Authority",
   "aco-automation": "AWS Compute Optimizer Automation",

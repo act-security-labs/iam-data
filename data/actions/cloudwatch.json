@@ -259,14 +259,6 @@
     ],
     "dependentActions": []
   },
-  "createingestionendpoint": {
-    "name": "CreateIngestionEndpoint",
-    "description": "",
-    "accessLevel": "Write",
-    "resourceTypes": [],
-    "conditionKeys": [],
-    "dependentActions": []
-  },
   "createintegration": {
     "name": "CreateIntegration",
     "description": "Grants permission to create an integration",
@@ -576,23 +568,6 @@
     "conditionKeys": [
       "cloudwatch:HasAccessGrant"
     ],
-    "dependentActions": []
-  },
-  "deleteingestionendpoint": {
-    "name": "DeleteIngestionEndpoint",
-    "description": "",
-    "accessLevel": "Write",
-    "resourceTypes": [
-      {
-        "name": "ingestion-endpoint",
-        "required": false,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
-        "dependentActions": []
-      }
-    ],
-    "conditionKeys": [],
     "dependentActions": []
   },
   "deleteinsightrules": {
@@ -1129,23 +1104,6 @@
     ],
     "dependentActions": []
   },
-  "getingestionendpoint": {
-    "name": "GetIngestionEndpoint",
-    "description": "",
-    "accessLevel": "Read",
-    "resourceTypes": [
-      {
-        "name": "ingestion-endpoint",
-        "required": false,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
-        "dependentActions": []
-      }
-    ],
-    "conditionKeys": [],
-    "dependentActions": []
-  },
   "getinsightrulereport": {
     "name": "GetInsightRuleReport",
     "description": "Grants permission to return the top-N report of unique contributors over a time range for a given insight rule",
@@ -1622,14 +1580,6 @@
     "conditionKeys": [
       "cloudwatch:HasAccessGrant"
     ],
-    "dependentActions": []
-  },
-  "listingestionendpoints": {
-    "name": "ListIngestionEndpoints",
-    "description": "",
-    "accessLevel": "List",
-    "resourceTypes": [],
-    "conditionKeys": [],
     "dependentActions": []
   },
   "listintegrationtargets": {
@@ -2933,23 +2883,6 @@
     "conditionKeys": [
       "cloudwatch:HasAccessGrant"
     ],
-    "dependentActions": []
-  },
-  "updateingestionendpoint": {
-    "name": "UpdateIngestionEndpoint",
-    "description": "",
-    "accessLevel": "Write",
-    "resourceTypes": [
-      {
-        "name": "ingestion-endpoint",
-        "required": false,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}"
-        ],
-        "dependentActions": []
-      }
-    ],
-    "conditionKeys": [],
     "dependentActions": []
   },
   "updateintegration": {

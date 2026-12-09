@@ -62,13 +62,6 @@
       "aws:ResourceTag/${TagKey}"
     ]
   },
-  "ingestion-endpoint": {
-    "key": "ingestion-endpoint",
-    "arn": "arn:${Partition}:cloudwatch:${Region}:${Account}:ingestion-endpoint/${IngestionEndpointName}/${IngestionEndpointId}",
-    "conditionKeys": [
-      "aws:ResourceTag/${TagKey}"
-    ]
-  },
   "insight-rule": {
     "key": "insight-rule",
     "arn": "arn:${Partition}:cloudwatch:${Region}:${Account}:insight-rule/${InsightRuleName}",

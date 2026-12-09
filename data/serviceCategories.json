@@ -5,6 +5,7 @@
   "access-analyzer": "security-identity-and-compliance",
   "account": "management-and-governance",
   "account-access": "security-identity-and-compliance",
+  "account-resolution-center": "management-and-governance",
   "acm": "security-identity-and-compliance",
   "acm-pca": "security-identity-and-compliance",
   "aco-automation": "compute",

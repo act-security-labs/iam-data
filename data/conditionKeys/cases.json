@@ -16,12 +16,22 @@
   },
   "cases:createdby": {
     "key": "cases:CreatedBy",
-    "description": "Filters access by who created the the resource (user ARN or custom entity)",
+    "description": "Filters access by who created the resource (user ARN or custom entity)",
     "type": "String"
+  },
+  "cases:isbatchaction": {
+    "key": "cases:IsBatchAction",
+    "description": "Filters access by whether the action is a batch operation",
+    "type": "Bool"
   },
   "cases:relateditemtype": {
     "key": "cases:RelatedItemType",
     "description": "Filters access by the type of related item. Possible values: Contact, Comment, File, Sla, ConnectCase, Custom",
+    "type": "String"
+  },
+  "cases:searchtag/${tagkey}": {
+    "key": "cases:SearchTag/${TagKey}",
+    "description": "Filters access by the tag key-value pairs in the search filter of the request",
     "type": "String"
   },
   "connect:userarn": {

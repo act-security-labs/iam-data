@@ -3,6 +3,7 @@
   "name": "Management and governance",
   "services": [
     "account",
+    "account-resolution-center",
     "action-recommendations",
     "appconfig",
     "application-autoscaling",

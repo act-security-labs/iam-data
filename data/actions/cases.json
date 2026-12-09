@@ -113,6 +113,12 @@
         "required": true,
         "conditionKeys": [],
         "dependentActions": []
+      },
+      {
+        "name": "Field",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
       }
     ],
     "conditionKeys": [],
@@ -159,6 +165,12 @@
         "dependentActions": []
       },
       {
+        "name": "Field",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "Layout",
         "required": true,
         "conditionKeys": [],
@@ -186,6 +198,12 @@
         "dependentActions": []
       },
       {
+        "name": "Field",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "RelatedItem",
         "required": true,
         "conditionKeys": [],
@@ -193,6 +211,7 @@
       }
     ],
     "conditionKeys": [
+      "cases:IsBatchAction",
       "connect:UserArn"
     ],
     "dependentActions": []
@@ -203,14 +222,26 @@
     "accessLevel": "Write",
     "resourceTypes": [
       {
+        "name": "CaseRule",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "Domain",
         "required": true,
         "conditionKeys": [],
         "dependentActions": []
       },
       {
+        "name": "Field",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "Layout",
-        "required": true,
+        "required": false,
         "conditionKeys": [],
         "dependentActions": []
       },
@@ -421,7 +452,7 @@
   },
   "getcaseeventconfiguration": {
     "name": "GetCaseEventConfiguration",
-    "description": "Grants permission to retrieve information about the case event configuraton in the case domain",
+    "description": "Grants permission to retrieve information about the case event configuration in the case domain",
     "accessLevel": "Read",
     "resourceTypes": [
       {
@@ -462,6 +493,27 @@
       },
       {
         "name": "Layout",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getmergecasesstatus": {
+    "name": "GetMergeCasesStatus",
+    "description": "Grants permission to get the merge status of a case in the case domain",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "Case",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "Domain",
         "required": true,
         "conditionKeys": [],
         "dependentActions": []
@@ -523,7 +575,7 @@
   },
   "listdomains": {
     "name": "ListDomains",
-    "description": "Grants permission to list all domains in the aws account",
+    "description": "Grants permission to list all domains in the AWS account",
     "accessLevel": "List",
     "resourceTypes": [],
     "conditionKeys": [],
@@ -613,6 +665,12 @@
         "required": true,
         "conditionKeys": [],
         "dependentActions": []
+      },
+      {
+        "name": "Field",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
       }
     ],
     "conditionKeys": [],
@@ -643,9 +701,17 @@
         "required": true,
         "conditionKeys": [],
         "dependentActions": []
+      },
+      {
+        "name": "Field",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
       }
     ],
-    "conditionKeys": [],
+    "conditionKeys": [
+      "cases:SearchTag/${TagKey}"
+    ],
     "dependentActions": []
   },
   "searchrelateditems": {
@@ -667,6 +733,35 @@
       }
     ],
     "conditionKeys": [],
+    "dependentActions": []
+  },
+  "startmergecases": {
+    "name": "StartMergeCases",
+    "description": "Grants permission to merge cases in the case domain",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "Case",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "Domain",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "RelatedItem",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "connect:UserArn"
+    ],
     "dependentActions": []
   },
   "tagresource": {
@@ -801,6 +896,7 @@
       }
     ],
     "conditionKeys": [
+      "cases:IsBatchAction",
       "connect:UserArn"
     ],
     "dependentActions": []
@@ -819,6 +915,12 @@
       {
         "name": "Domain",
         "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "Field",
+        "required": false,
         "conditionKeys": [],
         "dependentActions": []
       }
@@ -859,6 +961,12 @@
         "dependentActions": []
       },
       {
+        "name": "Field",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "Layout",
         "required": true,
         "conditionKeys": [],
@@ -886,6 +994,12 @@
         "dependentActions": []
       },
       {
+        "name": "Field",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "RelatedItem",
         "required": true,
         "conditionKeys": [],
@@ -901,8 +1015,26 @@
     "accessLevel": "Write",
     "resourceTypes": [
       {
+        "name": "CaseRule",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "Domain",
         "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "Field",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "Layout",
+        "required": false,
         "conditionKeys": [],
         "dependentActions": []
       },

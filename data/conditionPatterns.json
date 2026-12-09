@@ -139,6 +139,9 @@
   "bedrock-agentcore": {
     "bedrock-agentcore:namespaceVariable/.+?": "bedrock-agentcore:namespaceVariable/${VariableName}"
   },
+  "cases": {
+    "cases:SearchTag/.+?": "cases:SearchTag/${TagKey}"
+  },
   "connect": {
     "connect:PrimaryAttribute/.+?": "connect:PrimaryAttribute/${PrimaryAttribute}",
     "connect:SearchTag/.+?": "connect:SearchTag/${TagKey}"

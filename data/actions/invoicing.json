@@ -95,6 +95,14 @@
     ],
     "dependentActions": []
   },
+  "geteinvoicedocument": {
+    "name": "GetEinvoiceDocument",
+    "description": "Grants permission to get an e-invoice document in a standard e-invoicing format",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "getinvoicepdf": {
     "name": "GetInvoicePDF",
     "description": "Grants permission to get downloadable Invoice document pre-signed URL with supplemental documents",

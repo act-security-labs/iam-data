@@ -1,4 +1,44 @@
 {
+  "createipguardrailpolicy": {
+    "name": "CreateIpGuardrailPolicy",
+    "description": "Grants permission to create an IP guardrail policy",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deleteipguardrailpolicy": {
+    "name": "DeleteIpGuardrailPolicy",
+    "description": "Grants permission to delete an IP guardrail policy",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getipguardrailpolicy": {
+    "name": "GetIpGuardrailPolicy",
+    "description": "Grants permission to get information about an IP guardrail policy",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listipguardrailpolicies": {
+    "name": "ListIpGuardrailPolicies",
+    "description": "Grants permission to list the IP guardrail policies in an organization",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updateipguardrailpolicy": {
+    "name": "UpdateIpGuardrailPolicy",
+    "description": "Grants permission to update the rules of an IP guardrail policy",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "activatekeysigningkey": {
     "name": "ActivateKeySigningKey",
     "description": "Grants permission to activate a key-signing key so that it can be used for signing by DNSSEC",
@@ -137,14 +177,6 @@
     "conditionKeys": [
       "route53:VPCs"
     ],
-    "dependentActions": []
-  },
-  "createipguardrailpolicy": {
-    "name": "CreateIpGuardrailPolicy",
-    "description": "Grants permission to create an IP guardrail policy",
-    "accessLevel": "Write",
-    "resourceTypes": [],
-    "conditionKeys": [],
     "dependentActions": []
   },
   "createkeysigningkey": {
@@ -333,14 +365,6 @@
         "dependentActions": []
       }
     ],
-    "conditionKeys": [],
-    "dependentActions": []
-  },
-  "deleteipguardrailpolicy": {
-    "name": "DeleteIpGuardrailPolicy",
-    "description": "Grants permission to delete an IP guardrail policy",
-    "accessLevel": "Write",
-    "resourceTypes": [],
     "conditionKeys": [],
     "dependentActions": []
   },
@@ -673,14 +697,6 @@
     "conditionKeys": [],
     "dependentActions": []
   },
-  "getipguardrailpolicy": {
-    "name": "GetIpGuardrailPolicy",
-    "description": "Grants permission to get information about an IP guardrail policy",
-    "accessLevel": "Read",
-    "resourceTypes": [],
-    "conditionKeys": [],
-    "dependentActions": []
-  },
   "getqueryloggingconfig": {
     "name": "GetQueryLoggingConfig",
     "description": "Grants permission to get information about a specified configuration for DNS query logging",
@@ -880,14 +896,6 @@
     "conditionKeys": [
       "route53:VPCs"
     ],
-    "dependentActions": []
-  },
-  "listipguardrailpolicies": {
-    "name": "ListIpGuardrailPolicies",
-    "description": "Grants permission to list the IP guardrail policies in an organization",
-    "accessLevel": "List",
-    "resourceTypes": [],
-    "conditionKeys": [],
     "dependentActions": []
   },
   "listqueryloggingconfigs": {
@@ -1138,14 +1146,6 @@
         "dependentActions": []
       }
     ],
-    "conditionKeys": [],
-    "dependentActions": []
-  },
-  "updateipguardrailpolicy": {
-    "name": "UpdateIpGuardrailPolicy",
-    "description": "Grants permission to update the rules of an IP guardrail policy",
-    "accessLevel": "Write",
-    "resourceTypes": [],
     "conditionKeys": [],
     "dependentActions": []
   },

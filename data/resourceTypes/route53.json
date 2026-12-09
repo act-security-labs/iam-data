@@ -37,9 +37,5 @@
   "trafficpolicyinstance": {
     "key": "trafficpolicyinstance",
     "arn": "arn:${Partition}:route53:::trafficpolicyinstance/${Id}"
-  },
-  "vpc": {
-    "key": "vpc",
-    "arn": "arn:${Partition}:ec2:${Region}:${Account}:vpc/${VpcId}"
   }
 }

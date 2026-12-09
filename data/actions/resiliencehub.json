@@ -809,6 +809,31 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "getresiliencescore": {
+    "name": "GetResilienceScore",
+    "description": "Grants permission to get the resilience score of a service, or its score under a proposed scoring configuration",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "service",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getscoringconfiguration": {
+    "name": "GetScoringConfiguration",
+    "description": "Grants permission to get the active resilience scoring configuration for the account",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "getservice": {
     "name": "GetService",
     "description": "Grants permission to retrieve a service",
@@ -1367,6 +1392,23 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "listservicescoreevents": {
+    "name": "ListServiceScoreEvents",
+    "description": "Grants permission to list the resilience score events of a service",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "service",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "listservicetopologyedges": {
     "name": "ListServiceTopologyEdges",
     "description": "Grants permission to list service topology edges",
@@ -1692,6 +1734,14 @@
         "dependentActions": []
       }
     ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "putscoringconfiguration": {
+    "name": "PutScoringConfiguration",
+    "description": "Grants permission to set the resilience scoring configuration for the account",
+    "accessLevel": "Write",
+    "resourceTypes": [],
     "conditionKeys": [],
     "dependentActions": []
   },
