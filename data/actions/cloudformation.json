@@ -185,7 +185,7 @@
   },
   "createstackinstances": {
     "name": "CreateStackInstances",
-    "description": "Grants permission to create stack instances for the specified accounts, within the specified regions",
+    "description": "Grants permission to create stack instances for the specified accounts, within the specified regions. The stackset-target resource type applies only to service-managed StackSets",
     "accessLevel": "Write",
     "resourceTypes": [
       {
@@ -208,7 +208,6 @@
       }
     ],
     "conditionKeys": [
-      "aws:TagKeys",
       "cloudformation:TargetRegion"
     ],
     "dependentActions": []
@@ -301,7 +300,7 @@
   },
   "deletestackinstances": {
     "name": "DeleteStackInstances",
-    "description": "Grants permission to delete stack instances for the specified accounts, in the specified regions",
+    "description": "Grants permission to delete stack instances for the specified accounts, in the specified regions. The stackset-target resource type applies only to service-managed StackSets",
     "accessLevel": "Write",
     "resourceTypes": [
       {
@@ -335,6 +334,21 @@
     "resourceTypes": [
       {
         "name": "stackset",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deletetypepolicy": {
+    "name": "DeleteTypePolicy",
+    "description": "Grants permission to delete the policy that shares a private CloudFormation resource type with accounts in the caller's organization",
+    "accessLevel": "Permissions management, Write",
+    "resourceTypes": [
+      {
+        "name": "type",
         "required": true,
         "conditionKeys": [],
         "dependentActions": []
@@ -763,6 +777,21 @@
     ],
     "dependentActions": []
   },
+  "gettypepolicy": {
+    "name": "GetTypePolicy",
+    "description": "Grants permission to return the policy that shares a private CloudFormation resource type with accounts in the caller's organization",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "type",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "importstackstostackset": {
     "name": "ImportStacksToStackSet",
     "description": "Grants permission to enable users to import existing stacks to a new or existing stackset",
@@ -1036,6 +1065,21 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "puttypepolicy": {
+    "name": "PutTypePolicy",
+    "description": "Grants permission to create or update the policy that shares a private CloudFormation resource type with accounts in the caller's organization",
+    "accessLevel": "Permissions management, Write",
+    "resourceTypes": [
+      {
+        "name": "type",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "recordhandlerprogress": {
     "name": "RecordHandlerProgress",
     "description": "Grants permission to record the handler progress",
@@ -1287,7 +1331,7 @@
   },
   "updatestackinstances": {
     "name": "UpdateStackInstances",
-    "description": "Grants permission to update the parameter values for stack instances for the specified accounts, within the specified regions",
+    "description": "Grants permission to update the parameter values for stack instances for the specified accounts, within the specified regions. The stackset-target resource type applies only to service-managed StackSets",
     "accessLevel": "Write",
     "resourceTypes": [
       {
@@ -1316,7 +1360,7 @@
   },
   "updatestackset": {
     "name": "UpdateStackSet",
-    "description": "Grants permission to update a stackset as specified in the template",
+    "description": "Grants permission to update a stackset as specified in the template. The stackset-target resource type applies only to service-managed StackSets",
     "accessLevel": "Write",
     "resourceTypes": [
       {

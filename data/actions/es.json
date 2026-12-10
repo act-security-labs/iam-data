@@ -65,7 +65,7 @@
   },
   "addtags": {
     "name": "AddTags",
-    "description": "Grants permission to attach resource tags to an OpenSearch Service domain, data source, or application",
+    "description": "Grants permission to attach resource tags to an OpenSearch Service domain, data source, application, ingestion job, or ingestion stream",
     "accessLevel": "Tagging, Write",
     "resourceTypes": [
       {
@@ -1354,7 +1354,7 @@
   },
   "listtags": {
     "name": "ListTags",
-    "description": "Grants permission to display all resource tags for an OpenSearch Service domain, data source, or application",
+    "description": "Grants permission to display all resource tags for an OpenSearch Service domain, data source, application, ingestion job, or ingestion stream",
     "accessLevel": "Read",
     "resourceTypes": [
       {
@@ -1490,7 +1490,7 @@
   },
   "removetags": {
     "name": "RemoveTags",
-    "description": "Grants permission to remove resource tags from an OpenSearch Service domain, data source, or application",
+    "description": "Grants permission to remove resource tags from an OpenSearch Service domain, data source, application, ingestion job, or ingestion stream",
     "accessLevel": "Tagging, Write",
     "resourceTypes": [
       {

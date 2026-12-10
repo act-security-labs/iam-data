@@ -16,6 +16,156 @@
     ],
     "dependentActions": []
   },
+  "batchdeletepentests": {
+    "name": "BatchDeletePentests",
+    "description": "Grants permission to delete multiple penetration tests in a single request",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "environments",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "batchgetpentestfindings": {
+    "name": "BatchGetPentestFindings",
+    "description": "Grants permission to retrieve multiple penetration test findings in a single request",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "environments",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "batchgetpentestjobcontentmetadata": {
+    "name": "BatchGetPentestJobContentMetadata",
+    "description": "Grants permission to retrieve the content metadata of multiple penetration test jobs in a single request",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "environments",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "batchgetpentestjobtasks": {
+    "name": "BatchGetPentestJobTasks",
+    "description": "Grants permission to retrieve multiple penetration test job tasks in a single request",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "environments",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "batchgetpentestjobs": {
+    "name": "BatchGetPentestJobs",
+    "description": "Grants permission to retrieve multiple penetration test jobs in a single request",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "environments",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "batchgetpentestloginvalidationruns": {
+    "name": "BatchGetPentestLoginValidationRuns",
+    "description": "Grants permission to retrieve multiple login validation runs in a single request",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "environments",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "batchgetpentestthreatmodelruns": {
+    "name": "BatchGetPentestThreatModelRuns",
+    "description": "Grants permission to retrieve multiple threat model runs in a single request",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "environments",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "batchgetpentestthreats": {
+    "name": "BatchGetPentestThreats",
+    "description": "Grants permission to retrieve multiple threats in a single request",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "environments",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "batchgetpentests": {
+    "name": "BatchGetPentests",
+    "description": "Grants permission to retrieve multiple penetration tests in a single request",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "environments",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "batchgettargetdomains": {
+    "name": "BatchGetTargetDomains",
+    "description": "Grants permission to retrieve multiple target domains in a single request",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "target-domain",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "createcodefinding": {
     "name": "CreateCodeFinding",
     "description": "Grants permission to create a code finding in an environment",
@@ -109,6 +259,8 @@
       }
     ],
     "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys",
       "continuum:S3BucketName"
     ],
     "dependentActions": []
@@ -118,6 +270,21 @@
     "description": "Grants permission to create a Supply Chain package decision",
     "accessLevel": "Write",
     "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "createpentest": {
+    "name": "CreatePentest",
+    "description": "Grants permission to create a penetration test in an environment",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "environments",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
     "conditionKeys": [],
     "dependentActions": []
   },
@@ -146,6 +313,24 @@
     "resourceTypes": [
       {
         "name": "supply-chain-policy-exception",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
+    "dependentActions": []
+  },
+  "createtargetdomain": {
+    "name": "CreateTargetDomain",
+    "description": "Grants permission to register a target domain",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "target-domain",
         "required": true,
         "conditionKeys": [],
         "dependentActions": []
@@ -224,6 +409,21 @@
     "resourceTypes": [
       {
         "name": "supply-chain-policy-exception",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deletetargetdomain": {
+    "name": "DeleteTargetDomain",
+    "description": "Grants permission to delete a target domain",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "target-domain",
         "required": true,
         "conditionKeys": [],
         "dependentActions": []
@@ -598,6 +798,171 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "listpentestactormessages": {
+    "name": "ListPentestActorMessages",
+    "description": "Grants permission to list the MFA messages received for a penetration test actor at its service-generated address",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "environments",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listpentestdiscovereddomains": {
+    "name": "ListPentestDiscoveredDomains",
+    "description": "Grants permission to list the domains discovered by a penetration test",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "environments",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listpentestdiscoveredendpoints": {
+    "name": "ListPentestDiscoveredEndpoints",
+    "description": "Grants permission to list the endpoints discovered by a penetration test job",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "environments",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listpentestfindings": {
+    "name": "ListPentestFindings",
+    "description": "Grants permission to list penetration test findings",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "environments",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listpentestintegratedresources": {
+    "name": "ListPentestIntegratedResources",
+    "description": "Grants permission to list the integrated resources of an environment",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "environments",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listpentestjobtasks": {
+    "name": "ListPentestJobTasks",
+    "description": "Grants permission to list the tasks of a penetration test job",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "environments",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listpentestjobs": {
+    "name": "ListPentestJobs",
+    "description": "Grants permission to list penetration test jobs",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "environments",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listpentestresourcesfromintegration": {
+    "name": "ListPentestResourcesFromIntegration",
+    "description": "Grants permission to list the resources available from an integration",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "integrations",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listpentestthreatmodelruns": {
+    "name": "ListPentestThreatModelRuns",
+    "description": "Grants permission to list threat model runs",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "environments",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listpentestthreats": {
+    "name": "ListPentestThreats",
+    "description": "Grants permission to list the threats found by a threat model run",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "environments",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listpentests": {
+    "name": "ListPentests",
+    "description": "Grants permission to list penetration tests",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "environments",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "listsupplychainpolicies": {
     "name": "ListSupplyChainPolicies",
     "description": "Grants permission to list Supply Chain policies",
@@ -634,6 +999,12 @@
     "accessLevel": "Read",
     "resourceTypes": [
       {
+        "name": "integrations",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "supply-chain-policy",
         "required": false,
         "conditionKeys": [],
@@ -642,6 +1013,27 @@
       {
         "name": "supply-chain-policy-exception",
         "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "target-domain",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listtargetdomains": {
+    "name": "ListTargetDomains",
+    "description": "Grants permission to list target domains",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "target-domain",
+        "required": true,
         "conditionKeys": [],
         "dependentActions": []
       }
@@ -672,11 +1064,107 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "startpentestcoderemediation": {
+    "name": "StartPentestCodeRemediation",
+    "description": "Grants permission to start code remediation for penetration test findings",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "environments",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "startpentestjob": {
+    "name": "StartPentestJob",
+    "description": "Grants permission to start a penetration test job",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "environments",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "startpentestloginvalidationrun": {
+    "name": "StartPentestLoginValidationRun",
+    "description": "Grants permission to start a login validation run for a penetration test",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "environments",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "startpentestthreatmodelrun": {
+    "name": "StartPentestThreatModelRun",
+    "description": "Grants permission to start a threat model run for a penetration test",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "environments",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "stoppentestjob": {
+    "name": "StopPentestJob",
+    "description": "Grants permission to stop a running penetration test job",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "environments",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "stoppentestthreatmodelrun": {
+    "name": "StopPentestThreatModelRun",
+    "description": "Grants permission to stop a running threat model run",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "environments",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "tagresource": {
     "name": "TagResource",
     "description": "Grants permission to add tags to a Continuum resource",
     "accessLevel": "Tagging, Write",
     "resourceTypes": [
+      {
+        "name": "integrations",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
       {
         "name": "supply-chain-policy",
         "required": false,
@@ -685,6 +1173,12 @@
       },
       {
         "name": "supply-chain-policy-exception",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "target-domain",
         "required": false,
         "conditionKeys": [],
         "dependentActions": []
@@ -702,6 +1196,12 @@
     "accessLevel": "Tagging, Write",
     "resourceTypes": [
       {
+        "name": "integrations",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "supply-chain-policy",
         "required": false,
         "conditionKeys": [],
@@ -709,6 +1209,12 @@
       },
       {
         "name": "supply-chain-policy-exception",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "target-domain",
         "required": false,
         "conditionKeys": [],
         "dependentActions": []
@@ -772,6 +1278,72 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "updatepentest": {
+    "name": "UpdatePentest",
+    "description": "Grants permission to update a penetration test",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "environments",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updatepentestdiscovereddomains": {
+    "name": "UpdatePentestDiscoveredDomains",
+    "description": "Grants permission to update the classification of domains discovered by a penetration test",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "environments",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updatepentestfinding": {
+    "name": "UpdatePentestFinding",
+    "description": "Grants permission to update a penetration test finding",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "environments",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updatepentestintegratedresources": {
+    "name": "UpdatePentestIntegratedResources",
+    "description": "Grants permission to update the integrated resources of an environment",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "environments",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "integrations",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "updatesupplychainpolicy": {
     "name": "UpdateSupplyChainPolicy",
     "description": "Grants permission to update a Supply Chain policy",
@@ -794,6 +1366,36 @@
     "resourceTypes": [
       {
         "name": "supply-chain-policy-exception",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updatetargetdomain": {
+    "name": "UpdateTargetDomain",
+    "description": "Grants permission to update a target domain",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "target-domain",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "verifytargetdomain": {
+    "name": "VerifyTargetDomain",
+    "description": "Grants permission to verify ownership of a target domain",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "target-domain",
         "required": true,
         "conditionKeys": [],
         "dependentActions": []

@@ -98,6 +98,8 @@
   "cloudtrail": "management-and-governance",
   "cloudtrail-data": "management-and-governance",
   "cloudwatch": "management-and-governance",
+  "coda": "analytics",
+  "coda-access": "analytics",
   "codeartifact": "developer-tools",
   "codebuild": "developer-tools",
   "codecatalyst": "developer-tools",

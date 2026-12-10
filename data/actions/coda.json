@@ -1,0 +1,705 @@
+{
+  "acceptdelegation": {
+    "name": "AcceptDelegation",
+    "description": "Grants permission to accept a delegation that targets your account or organization",
+    "accessLevel": "Permissions management, Write",
+    "resourceTypes": [
+      {
+        "name": "delegation",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "acceptdelegationrenewal": {
+    "name": "AcceptDelegationRenewal",
+    "description": "Grants permission to accept the renewal of a delegation that targets your account or organization",
+    "accessLevel": "Permissions management, Write",
+    "resourceTypes": [
+      {
+        "name": "delegation",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "associatecapabilitygrant": {
+    "name": "AssociateCapabilityGrant",
+    "description": "Grants permission to add a capability grant to an access group",
+    "accessLevel": "Permissions management, Write",
+    "resourceTypes": [
+      {
+        "name": "access-group",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "canceldelegation": {
+    "name": "CancelDelegation",
+    "description": "Grants permission to cancel a delegation that you offered before it is accepted",
+    "accessLevel": "Permissions management, Write",
+    "resourceTypes": [
+      {
+        "name": "delegation",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "createaccessgroup": {
+    "name": "CreateAccessGroup",
+    "description": "Grants permission to create an access group. Requires coda:TagResource when tags are specified",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "access-group",
+        "required": true,
+        "conditionKeys": [
+          "aws:RequestTag/${TagKey}",
+          "aws:ResourceTag/${TagKey}",
+          "aws:TagKeys"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "createcapability": {
+    "name": "CreateCapability",
+    "description": "Grants permission to create a capability. Requires coda:TagResource when tags are specified",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "capability",
+        "required": true,
+        "conditionKeys": [
+          "aws:RequestTag/${TagKey}",
+          "aws:ResourceTag/${TagKey}",
+          "aws:TagKeys"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "createdelegation": {
+    "name": "CreateDelegation",
+    "description": "Grants permission to create a delegation that offers a package to a customer account or organization. Requires coda:TagResource when tags are specified",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "delegation",
+        "required": true,
+        "conditionKeys": [
+          "aws:RequestTag/${TagKey}",
+          "aws:ResourceTag/${TagKey}",
+          "aws:TagKeys"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "createdelegationrenewal": {
+    "name": "CreateDelegationRenewal",
+    "description": "Grants permission to request the renewal of a delegation that you offered",
+    "accessLevel": "Permissions management, Write",
+    "resourceTypes": [
+      {
+        "name": "delegation",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "createpackage": {
+    "name": "CreatePackage",
+    "description": "Grants permission to create a package. Requires coda:TagResource when tags are specified",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "package",
+        "required": true,
+        "conditionKeys": [
+          "aws:RequestTag/${TagKey}",
+          "aws:ResourceTag/${TagKey}",
+          "aws:TagKeys"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deleteaccessgroup": {
+    "name": "DeleteAccessGroup",
+    "description": "Grants permission to delete an access group",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "access-group",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deletecapability": {
+    "name": "DeleteCapability",
+    "description": "Grants permission to delete a capability",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "capability",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deletepackage": {
+    "name": "DeletePackage",
+    "description": "Grants permission to delete a package",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "package",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "disassociatecapabilitygrant": {
+    "name": "DisassociateCapabilityGrant",
+    "description": "Grants permission to remove a capability grant from an access group",
+    "accessLevel": "Permissions management, Write",
+    "resourceTypes": [
+      {
+        "name": "access-group",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getaccessgroup": {
+    "name": "GetAccessGroup",
+    "description": "Grants permission to get the details of an access group",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "access-group",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getaccessgrouppolicy": {
+    "name": "GetAccessGroupPolicy",
+    "description": "Grants permission to get the resource policy of an access group",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "access-group",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getcapability": {
+    "name": "GetCapability",
+    "description": "Grants permission to get the details of a capability",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "capability",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getcapabilitygrant": {
+    "name": "GetCapabilityGrant",
+    "description": "Grants permission to get the details of a capability grant",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "capability-grant",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getdelegation": {
+    "name": "GetDelegation",
+    "description": "Grants permission to get the details of a delegation",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "delegation",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getlinkedaccount": {
+    "name": "GetLinkedAccount",
+    "description": "Grants permission to get the details of a linked account",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "linked-account",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getpackage": {
+    "name": "GetPackage",
+    "description": "Grants permission to get the details of a package",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "package",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getsettings": {
+    "name": "GetSettings",
+    "description": "Grants permission to get the settings of your account",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listaccessgroups": {
+    "name": "ListAccessGroups",
+    "description": "Grants permission to list the access groups in your account",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listcapabilities": {
+    "name": "ListCapabilities",
+    "description": "Grants permission to list capabilities in an ownership scope",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listcapabilitygrants": {
+    "name": "ListCapabilityGrants",
+    "description": "Grants permission to list capability grants",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listdelegations": {
+    "name": "ListDelegations",
+    "description": "Grants permission to list the delegations offered by or targeting your account",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listlinkedaccounts": {
+    "name": "ListLinkedAccounts",
+    "description": "Grants permission to list the linked accounts in your account",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listpackages": {
+    "name": "ListPackages",
+    "description": "Grants permission to list the packages visible to your account",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listtagsforresource": {
+    "name": "ListTagsForResource",
+    "description": "Grants permission to list the tags on a resource",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "access-group",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      },
+      {
+        "name": "capability",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      },
+      {
+        "name": "capability-grant",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      },
+      {
+        "name": "delegation",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      },
+      {
+        "name": "linked-account",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      },
+      {
+        "name": "package",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "putaccessgrouppolicy": {
+    "name": "PutAccessGroupPolicy",
+    "description": "Grants permission to set the resource policy of an access group",
+    "accessLevel": "Permissions management, Write",
+    "resourceTypes": [
+      {
+        "name": "access-group",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "rejectdelegation": {
+    "name": "RejectDelegation",
+    "description": "Grants permission to reject a delegation that targets your account or organization",
+    "accessLevel": "Permissions management, Write",
+    "resourceTypes": [
+      {
+        "name": "delegation",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "rejectdelegationrenewal": {
+    "name": "RejectDelegationRenewal",
+    "description": "Grants permission to reject the renewal of a delegation that targets your account or organization",
+    "accessLevel": "Permissions management, Write",
+    "resourceTypes": [
+      {
+        "name": "delegation",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "revokedelegation": {
+    "name": "RevokeDelegation",
+    "description": "Grants permission to revoke a delegation that you offered or that targets your account or organization",
+    "accessLevel": "Permissions management, Write",
+    "resourceTypes": [
+      {
+        "name": "delegation",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "tagresource": {
+    "name": "TagResource",
+    "description": "Grants permission to add or overwrite tags on a resource",
+    "accessLevel": "Tagging, Write",
+    "resourceTypes": [
+      {
+        "name": "access-group",
+        "required": false,
+        "conditionKeys": [
+          "aws:RequestTag/${TagKey}",
+          "aws:ResourceTag/${TagKey}",
+          "aws:TagKeys"
+        ],
+        "dependentActions": []
+      },
+      {
+        "name": "capability",
+        "required": false,
+        "conditionKeys": [
+          "aws:RequestTag/${TagKey}",
+          "aws:ResourceTag/${TagKey}",
+          "aws:TagKeys"
+        ],
+        "dependentActions": []
+      },
+      {
+        "name": "capability-grant",
+        "required": false,
+        "conditionKeys": [
+          "aws:RequestTag/${TagKey}",
+          "aws:ResourceTag/${TagKey}",
+          "aws:TagKeys"
+        ],
+        "dependentActions": []
+      },
+      {
+        "name": "delegation",
+        "required": false,
+        "conditionKeys": [
+          "aws:RequestTag/${TagKey}",
+          "aws:ResourceTag/${TagKey}",
+          "aws:TagKeys"
+        ],
+        "dependentActions": []
+      },
+      {
+        "name": "linked-account",
+        "required": false,
+        "conditionKeys": [
+          "aws:RequestTag/${TagKey}",
+          "aws:ResourceTag/${TagKey}",
+          "aws:TagKeys"
+        ],
+        "dependentActions": []
+      },
+      {
+        "name": "package",
+        "required": false,
+        "conditionKeys": [
+          "aws:RequestTag/${TagKey}",
+          "aws:ResourceTag/${TagKey}",
+          "aws:TagKeys"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "untagresource": {
+    "name": "UntagResource",
+    "description": "Grants permission to remove tags from a resource",
+    "accessLevel": "Tagging, Write",
+    "resourceTypes": [
+      {
+        "name": "access-group",
+        "required": false,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}",
+          "aws:TagKeys"
+        ],
+        "dependentActions": []
+      },
+      {
+        "name": "capability",
+        "required": false,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}",
+          "aws:TagKeys"
+        ],
+        "dependentActions": []
+      },
+      {
+        "name": "capability-grant",
+        "required": false,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}",
+          "aws:TagKeys"
+        ],
+        "dependentActions": []
+      },
+      {
+        "name": "delegation",
+        "required": false,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}",
+          "aws:TagKeys"
+        ],
+        "dependentActions": []
+      },
+      {
+        "name": "linked-account",
+        "required": false,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}",
+          "aws:TagKeys"
+        ],
+        "dependentActions": []
+      },
+      {
+        "name": "package",
+        "required": false,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}",
+          "aws:TagKeys"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updateaccessgroup": {
+    "name": "UpdateAccessGroup",
+    "description": "Grants permission to update the name or description of an access group",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "access-group",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updatelinkedaccount": {
+    "name": "UpdateLinkedAccount",
+    "description": "Grants permission to update the display name of a linked account",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "linked-account",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updatesettings": {
+    "name": "UpdateSettings",
+    "description": "Grants permission to update the settings of your account",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  }
+}

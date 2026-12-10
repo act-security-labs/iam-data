@@ -1,0 +1,13 @@
+{
+  "capability-grant": {
+    "key": "capability-grant",
+    "arn": "arn:${Partition}:coda::${Account}:capability-grant/${CapabilityGrantId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}",
+      "coda:CapabilityArn",
+      "coda:DelegationArn",
+      "coda:GrantType",
+      "coda:LinkedAccountId"
+    ]
+  }
+}

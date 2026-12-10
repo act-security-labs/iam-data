@@ -1,0 +1,23 @@
+{
+  "issuegrantcontext": {
+    "name": "IssueGrantContext",
+    "description": "Grants permission to issue a grant context for the role of a capability grant through an access group",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "capability-grant",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}",
+          "coda:CapabilityArn",
+          "coda:DelegationArn",
+          "coda:GrantType",
+          "coda:LinkedAccountId"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  }
+}

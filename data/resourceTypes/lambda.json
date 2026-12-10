@@ -50,11 +50,17 @@
   },
   "layer": {
     "key": "layer",
-    "arn": "arn:${Partition}:lambda:${Region}:${Account}:layer:${LayerName}"
+    "arn": "arn:${Partition}:lambda:${Region}:${Account}:layer:${LayerName}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
   },
   "layerversion": {
     "key": "layerVersion",
-    "arn": "arn:${Partition}:lambda:${Region}:${Account}:layer:${LayerName}:${LayerVersion}"
+    "arn": "arn:${Partition}:lambda:${Region}:${Account}:layer:${LayerName}:${LayerVersion}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
   },
   "microvmimage": {
     "key": "microvmImage",

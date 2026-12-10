@@ -273,6 +273,24 @@
     ],
     "dependentActions": []
   },
+  "createlayer": {
+    "name": "CreateLayer",
+    "description": "Grants permission to create an AWS Lambda layer",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "layer",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
+    "dependentActions": []
+  },
   "createmicrovmauthtoken": {
     "name": "CreateMicrovmAuthToken",
     "description": "Grants permission to create an auth token for an AWS Lambda MicroVM",
@@ -586,6 +604,21 @@
       "lambda:FunctionArn",
       "lambda:FunctionUrlAuthType"
     ],
+    "dependentActions": []
+  },
+  "deletelayer": {
+    "name": "DeleteLayer",
+    "description": "Grants permission to delete an AWS Lambda layer and all of its versions",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "layer",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
     "dependentActions": []
   },
   "deletelayerversion": {
@@ -1026,6 +1059,21 @@
       "lambda:FunctionArn",
       "lambda:FunctionUrlAuthType"
     ],
+    "dependentActions": []
+  },
+  "getlayer": {
+    "name": "GetLayer",
+    "description": "Grants permission to view details about an AWS Lambda layer",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "layer",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
     "dependentActions": []
   },
   "getlayerversion": {
@@ -1472,7 +1520,14 @@
     "name": "ListLayerVersions",
     "description": "Grants permission to retrieve a list of versions of an AWS Lambda layer",
     "accessLevel": "List",
-    "resourceTypes": [],
+    "resourceTypes": [
+      {
+        "name": "layer",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
     "conditionKeys": [],
     "dependentActions": []
   },
@@ -1631,7 +1686,7 @@
   },
   "listtags": {
     "name": "ListTags",
-    "description": "Grants permission to retrieve a list of tags for an AWS Lambda function, event source mapping, capacity provider, code signing configuration, network connector, MicroVM image resource, a web function resource, or a runtime resource",
+    "description": "Grants permission to retrieve a list of tags for an AWS Lambda function, event source mapping, capacity provider, code signing configuration, layer, network connector, MicroVM image resource, a web function resource, or a runtime resource",
     "accessLevel": "Read",
     "resourceTypes": [
       {
@@ -1654,6 +1709,12 @@
       },
       {
         "name": "function",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "layer",
         "required": false,
         "conditionKeys": [],
         "dependentActions": []
@@ -2102,7 +2163,7 @@
   },
   "tagresource": {
     "name": "TagResource",
-    "description": "Grants permission to add tags to an AWS Lambda function, event source mapping, capacity provider, code signing configuration, network connector, MicroVM image resource, a web function resource, or a runtime resource",
+    "description": "Grants permission to add tags to an AWS Lambda function, event source mapping, capacity provider, code signing configuration, layer, network connector, MicroVM image resource, a web function resource, or a runtime resource",
     "accessLevel": "Tagging, Write",
     "resourceTypes": [
       {
@@ -2125,6 +2186,12 @@
       },
       {
         "name": "function",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "layer",
         "required": false,
         "conditionKeys": [],
         "dependentActions": []
@@ -2177,7 +2244,7 @@
   },
   "untagresource": {
     "name": "UntagResource",
-    "description": "Grants permission to remove tags from an AWS Lambda function, event source mapping, capacity provider, code signing configuration, network connector, MicroVM image resource, a web function resource, or a runtime resource",
+    "description": "Grants permission to remove tags from an AWS Lambda function, event source mapping, capacity provider, code signing configuration, layer, network connector, MicroVM image resource, a web function resource, or a runtime resource",
     "accessLevel": "Tagging, Write",
     "resourceTypes": [
       {
@@ -2200,6 +2267,12 @@
       },
       {
         "name": "function",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "layer",
         "required": false,
         "conditionKeys": [],
         "dependentActions": []
@@ -2383,6 +2456,21 @@
       "lambda:FunctionArn",
       "lambda:FunctionUrlAuthType"
     ],
+    "dependentActions": []
+  },
+  "updatelayer": {
+    "name": "UpdateLayer",
+    "description": "Grants permission to update the configuration of an AWS Lambda layer",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "layer",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
     "dependentActions": []
   },
   "updatemicrovmimage": {

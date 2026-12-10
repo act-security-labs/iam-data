@@ -1,0 +1,27 @@
+{
+  "aws:resourcetag/${tagkey}": {
+    "key": "aws:ResourceTag/${TagKey}",
+    "description": "Filters access by the tags associated with the resource",
+    "type": "String"
+  },
+  "coda:capabilityarn": {
+    "key": "coda:CapabilityArn",
+    "description": "Filters access by the ARN of the capability that the capability grant names",
+    "type": "ARN"
+  },
+  "coda:delegationarn": {
+    "key": "coda:DelegationArn",
+    "description": "Filters access by the ARN of the delegation that the capability grant belongs to",
+    "type": "ARN"
+  },
+  "coda:granttype": {
+    "key": "coda:GrantType",
+    "description": "Filters access by the type of the capability grant",
+    "type": "String"
+  },
+  "coda:linkedaccountid": {
+    "key": "coda:LinkedAccountId",
+    "description": "Filters access by the ID of the customer account that the capability grant is deployed into",
+    "type": "String"
+  }
+}

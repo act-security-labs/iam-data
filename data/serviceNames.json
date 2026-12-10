@@ -98,6 +98,8 @@
   "cloudtrail": "AWS CloudTrail",
   "cloudtrail-data": "AWS CloudTrail Data",
   "cloudwatch": "Amazon CloudWatch",
+  "coda": "AWS IAM CODA",
+  "coda-access": "AWS IAM CODA Access",
   "codeartifact": "AWS CodeArtifact",
   "codebuild": "AWS CodeBuild",
   "codecatalyst": "Amazon CodeCatalyst",

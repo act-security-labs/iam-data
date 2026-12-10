@@ -1,0 +1,44 @@
+{
+  "access-group": {
+    "key": "access-group",
+    "arn": "arn:${Partition}:coda::${Account}:access-group/${AccessGroupId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  },
+  "capability": {
+    "key": "capability",
+    "arn": "arn:${Partition}:coda::${Account}:capability/${CapabilityId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  },
+  "capability-grant": {
+    "key": "capability-grant",
+    "arn": "arn:${Partition}:coda::${Account}:capability-grant/${CapabilityGrantId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  },
+  "delegation": {
+    "key": "delegation",
+    "arn": "arn:${Partition}:coda::${Account}:delegation/${DelegationId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  },
+  "linked-account": {
+    "key": "linked-account",
+    "arn": "arn:${Partition}:coda::${Account}:linked-account/${LinkedAccountId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  },
+  "package": {
+    "key": "package",
+    "arn": "arn:${Partition}:coda::${Account}:package/${PackageId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  }
+}

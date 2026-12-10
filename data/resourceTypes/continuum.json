@@ -21,7 +21,10 @@
   },
   "integrations": {
     "key": "integrations",
-    "arn": "arn:${Partition}:continuum:${Region}:${Account}:integrations/${IntegrationId}"
+    "arn": "arn:${Partition}:continuum:${Region}:${Account}:integrations/${IntegrationId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
   },
   "supply-chain-managed-policy": {
     "key": "supply-chain-managed-policy",
@@ -37,6 +40,13 @@
   "supply-chain-policy-exception": {
     "key": "supply-chain-policy-exception",
     "arn": "arn:${Partition}:continuum:${Region}:${Account}:supply-chain-policy-exception/${PolicyExceptionId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  },
+  "target-domain": {
+    "key": "target-domain",
+    "arn": "arn:${Partition}:continuum:${Region}:${Account}:target-domain/${TargetDomainId}",
     "conditionKeys": [
       "aws:ResourceTag/${TagKey}"
     ]

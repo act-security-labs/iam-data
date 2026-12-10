@@ -98,6 +98,8 @@
   "cloudtrail",
   "cloudtrail-data",
   "cloudwatch",
+  "coda",
+  "coda-access",
   "codeartifact",
   "codebuild",
   "codecatalyst",

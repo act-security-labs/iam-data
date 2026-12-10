@@ -8983,6 +8983,14 @@
     ],
     "dependentActions": []
   },
+  "updatetrainingplan": {
+    "name": "UpdateTrainingPlan",
+    "description": "Grants permission to update an existing training plan",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "updatetrial": {
     "name": "UpdateTrial",
     "description": "Grants permission to update a trial",

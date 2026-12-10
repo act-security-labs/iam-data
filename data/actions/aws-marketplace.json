@@ -182,7 +182,9 @@
     "description": "Grants permission to list existing assessments",
     "accessLevel": "List",
     "resourceTypes": [],
-    "conditionKeys": [],
+    "conditionKeys": [
+      "aws-marketplace:Catalog"
+    ],
     "dependentActions": []
   },
   "listchangesets": {
@@ -190,7 +192,9 @@
     "description": "Grants permission to list existing change sets",
     "accessLevel": "List",
     "resourceTypes": [],
-    "conditionKeys": [],
+    "conditionKeys": [
+      "aws-marketplace:Catalog"
+    ],
     "dependentActions": []
   },
   "listentities": {
@@ -198,7 +202,9 @@
     "description": "Grants permission to list existing entities",
     "accessLevel": "List",
     "resourceTypes": [],
-    "conditionKeys": [],
+    "conditionKeys": [
+      "aws-marketplace:Catalog"
+    ],
     "dependentActions": []
   },
   "listinvoicesubmissiontasks": {

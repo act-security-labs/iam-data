@@ -1,4 +1,9 @@
 {
+  "aws-marketplace:catalog": {
+    "key": "aws-marketplace:Catalog",
+    "description": "Filters access by the catalog the request is made against (the Catalog parameter in the request)",
+    "type": "String"
+  },
   "aws-marketplace:intent": {
     "key": "aws-marketplace:Intent",
     "description": "Filters access by the Intent parameter in the StartChangeSet request",

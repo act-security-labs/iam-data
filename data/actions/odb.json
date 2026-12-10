@@ -893,6 +893,21 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "listautonomousdatabaserefreshableclones": {
+    "name": "ListAutonomousDatabaseRefreshableClones",
+    "description": "Grants permission to list the refreshable clones of the specified Autonomous Database",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "autonomous-database",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "listautonomousdatabaseversions": {
     "name": "ListAutonomousDatabaseVersions",
     "description": "Grants permission to list information about the Oracle Database software versions that are available for Autonomous Databases",
@@ -1225,6 +1240,21 @@
   "startautonomousdatabase": {
     "name": "StartAutonomousDatabase",
     "description": "Grants permission to start the specified Autonomous Database",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "autonomous-database",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "startautonomousdatabaserefresh": {
+    "name": "StartAutonomousDatabaseRefresh",
+    "description": "Grants permission to start a refresh of the specified refreshable clone Autonomous Database with data from its source database",
     "accessLevel": "Write",
     "resourceTypes": [
       {
