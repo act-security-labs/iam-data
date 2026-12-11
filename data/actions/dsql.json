@@ -29,6 +29,21 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "createclusterfromsource": {
+    "name": "CreateClusterFromSource",
+    "description": "Grants permission to create a cluster from a source cluster's data at a specific point in time",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "Cluster",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "injecterror": {
     "name": "InjectError",
     "description": "Grants permission to inject errors in targeted clusters",
@@ -75,6 +90,21 @@
   "removepeercluster": {
     "name": "RemovePeerCluster",
     "description": "Grants permission to remove a peer cluster from a multi-Region cluster",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "Cluster",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updateclusterrecoveryconfiguration": {
+    "name": "UpdateClusterRecoveryConfiguration",
+    "description": "Grants permission to set the point-in-time recovery period of a cluster",
     "accessLevel": "Write",
     "resourceTypes": [
       {

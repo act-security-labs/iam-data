@@ -3529,6 +3529,7 @@
       "aws:RequestTag/${TagKey}",
       "aws:ResourceTag/${TagKey}",
       "aws:TagKeys",
+      "connect:FileUseCaseType",
       "connect:InstanceId"
     ],
     "dependentActions": []
@@ -4178,6 +4179,7 @@
       "connect:Channel",
       "connect:ContactAssociationId",
       "connect:InstanceId",
+      "connect:ReferenceType",
       "connect:UserArn"
     ],
     "dependentActions": []

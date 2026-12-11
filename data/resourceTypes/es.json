@@ -27,6 +27,20 @@
       "aws:ResourceTag/${TagKey}"
     ]
   },
+  "ingestion-job": {
+    "key": "ingestion-job",
+    "arn": "arn:${Partition}:es:${Region}:${Account}:domain/${DomainName}/ingestion-job/${IngestionJobId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  },
+  "ingestion-stream": {
+    "key": "ingestion-stream",
+    "arn": "arn:${Partition}:es:${Region}:${Account}:domain/${DomainName}/ingestion-stream/${IngestionStreamId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  },
   "opensearchservice_role": {
     "key": "opensearchservice_role",
     "arn": "arn:${Partition}:iam::${Account}:role/aws-service-role/opensearchservice.amazonaws.com/AWSServiceRoleForAmazonOpenSearchService",

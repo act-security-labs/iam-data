@@ -44,6 +44,11 @@
     "description": "Filters access by restricting data table operations based on expression type",
     "type": "String"
   },
+  "connect:fileusecasetype": {
+    "key": "connect:FileUseCaseType",
+    "description": "Filters access by file use case types",
+    "type": "ArrayOfString"
+  },
   "connect:flowtype": {
     "key": "connect:FlowType",
     "description": "Filters access by Flow type",
@@ -78,6 +83,11 @@
     "key": "connect:PrimaryAttribute/${PrimaryAttribute}",
     "description": "Filters access by restricting which primary attributes the user can manage",
     "type": "String"
+  },
+  "connect:referencetype": {
+    "key": "connect:ReferenceType",
+    "description": "Filters access by contact reference types",
+    "type": "ArrayOfString"
   },
   "connect:searchcontactsbycontactanalysis": {
     "key": "connect:SearchContactsByContactAnalysis",

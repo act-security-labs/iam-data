@@ -1,4 +1,34 @@
 {
+  "cancelexportjob": {
+    "name": "CancelExportJob",
+    "description": "Grants permission to cancel an export job",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "database",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "cancelindexrebuild": {
+    "name": "CancelIndexRebuild",
+    "description": "Grants permission to cancel an index rebuild",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "database",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "cancelloaderjob": {
     "name": "CancelLoaderJob",
     "description": "Grants permission to cancel a loader job",
@@ -151,9 +181,39 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "getexportjobstatus": {
+    "name": "GetExportJobStatus",
+    "description": "Grants permission to check the status of an export job",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "database",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "getgraphsummary": {
     "name": "GetGraphSummary",
     "description": "Grants permission to get the graph summary from the database",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "database",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getindexrebuildstatus": {
+    "name": "GetIndexRebuildStatus",
+    "description": "Grants permission to check the status of an index rebuild",
     "accessLevel": "Read",
     "resourceTypes": [
       {
@@ -273,6 +333,21 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "getstorageinfo": {
+    "name": "GetStorageInfo",
+    "description": "Grants permission to get a breakdown of storage usage",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "database",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "getstreamrecords": {
     "name": "GetStreamRecords",
     "description": "Grants permission to fetch stream records from Neptune",
@@ -288,6 +363,36 @@
     "conditionKeys": [
       "neptune-db:QueryLanguage"
     ],
+    "dependentActions": []
+  },
+  "listexportjobs": {
+    "name": "ListExportJobs",
+    "description": "Grants permission to list all the export jobs",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "database",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listindexrebuilds": {
+    "name": "ListIndexRebuilds",
+    "description": "Grants permission to list all the index rebuilds",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "database",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
     "dependentActions": []
   },
   "listloaderjobs": {
@@ -400,6 +505,36 @@
   "resetdatabase": {
     "name": "ResetDatabase",
     "description": "Grants permission to get the token needed for reset and resets the Neptune database",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "database",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "startexportjob": {
+    "name": "StartExportJob",
+    "description": "Grants permission to start an export job",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "database",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "startindexrebuild": {
+    "name": "StartIndexRebuild",
+    "description": "Grants permission to start an index rebuild",
     "accessLevel": "Write",
     "resourceTypes": [
       {

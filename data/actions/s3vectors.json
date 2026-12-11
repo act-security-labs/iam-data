@@ -151,6 +151,24 @@
     ],
     "dependentActions": []
   },
+  "getvectorbucketlogging": {
+    "name": "GetVectorBucketLogging",
+    "description": "Grants permission to get the server access logging configuration for a vector bucket",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "VectorBucket",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}",
+      "s3vectors:VectorBucketTag/${TagKey}"
+    ],
+    "dependentActions": []
+  },
   "getvectorbucketpolicy": {
     "name": "GetVectorBucketPolicy",
     "description": "Grants permission to get the IAM resource policy for a specific vector bucket",
@@ -258,6 +276,24 @@
   "putvectorbucketdefaultindexmode": {
     "name": "PutVectorBucketDefaultIndexMode",
     "description": "Grants permission to update the default index mode for a specified vector bucket",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "VectorBucket",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}",
+      "s3vectors:VectorBucketTag/${TagKey}"
+    ],
+    "dependentActions": []
+  },
+  "putvectorbucketlogging": {
+    "name": "PutVectorBucketLogging",
+    "description": "Grants permission to enable, update, or disable server access logging for a vector bucket",
     "accessLevel": "Write",
     "resourceTypes": [
       {

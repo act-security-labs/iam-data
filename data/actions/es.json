@@ -70,19 +70,31 @@
     "resourceTypes": [
       {
         "name": "application",
-        "required": true,
+        "required": false,
         "conditionKeys": [],
         "dependentActions": []
       },
       {
         "name": "datasource",
-        "required": true,
+        "required": false,
         "conditionKeys": [],
         "dependentActions": []
       },
       {
         "name": "domain",
-        "required": true,
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "ingestion-job",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "ingestion-stream",
+        "required": false,
         "conditionKeys": [],
         "dependentActions": []
       }
@@ -168,6 +180,21 @@
     "resourceTypes": [
       {
         "name": "domain",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "cancelingestionjob": {
+    "name": "CancelIngestionJob",
+    "description": "Grants permission to cancel an ingestion job on an OpenSearch Service domain",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "ingestion-job",
         "required": true,
         "conditionKeys": [],
         "dependentActions": []
@@ -278,6 +305,42 @@
       }
     ],
     "conditionKeys": [],
+    "dependentActions": []
+  },
+  "createingestionjob": {
+    "name": "CreateIngestionJob",
+    "description": "Grants permission to create an ingestion job on an OpenSearch Service domain",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "domain",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
+    "dependentActions": []
+  },
+  "createingestionstream": {
+    "name": "CreateIngestionStream",
+    "description": "Grants permission to create an ingestion stream on an OpenSearch Service domain",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "domain",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
     "dependentActions": []
   },
   "createoutboundconnection": {
@@ -440,6 +503,21 @@
     "resourceTypes": [
       {
         "name": "domain",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deleteingestionstream": {
+    "name": "DeleteIngestionStream",
+    "description": "Grants permission to delete an ingestion stream on an OpenSearch Service domain",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "ingestion-stream",
         "required": true,
         "conditionKeys": [],
         "dependentActions": []
@@ -1101,6 +1179,36 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "getingestionjob": {
+    "name": "GetIngestionJob",
+    "description": "Grants permission to retrieve an ingestion job on an OpenSearch Service domain",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "ingestion-job",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getingestionstream": {
+    "name": "GetIngestionStream",
+    "description": "Grants permission to retrieve an ingestion stream on an OpenSearch Service domain",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "ingestion-stream",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "getmigration": {
     "name": "GetMigration",
     "description": "Grants permission to get the status and progress of a migration job for an OpenSearch Application",
@@ -1284,6 +1392,36 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "listingestionjobs": {
+    "name": "ListIngestionJobs",
+    "description": "Grants permission to list the ingestion jobs on an OpenSearch Service domain",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "domain",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listingestionstreams": {
+    "name": "ListIngestionStreams",
+    "description": "Grants permission to list the ingestion streams on an OpenSearch Service domain",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "domain",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "listinsights": {
     "name": "ListInsights",
     "description": "Grants permission to list insights for OpenSearch Service domains in the account",
@@ -1359,19 +1497,31 @@
     "resourceTypes": [
       {
         "name": "application",
-        "required": true,
+        "required": false,
         "conditionKeys": [],
         "dependentActions": []
       },
       {
         "name": "datasource",
-        "required": true,
+        "required": false,
         "conditionKeys": [],
         "dependentActions": []
       },
       {
         "name": "domain",
-        "required": true,
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "ingestion-job",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "ingestion-stream",
+        "required": false,
         "conditionKeys": [],
         "dependentActions": []
       }
@@ -1495,19 +1645,31 @@
     "resourceTypes": [
       {
         "name": "application",
-        "required": true,
+        "required": false,
         "conditionKeys": [],
         "dependentActions": []
       },
       {
         "name": "datasource",
-        "required": true,
+        "required": false,
         "conditionKeys": [],
         "dependentActions": []
       },
       {
         "name": "domain",
-        "required": true,
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "ingestion-job",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "ingestion-stream",
+        "required": false,
         "conditionKeys": [],
         "dependentActions": []
       }
