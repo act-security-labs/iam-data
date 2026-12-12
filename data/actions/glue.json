@@ -60,6 +60,21 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "sendmetadata": {
+    "name": "SendMetadata",
+    "description": "Grants permission to send Data Catalog metadata to AWS Context",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "rootcatalog",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "usemltransforms": {
     "name": "UseMLTransforms",
     "description": "Grants permission to use an ML Transform from within a Glue ETL Script",
