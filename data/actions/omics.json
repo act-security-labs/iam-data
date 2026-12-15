@@ -14,6 +14,21 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "useconfiguration": {
+    "name": "UseConfiguration",
+    "description": "Grants permission to use a configuration in a workflow run",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "configuration",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "abortmultipartreadsetupload": {
     "name": "AbortMultipartReadSetUpload",
     "description": "Grants permission to abort multipart read set uploads",

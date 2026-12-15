@@ -835,6 +835,23 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "deletepipelineexecutionartifacts": {
+    "name": "DeletePipelineExecutionArtifacts",
+    "description": "Grants permission to delete the retained artifacts of a failed pipeline execution in a workspace",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "pipeline",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "deleteportal": {
     "name": "DeletePortal",
     "description": "Grants permission to delete a portal",
@@ -2451,6 +2468,23 @@
     "description": "Grants permission to configure storage settings for the AWS account",
     "accessLevel": "Write",
     "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "redrivepipelineexecution": {
+    "name": "RedrivePipelineExecution",
+    "description": "Grants permission to re-run the failed compute nodes of a pipeline execution in a workspace",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "pipeline",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      }
+    ],
     "conditionKeys": [],
     "dependentActions": []
   },

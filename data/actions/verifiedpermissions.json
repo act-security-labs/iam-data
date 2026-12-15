@@ -31,7 +31,7 @@
   },
   "createpolicystore": {
     "name": "CreatePolicyStore",
-    "description": "Grants permission to create a Cedar policy and save it in the specified policy store",
+    "description": "Grants permission to create a policy store",
     "accessLevel": "Write",
     "resourceTypes": [],
     "conditionKeys": [
@@ -244,7 +244,7 @@
   },
   "isauthorized": {
     "name": "IsAuthorized",
-    "description": "Grants permission to make an authorization decision about a service request described in the parameters",
+    "description": "Grants permission to make authorization decisions about the service requests described in the parameters",
     "accessLevel": "Read",
     "resourceTypes": [
       {
@@ -259,7 +259,7 @@
   },
   "isauthorizedwithtoken": {
     "name": "IsAuthorizedWithToken",
-    "description": "Grants permission to make an authorization decision about a service request described in the parameters. The principal in this request comes from an external identity source",
+    "description": "Grants permission to make authorization decisions about the service requests described in the parameters. The principal in this request comes from an external identity source",
     "accessLevel": "Read",
     "resourceTypes": [
       {
@@ -335,7 +335,7 @@
   },
   "listtagsforresource": {
     "name": "ListTagsForResource",
-    "description": "Grants permission to view a list of resource tags for the specified policy store",
+    "description": "Grants permission to view a list of resource tags for the specified resource",
     "accessLevel": "Read",
     "resourceTypes": [
       {
@@ -345,7 +345,9 @@
         "dependentActions": []
       }
     ],
-    "conditionKeys": [],
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ],
     "dependentActions": []
   },
   "putschema": {
@@ -365,7 +367,7 @@
   },
   "tagresource": {
     "name": "TagResource",
-    "description": "Grants permission to add tags to the specified policy store",
+    "description": "Grants permission to add tags to the specified resource",
     "accessLevel": "Tagging, Write",
     "resourceTypes": [
       {
@@ -377,13 +379,14 @@
     ],
     "conditionKeys": [
       "aws:RequestTag/${TagKey}",
+      "aws:ResourceTag/${TagKey}",
       "aws:TagKeys"
     ],
     "dependentActions": []
   },
   "untagresource": {
     "name": "UntagResource",
-    "description": "Grants permission to remove tags from the specified policy store",
+    "description": "Grants permission to remove tags from the specified resource",
     "accessLevel": "Tagging, Write",
     "resourceTypes": [
       {
@@ -394,6 +397,7 @@
       }
     ],
     "conditionKeys": [
+      "aws:ResourceTag/${TagKey}",
       "aws:TagKeys"
     ],
     "dependentActions": []
