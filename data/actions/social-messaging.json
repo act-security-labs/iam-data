@@ -131,6 +131,21 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "deletewhatsappusername": {
+    "name": "DeleteWhatsAppUsername",
+    "description": "Grants permission to delete the username of a WhatsApp phone number",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "phone-number-id",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "deprecatewhatsappflow": {
     "name": "DeprecateWhatsAppFlow",
     "description": "Grants permission to deprecate a published WhatsApp Flow",
@@ -370,6 +385,21 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "listwhatsappusernamesuggestions": {
+    "name": "ListWhatsAppUsernameSuggestions",
+    "description": "Grants permission to list the usernames suggested for a WhatsApp phone number",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "phone-number-id",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "postwhatsappmessagemedia": {
     "name": "PostWhatsAppMessageMedia",
     "description": "Grants permission to upload a media object to WhatsApp",
@@ -576,6 +606,21 @@
     "resourceTypes": [
       {
         "name": "waba",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updatewhatsappusername": {
+    "name": "UpdateWhatsAppUsername",
+    "description": "Grants permission to set or change the username of a WhatsApp phone number",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "phone-number-id",
         "required": true,
         "conditionKeys": [],
         "dependentActions": []

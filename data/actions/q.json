@@ -1,7 +1,31 @@
 {
+  "assignseats": {
+    "name": "AssignSeats",
+    "description": "Grants permission to assign seats in the account's Kiro credit pool to users",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "associateconnectorresource": {
     "name": "AssociateConnectorResource",
     "description": "Grants permission to associate an AWS resource with an Amazon Q connector",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "associatecrewaccess": {
+    "name": "AssociateCrewAccess",
+    "description": "Grants permission to grant a user in the account's Kiro Profile access to a team Crew identity",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "associateenterprisemanagementresource": {
+    "name": "AssociateEnterpriseManagementResource",
+    "description": "Grants permission to associate a Kiro enterprise management resource with a target",
     "accessLevel": "Write",
     "resourceTypes": [],
     "conditionKeys": [],
@@ -128,6 +152,30 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "createcrewapikey": {
+    "name": "CreateCrewApiKey",
+    "description": "Grants permission to create an API key for a team Crew identity",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "createcrewidentity": {
+    "name": "CreateCrewIdentity",
+    "description": "Grants permission to create a team Crew identity in the account's Kiro Profile",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "createenterprisemanagementresource": {
+    "name": "CreateEnterpriseManagementResource",
+    "description": "Grants permission to create a Kiro enterprise management resource",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "createoauthappconnection": {
     "name": "CreateOAuthAppConnection",
     "description": "Grants permission to register an OAuth application in Amazon Q",
@@ -155,9 +203,43 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "createprivateconnection": {
+    "name": "CreatePrivateConnection",
+    "description": "Grants permission to create a Kiro private connection to a server in a VPC for a Kiro Profile",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "profile",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "createscimaccesstoken": {
     "name": "CreateScimAccessToken",
     "description": "Grants permission to create a SCIM access token for an Amazon Q Developer Profile",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "profile",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "createvpcconnection": {
+    "name": "CreateVpcConnection",
+    "description": "Grants permission to create a VPC connection for a Kiro Profile",
     "accessLevel": "Write",
     "resourceTypes": [
       {
@@ -200,6 +282,46 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "deletecrewapikey": {
+    "name": "DeleteCrewApiKey",
+    "description": "Grants permission to delete an API key of a team Crew identity",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deletecrewidentity": {
+    "name": "DeleteCrewIdentity",
+    "description": "Grants permission to delete a team Crew identity",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deleteenterprisemanagementresource": {
+    "name": "DeleteEnterpriseManagementResource",
+    "description": "Grants permission to delete a Kiro enterprise management resource",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deleteenterprisemanagementresourcedraft": {
+    "name": "DeleteEnterpriseManagementResourceDraft",
+    "description": "Grants permission to delete the draft of a Kiro enterprise management resource",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deleteenterprisemanagementresourcefile": {
+    "name": "DeleteEnterpriseManagementResourceFile",
+    "description": "Grants permission to delete a file from the draft of a Kiro enterprise management resource",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "deleteoauthappconnection": {
     "name": "DeleteOAuthAppConnection",
     "description": "Grants permission to delete an OAuth application in Amazon Q",
@@ -225,6 +347,14 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "deleteprivateconnection": {
+    "name": "DeletePrivateConnection",
+    "description": "Grants permission to delete a Kiro private connection",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "deletescimaccesstoken": {
     "name": "DeleteScimAccessToken",
     "description": "Grants permission to delete a SCIM access token for an Amazon Q Developer Profile",
@@ -242,9 +372,58 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "deleteseats": {
+    "name": "DeleteSeats",
+    "description": "Grants permission to remove unassigned seats from the account's Kiro credit pool",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deletevpcconnection": {
+    "name": "DeleteVpcConnection",
+    "description": "Grants permission to delete a Kiro VPC connection",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "disassociatecrewaccess": {
+    "name": "DisassociateCrewAccess",
+    "description": "Grants permission to revoke a user's access to a team Crew identity",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "disassociateenterprisemanagementresource": {
+    "name": "DisassociateEnterpriseManagementResource",
+    "description": "Grants permission to disassociate a Kiro enterprise management resource from a target",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "disassociatelogindomain": {
     "name": "DisassociateLoginDomain",
     "description": "Grants permission to disassociate a login domain from an Amazon Q Developer Profile",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "profile",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "discovervpc": {
+    "name": "DiscoverVpc",
+    "description": "Grants permission to discover the VPC details that a VPC connection for a Kiro Profile can use",
     "accessLevel": "Write",
     "resourceTypes": [
       {
@@ -307,9 +486,49 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "getcrewidentity": {
+    "name": "GetCrewIdentity",
+    "description": "Grants permission to get the details of a team Crew identity in the account's Kiro Profile",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "geteffectiveenterprisemanagementresource": {
+    "name": "GetEffectiveEnterpriseManagementResource",
+    "description": "Grants permission to preview the combined policy and configuration that a subject would receive from a Kiro enterprise management resource",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getenterprisemanagementresource": {
+    "name": "GetEnterpriseManagementResource",
+    "description": "Grants permission to get the details of a Kiro enterprise management resource",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getenterprisemanagementresourcefile": {
+    "name": "GetEnterpriseManagementResourceFile",
+    "description": "Grants permission to get a file of a Kiro enterprise management resource",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "getidentitymetadata": {
     "name": "GetIdentityMetadata",
     "description": "Grants permission to Amazon Q to get the identity metadata",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getpaymentmodeleligibility": {
+    "name": "GetPaymentModelEligibility",
+    "description": "Grants permission to view the payment model and subscription options available to the account for Kiro",
     "accessLevel": "Read",
     "resourceTypes": [],
     "conditionKeys": [],
@@ -332,10 +551,42 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "getprivateconnection": {
+    "name": "GetPrivateConnection",
+    "description": "Grants permission to get the details of a Kiro private connection",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getprivateconnectionoptions": {
+    "name": "GetPrivateConnectionOptions",
+    "description": "Grants permission to get the options for creating Kiro private connections, such as the supported Availability Zones and the connection limit",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "gettroubleshootingresults": {
     "name": "GetTroubleshootingResults",
     "description": "Grants permission to get troubleshooting results with Amazon Q",
     "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getvpcconnection": {
+    "name": "GetVpcConnection",
+    "description": "Grants permission to get the details of a Kiro VPC connection",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listassignments": {
+    "name": "ListAssignments",
+    "description": "Grants permission to list the users and groups subscribed to a Kiro tier or assigned to the account's Kiro credit pool",
+    "accessLevel": "List",
     "resourceTypes": [],
     "conditionKeys": [],
     "dependentActions": []
@@ -348,9 +599,65 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "listcreditpurchases": {
+    "name": "ListCreditPurchases",
+    "description": "Grants permission to list the credit purchases for the account's Kiro credit pool",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listcrewaccess": {
+    "name": "ListCrewAccess",
+    "description": "Grants permission to list the users granted access to a team Crew identity",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listcrewapikeys": {
+    "name": "ListCrewApiKeys",
+    "description": "Grants permission to list the API keys of a team Crew identity",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listcrewidentities": {
+    "name": "ListCrewIdentities",
+    "description": "Grants permission to list the team Crew identities in the account's Kiro Profile",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "listdashboardmetrics": {
     "name": "ListDashboardMetrics",
     "description": "Grants permission to read metrics to populate Amazon Q dashboard",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listenterprisemanagementresourcefiles": {
+    "name": "ListEnterpriseManagementResourceFiles",
+    "description": "Grants permission to list the files of a Kiro enterprise management resource",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listenterprisemanagementresourcerevisions": {
+    "name": "ListEnterpriseManagementResourceRevisions",
+    "description": "Grants permission to list the revisions of a Kiro enterprise management resource",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listenterprisemanagementresources": {
+    "name": "ListEnterpriseManagementResources",
+    "description": "Grants permission to list enterprise management resources",
     "accessLevel": "List",
     "resourceTypes": [],
     "conditionKeys": [],
@@ -415,6 +722,14 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "listprivateconnections": {
+    "name": "ListPrivateConnections",
+    "description": "Grants permission to list Kiro private connections",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "listscimaccesstokens": {
     "name": "ListScimAccessTokens",
     "description": "Grants permission to list SCIM access tokens for an Amazon Q Developer Profile",
@@ -449,6 +764,14 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "listusagelimits": {
+    "name": "ListUsageLimits",
+    "description": "Grants permission to list the credit usage limits for the account's Kiro credit pool, groups, and users",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "listusers": {
     "name": "ListUsers",
     "description": "Grants permission to list users for an Amazon Q Developer Profile",
@@ -463,6 +786,14 @@
         "dependentActions": []
       }
     ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listvpcconnections": {
+    "name": "ListVpcConnections",
+    "description": "Grants permission to list Kiro VPC connections",
+    "accessLevel": "List",
+    "resourceTypes": [],
     "conditionKeys": [],
     "dependentActions": []
   },
@@ -482,9 +813,49 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "publishenterprisemanagementresource": {
+    "name": "PublishEnterpriseManagementResource",
+    "description": "Grants permission to publish the draft of a Kiro enterprise management resource as a new revision",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "purchasecredits": {
+    "name": "PurchaseCredits",
+    "description": "Grants permission to purchase credits for the account's Kiro credit pool",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "putenterprisemanagementresourcefiles": {
+    "name": "PutEnterpriseManagementResourceFiles",
+    "description": "Grants permission to write files to the draft of a Kiro enterprise management resource",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "rejectconnector": {
     "name": "RejectConnector",
     "description": "Grants permission to reject a connection request for an Amazon Q connector",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "restoreenterprisemanagementresource": {
+    "name": "RestoreEnterpriseManagementResource",
+    "description": "Grants permission to restore an earlier revision of a Kiro enterprise management resource",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "rotatecrewapikey": {
+    "name": "RotateCrewApiKey",
+    "description": "Grants permission to issue a replacement API key for a team Crew identity",
     "accessLevel": "Write",
     "resourceTypes": [],
     "conditionKeys": [],
@@ -501,6 +872,14 @@
   "sendmessage": {
     "name": "SendMessage",
     "description": "Grants permission to send a message to Amazon Q",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "setusagelimit": {
+    "name": "SetUsageLimit",
+    "description": "Grants permission to set or remove a credit usage limit for a Kiro credit pool, group, or user",
     "accessLevel": "Write",
     "resourceTypes": [],
     "conditionKeys": [],
@@ -622,6 +1001,30 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "updatecrewidentity": {
+    "name": "UpdateCrewIdentity",
+    "description": "Grants permission to update the description of a team Crew identity",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updatecrewworkloadidentity": {
+    "name": "UpdateCrewWorkloadIdentity",
+    "description": "Grants permission to link an IAM workload identity to a team Crew identity, or replace the one it has",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updateenterprisemanagementresource": {
+    "name": "UpdateEnterpriseManagementResource",
+    "description": "Grants permission to update the details of a Kiro enterprise management resource",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "updateoauthappconnection": {
     "name": "UpdateOAuthAppConnection",
     "description": "Grants permission to update an OAuth application in Amazon Q",
@@ -649,6 +1052,14 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "updateprivateconnectioncertificate": {
+    "name": "UpdatePrivateConnectionCertificate",
+    "description": "Grants permission to replace the certificates that a Kiro private connection trusts",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "updatetroubleshootingcommandresult": {
     "name": "UpdateTroubleshootingCommandResult",
     "description": "Grants permission to update a troubleshooting command result with Amazon Q",
@@ -671,6 +1082,14 @@
         "dependentActions": []
       }
     ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "validateenterprisemanagementresource": {
+    "name": "ValidateEnterpriseManagementResource",
+    "description": "Grants permission to validate the content of a Kiro enterprise management resource",
+    "accessLevel": "Read",
+    "resourceTypes": [],
     "conditionKeys": [],
     "dependentActions": []
   },

@@ -1,4 +1,11 @@
 {
+  "agreement-acceptance": {
+    "key": "agreement-acceptance",
+    "arn": "arn:${Partition}:end-user-messaging::${Account}:agreement-acceptance/${ResourceId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  },
   "brand-profile": {
     "key": "brand-profile",
     "arn": "arn:${Partition}:end-user-messaging:${Region}:${Account}:brand-profile/${ResourceId}",

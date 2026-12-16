@@ -7,13 +7,7 @@
       {
         "name": "capability-grant",
         "required": true,
-        "conditionKeys": [
-          "aws:ResourceTag/${TagKey}",
-          "coda:CapabilityArn",
-          "coda:DelegationArn",
-          "coda:GrantType",
-          "coda:LinkedAccountId"
-        ],
+        "conditionKeys": [],
         "dependentActions": []
       }
     ],

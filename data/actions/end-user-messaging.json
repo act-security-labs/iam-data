@@ -1,4 +1,15 @@
 {
+  "createagreementacceptance": {
+    "name": "CreateAgreementAcceptance",
+    "description": "Grants permission to accept an agreement",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
+    "dependentActions": []
+  },
   "createbrandprofile": {
     "name": "CreateBrandProfile",
     "description": "Grants permission to create a brand profile",
@@ -62,6 +73,21 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "deleteagreementacceptance": {
+    "name": "DeleteAgreementAcceptance",
+    "description": "Grants permission to delete an agreement acceptance",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "agreement-acceptance",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "deletebrandprofile": {
     "name": "DeleteBrandProfile",
     "description": "Grants permission to delete a brand profile",
@@ -99,6 +125,29 @@
     "resourceTypes": [
       {
         "name": "notify-code-configuration",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getagreement": {
+    "name": "GetAgreement",
+    "description": "Grants permission to get an agreement",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getagreementacceptance": {
+    "name": "GetAgreementAcceptance",
+    "description": "Grants permission to get an agreement acceptance",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "agreement-acceptance",
         "required": true,
         "conditionKeys": [],
         "dependentActions": []
@@ -157,6 +206,22 @@
         "dependentActions": []
       }
     ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listagreementacceptances": {
+    "name": "ListAgreementAcceptances",
+    "description": "Grants permission to list agreement acceptances",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listagreements": {
+    "name": "ListAgreements",
+    "description": "Grants permission to list agreements",
+    "accessLevel": "List",
+    "resourceTypes": [],
     "conditionKeys": [],
     "dependentActions": []
   },
@@ -220,6 +285,12 @@
     "accessLevel": "Read",
     "resourceTypes": [
       {
+        "name": "agreement-acceptance",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "brand-profile",
         "required": false,
         "conditionKeys": [],
@@ -256,6 +327,12 @@
     "accessLevel": "Tagging, Write",
     "resourceTypes": [
       {
+        "name": "agreement-acceptance",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "brand-profile",
         "required": false,
         "conditionKeys": [],
@@ -281,6 +358,12 @@
     "accessLevel": "Tagging, Write",
     "resourceTypes": [
       {
+        "name": "agreement-acceptance",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "brand-profile",
         "required": false,
         "conditionKeys": [],
@@ -297,6 +380,21 @@
       "aws:ResourceTag/${TagKey}",
       "aws:TagKeys"
     ],
+    "dependentActions": []
+  },
+  "updateagreementacceptance": {
+    "name": "UpdateAgreementAcceptance",
+    "description": "Grants permission to update an agreement acceptance",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "agreement-acceptance",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
     "dependentActions": []
   },
   "updatebrandprofile": {

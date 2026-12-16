@@ -2,6 +2,7 @@
   "key": "cloud-financial-management",
   "name": "Cloud Financial Management",
   "services": [
+    "appmonetization",
     "aws-marketplace",
     "aws-marketplace-management",
     "aws-portal",

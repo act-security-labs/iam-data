@@ -95,6 +95,10 @@
     "key": "OfferSet",
     "arn": "arn:${Partition}:aws-marketplace:::catalog/${CatalogName}/offerSet/${OfferSetId}"
   },
+  "principaloffer": {
+    "key": "PrincipalOffer",
+    "arn": "arn:${Partition}:aws-marketplace:::catalog/${CatalogName}/principalOffer/${PrincipalOfferId}"
+  },
   "product": {
     "key": "Product",
     "arn": "arn:${Partition}:aws-marketplace:::catalog/${CatalogName}/product/${ProductId}"

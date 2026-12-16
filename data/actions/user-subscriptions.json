@@ -145,6 +145,14 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "listseatassignments": {
+    "name": "ListSeatAssignments",
+    "description": "Grants permission to list User subscription seat assignments",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "listusagelimits": {
     "name": "ListUsageLimits",
     "description": "Grants permission to list all User subscription usage limits",

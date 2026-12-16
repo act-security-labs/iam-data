@@ -50,6 +50,9 @@
   },
   "test-template": {
     "key": "test-template",
-    "arn": "arn:${Partition}:resiliencehub:${Region}:${Account}:test-template/${TestTemplateId}"
+    "arn": "arn:${Partition}:resiliencehub:${Region}:${Account}:test-template/${TestTemplateId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
   }
 }

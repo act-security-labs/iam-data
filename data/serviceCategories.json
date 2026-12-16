@@ -37,6 +37,7 @@
   "applicationinsights": "management-and-governance",
   "appmesh": "networking-and-content-delivery",
   "appmesh-preview": "networking-and-content-delivery",
+  "appmonetization": "cloud-financial-management",
   "apprunner": "compute",
   "appstream": "end-user-computing",
   "appstudio": "business-applications",

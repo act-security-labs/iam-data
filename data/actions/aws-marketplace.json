@@ -603,6 +603,36 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "getprincipaloffer": {
+    "name": "GetPrincipalOffer",
+    "description": "Grants permission to retrieve information about a principal offer",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "PrincipalOffer",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getprincipalofferterms": {
+    "name": "GetPrincipalOfferTerms",
+    "description": "Grants permission to retrieve terms for a principal offer",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "PrincipalOffer",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "getproduct": {
     "name": "GetProduct",
     "description": "Grants permission to retrieve information about a product",

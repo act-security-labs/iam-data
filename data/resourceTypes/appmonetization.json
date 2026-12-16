@@ -1,0 +1,30 @@
+{
+  "apps": {
+    "key": "apps",
+    "arn": "arn:${Partition}:appmonetization:${Region}:${Account}:apps/${AppId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  },
+  "metrics": {
+    "key": "metrics",
+    "arn": "arn:${Partition}:appmonetization:${Region}:${Account}:apps/${AppId}/metrics/${MetricId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  },
+  "one-time-price": {
+    "key": "one-time-price",
+    "arn": "arn:${Partition}:appmonetization:${Region}:${Account}:apps/${AppId}/one-time-price/${OneTimePriceId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  },
+  "plans": {
+    "key": "plans",
+    "arn": "arn:${Partition}:appmonetization:${Region}:${Account}:apps/${AppId}/plans/${PlanId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  }
+}

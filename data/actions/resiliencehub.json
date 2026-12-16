@@ -295,6 +295,49 @@
           "aws:ResourceTag/${TagKey}"
         ],
         "dependentActions": []
+      },
+      {
+        "name": "test-template",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "createtesttemplate": {
+    "name": "CreateTestTemplate",
+    "description": "Grants permission to create a custom test template",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "test-template",
+        "required": true,
+        "conditionKeys": [
+          "aws:RequestTag/${TagKey}",
+          "aws:TagKeys"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "createtesttemplateversion": {
+    "name": "CreateTestTemplateVersion",
+    "description": "Grants permission to create a new version of a test template",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "test-template",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
       }
     ],
     "conditionKeys": [],
@@ -573,6 +616,23 @@
     "resourceTypes": [
       {
         "name": "service",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deletetesttemplate": {
+    "name": "DeleteTestTemplate",
+    "description": "Grants permission to delete a test template",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "test-template",
         "required": true,
         "conditionKeys": [
           "aws:ResourceTag/${TagKey}"
@@ -906,7 +966,16 @@
     "name": "GetTestTemplate",
     "description": "Grants permission to retrieve a test template",
     "accessLevel": "Read",
-    "resourceTypes": [],
+    "resourceTypes": [
+      {
+        "name": "test-template",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      }
+    ],
     "conditionKeys": [],
     "dependentActions": []
   },
@@ -1528,6 +1597,12 @@
         "required": false,
         "conditionKeys": [],
         "dependentActions": []
+      },
+      {
+        "name": "test-template",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
       }
     ],
     "conditionKeys": [],
@@ -1640,6 +1715,23 @@
     "resourceTypes": [
       {
         "name": "service",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listtesttemplateversions": {
+    "name": "ListTestTemplateVersions",
+    "description": "Grants permission to list the versions of a test template",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "test-template",
         "required": true,
         "conditionKeys": [
           "aws:ResourceTag/${TagKey}"
@@ -1962,6 +2054,12 @@
         "required": false,
         "conditionKeys": [],
         "dependentActions": []
+      },
+      {
+        "name": "test-template",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
       }
     ],
     "conditionKeys": [
@@ -2013,6 +2111,12 @@
       },
       {
         "name": "system",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "test-template",
         "required": false,
         "conditionKeys": [],
         "dependentActions": []
@@ -2240,6 +2344,23 @@
     "resourceTypes": [
       {
         "name": "service",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updatetesttemplate": {
+    "name": "UpdateTestTemplate",
+    "description": "Grants permission to update the description and sharing of a test template",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "test-template",
         "required": true,
         "conditionKeys": [
           "aws:ResourceTag/${TagKey}"

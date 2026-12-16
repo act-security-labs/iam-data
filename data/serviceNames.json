@@ -37,6 +37,7 @@
   "applicationinsights": "Amazon CloudWatch Application Insights",
   "appmesh": "AWS App Mesh",
   "appmesh-preview": "AWS App Mesh Preview",
+  "appmonetization": "AWS App Monetization",
   "apprunner": "AWS App Runner",
   "appstream": "Amazon AppStream 2.0",
   "appstudio": "AWS App Studio",

@@ -1,0 +1,847 @@
+{
+  "allowvendedlogdeliveryforresource": {
+    "name": "AllowVendedLogDeliveryForResource",
+    "description": "Grants permission to allow vended log delivery for an app",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "apps",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "archivemetric": {
+    "name": "ArchiveMetric",
+    "description": "Grants permission to archive a billing metric",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "metrics",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "archiveplan": {
+    "name": "ArchivePlan",
+    "description": "Grants permission to archive a pricing plan",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "plans",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "cancelsubscription": {
+    "name": "CancelSubscription",
+    "description": "Grants permission to cancel a subscription",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "apps",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "createapp": {
+    "name": "CreateApp",
+    "description": "Grants permission to create a monetization app",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
+    "dependentActions": []
+  },
+  "createapppaymentregistration": {
+    "name": "CreateAppPaymentRegistration",
+    "description": "Grants permission to create a payment registration",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "apps",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "createbillingportalsession": {
+    "name": "CreateBillingPortalSession",
+    "description": "Grants permission to create a hosted billing portal session for an app end user",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "apps",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "createmetric": {
+    "name": "CreateMetric",
+    "description": "Grants permission to create a billing metric",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "apps",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
+    "dependentActions": []
+  },
+  "createonetimecheckoutsession": {
+    "name": "CreateOneTimeCheckoutSession",
+    "description": "Grants permission to create a one-time checkout session",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "apps",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "one-time-price",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "createonetimeprice": {
+    "name": "CreateOneTimePrice",
+    "description": "Grants permission to create a one-time price",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "apps",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "metrics",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
+    "dependentActions": []
+  },
+  "createplan": {
+    "name": "CreatePlan",
+    "description": "Grants permission to create a pricing plan",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "apps",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "metrics",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "plans",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
+    "dependentActions": []
+  },
+  "createsubscriptioncheckoutsession": {
+    "name": "CreateSubscriptionCheckoutSession",
+    "description": "Grants permission to create a subscription checkout session",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "apps",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "plans",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deleteapp": {
+    "name": "DeleteApp",
+    "description": "Grants permission to delete a monetization app",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "apps",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deleteonetimeprice": {
+    "name": "DeleteOneTimePrice",
+    "description": "Grants permission to delete a one-time price",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "one-time-price",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deletethirdpartycost": {
+    "name": "DeleteThirdPartyCost",
+    "description": "Grants permission to delete a third-party cost for an app",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "apps",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getapp": {
+    "name": "GetApp",
+    "description": "Grants permission to get a monetization app",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "apps",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getappinfracostsummary": {
+    "name": "GetAppInfraCostSummary",
+    "description": "Grants permission to get infrastructure cost analytics for an app",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "apps",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getapppaymentregistration": {
+    "name": "GetAppPaymentRegistration",
+    "description": "Grants permission to get an app payment registration",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "apps",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getapprevenuesummary": {
+    "name": "GetAppRevenueSummary",
+    "description": "Grants permission to get revenue analytics for an app",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "apps",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "plans",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getappsubscriptionsummary": {
+    "name": "GetAppSubscriptionSummary",
+    "description": "Grants permission to get subscription analytics for an app",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "apps",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "plans",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getappusagesummary": {
+    "name": "GetAppUsageSummary",
+    "description": "Grants permission to get usage analytics for an app",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "apps",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "metrics",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getentitlementdecision": {
+    "name": "GetEntitlementDecision",
+    "description": "Grants permission to get an entitlement decision",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "apps",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getmetric": {
+    "name": "GetMetric",
+    "description": "Grants permission to get a billing metric",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "metrics",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getmetricusage": {
+    "name": "GetMetricUsage",
+    "description": "Grants permission to get a user's raw per-metric usage for an app",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "apps",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getonetimeprice": {
+    "name": "GetOneTimePrice",
+    "description": "Grants permission to get a one-time price",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "one-time-price",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getplan": {
+    "name": "GetPlan",
+    "description": "Grants permission to get a pricing plan",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "plans",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getplanrecommendation": {
+    "name": "GetPlanRecommendation",
+    "description": "Grants permission to get a recommended pricing model and plan set calculated from the inputs in the request",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getsubscription": {
+    "name": "GetSubscription",
+    "description": "Grants permission to get a subscription",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "apps",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getsubscriptionhistory": {
+    "name": "GetSubscriptionHistory",
+    "description": "Grants permission to get subscription history",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "apps",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getthirdpartycost": {
+    "name": "GetThirdPartyCost",
+    "description": "Grants permission to get a third-party cost for an app",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "apps",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listapps": {
+    "name": "ListApps",
+    "description": "Grants permission to list monetization apps",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listmetrics": {
+    "name": "ListMetrics",
+    "description": "Grants permission to list billing metrics",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "apps",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listonetimeprices": {
+    "name": "ListOneTimePrices",
+    "description": "Grants permission to list one-time prices",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "apps",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listplans": {
+    "name": "ListPlans",
+    "description": "Grants permission to list pricing plans",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "apps",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listsubscriptions": {
+    "name": "ListSubscriptions",
+    "description": "Grants permission to list subscriptions",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "apps",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listtagsforresource": {
+    "name": "ListTagsForResource",
+    "description": "Grants permission to list the tags on an app, pricing plan, billing metric or one-time price",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "apps",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "metrics",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "one-time-price",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "plans",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listthirdpartycosts": {
+    "name": "ListThirdPartyCosts",
+    "description": "Grants permission to list third-party costs for an app",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "apps",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "publishdraft": {
+    "name": "PublishDraft",
+    "description": "Grants permission to publish an app's draft configuration to live",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "apps",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "putawsserviceevent": {
+    "name": "PutAwsServiceEvent",
+    "description": "Grants permission to submit an AWS service event",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "apps",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "putcustomcharges": {
+    "name": "PutCustomCharges",
+    "description": "Grants permission to submit developer-computed custom charges for a user",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "apps",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "putevent": {
+    "name": "PutEvent",
+    "description": "Grants permission to submit a usage event",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "apps",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "putthirdpartycost": {
+    "name": "PutThirdPartyCost",
+    "description": "Grants permission to create or update a third-party cost for an app",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "apps",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "tagresource": {
+    "name": "TagResource",
+    "description": "Grants permission to add or overwrite tags on an app, pricing plan, billing metric or one-time price",
+    "accessLevel": "Tagging, Write",
+    "resourceTypes": [
+      {
+        "name": "apps",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "metrics",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "one-time-price",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "plans",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
+    "dependentActions": []
+  },
+  "untagresource": {
+    "name": "UntagResource",
+    "description": "Grants permission to remove tags from an app, pricing plan, billing metric or one-time price",
+    "accessLevel": "Tagging, Write",
+    "resourceTypes": [
+      {
+        "name": "apps",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "metrics",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "one-time-price",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "plans",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:TagKeys"
+    ],
+    "dependentActions": []
+  },
+  "updateapp": {
+    "name": "UpdateApp",
+    "description": "Grants permission to update a monetization app",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "apps",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updateapppaymentregistration": {
+    "name": "UpdateAppPaymentRegistration",
+    "description": "Grants permission to update an app payment registration",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "apps",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updatemetric": {
+    "name": "UpdateMetric",
+    "description": "Grants permission to update a billing metric",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "metrics",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updateonetimeprice": {
+    "name": "UpdateOneTimePrice",
+    "description": "Grants permission to update a one-time price",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "metrics",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "one-time-price",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updateplan": {
+    "name": "UpdatePlan",
+    "description": "Grants permission to update a pricing plan",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "metrics",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "plans",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  }
+}
