@@ -439,6 +439,11 @@
     "description": "Filters access by the platform configuration register (PCR) 9 in the attestation document in the request. PCR9 is a custom PCR that can be defined by the user for specific use cases",
     "type": "String"
   },
+  "kms:recipientattestationdocumentageinseconds": {
+    "key": "kms:RecipientAttestationDocumentAgeInSeconds",
+    "description": "Filters access to the API operations based on the age (in seconds) of the attestation document in the request",
+    "type": "Numeric"
+  },
   "kms:replicaregion": {
     "key": "kms:ReplicaRegion",
     "description": "Filters access to the ReplicateKey operation based on the value of the ReplicaRegion parameter in the request",

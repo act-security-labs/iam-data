@@ -159,6 +159,21 @@
     ],
     "dependentActions": []
   },
+  "canceldurableexecutionjob": {
+    "name": "CancelDurableExecutionJob",
+    "description": "Grants permission to cancel an in-progress job for an AWS Lambda durable function",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "function",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "checkpointdurableexecution": {
     "name": "CheckpointDurableExecution",
     "description": "Grants permission to save the progress of an AWS Lambda durable execution",
@@ -906,6 +921,21 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "getdurableexecutionjob": {
+    "name": "GetDurableExecutionJob",
+    "description": "Grants permission to get details of a job for an AWS Lambda durable function",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "function",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "getdurableexecutionstate": {
     "name": "GetDurableExecutionState",
     "description": "Grants permission to view current state of an AWS Lambda durable execution",
@@ -1423,9 +1453,24 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "listdurableexecutionjobs": {
+    "name": "ListDurableExecutionJobs",
+    "description": "Grants permission to list jobs for an AWS Lambda durable function",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "function",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "listdurableexecutionsbyfunction": {
     "name": "ListDurableExecutionsByFunction",
-    "description": "Grants permission to retrieve a list of AWS Lambda durable executions of an AWS Lambda function",
+    "description": "Grants permission to retrieve a list of AWS Lambda durable executions of an AWS Lambda durable function",
     "accessLevel": "List",
     "resourceTypes": [
       {
@@ -2144,6 +2189,23 @@
       }
     ],
     "conditionKeys": [],
+    "dependentActions": []
+  },
+  "stopdurableexecutionsbyfunction": {
+    "name": "StopDurableExecutionsByFunction",
+    "description": "Grants permission to stop all durable executions of an AWS Lambda durable function matching the specified filters",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "function",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "lambda:ExecutionStatuses"
+    ],
     "dependentActions": []
   },
   "suspendmicrovm": {

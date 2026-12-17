@@ -231,6 +231,23 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "startenterprisemanagementoptin": {
+    "name": "StartEnterpriseManagementOptIn",
+    "description": "Grants permission to move a profile from its legacy settings to Kiro enterprise management",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "profile",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "tagresource": {
     "name": "TagResource",
     "description": "Grants permission to invoke TagResource on CodeWhisperer",

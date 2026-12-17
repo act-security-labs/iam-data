@@ -24,6 +24,11 @@
     "description": "Filters access by the ID from a non-AWS event source configured for the AWS Lambda function",
     "type": "String"
   },
+  "lambda:executionstatuses": {
+    "key": "lambda:ExecutionStatuses",
+    "description": "Filters access by the statuses of the AWS Lambda durable executions specified in the request. Available during StopDurableExecutionsByFunction operation",
+    "type": "ArrayOfString"
+  },
   "lambda:functionarn": {
     "key": "lambda:FunctionArn",
     "description": "Filters access by the ARN of an AWS Lambda function",
