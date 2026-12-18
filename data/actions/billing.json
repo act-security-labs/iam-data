@@ -75,7 +75,7 @@
   },
   "getcontractinformation": {
     "name": "GetContractInformation",
-    "description": "Grants permision to retrieve your contract information such as the contract's Legal Entity Name, term and accounts",
+    "description": "Grants permission to retrieve your contract information such as the contract's Legal Entity Name, term and accounts",
     "accessLevel": "Read",
     "resourceTypes": [
       {
@@ -315,6 +315,21 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "getcumulativetracking": {
+    "name": "GetCumulativeTracking",
+    "description": "Grants permission to get cumulative spend tracking for a contract",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "contract",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "getenterprisesupportchargesummary": {
     "name": "GetEnterpriseSupportChargeSummary",
     "description": "Grants permission to view Enterprise Support charge summary data",
@@ -328,6 +343,51 @@
     "description": "Grants permission to view Enterprise Support contract details",
     "accessLevel": "Read",
     "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getforecasttracking": {
+    "name": "GetForecastTracking",
+    "description": "Grants permission to get forecasted spend tracking for a contract",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "contract",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getmonthlytracking": {
+    "name": "GetMonthlyTracking",
+    "description": "Grants permission to get monthly spend tracking for a contract",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "contract",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getpayertracking": {
+    "name": "GetPayerTracking",
+    "description": "Grants permission to get payer-level spend tracking for a contract",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "contract",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
     "conditionKeys": [],
     "dependentActions": []
   },
@@ -346,6 +406,14 @@
     "conditionKeys": [
       "aws:ResourceTag/${TagKey}"
     ],
+    "dependentActions": []
+  },
+  "listaccountcontractmappings": {
+    "name": "ListAccountContractMappings",
+    "description": "Grants permission to list the mappings between accounts and contracts",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
     "dependentActions": []
   },
   "listbillingviewsegments": {
@@ -377,6 +445,21 @@
     "description": "Grants permission to view Business Support subscription contract history",
     "accessLevel": "List",
     "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listcontractclins": {
+    "name": "ListContractClins",
+    "description": "Grants permission to list the contract line item numbers (CLINs) of a contract",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "contract",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
     "conditionKeys": [],
     "dependentActions": []
   },

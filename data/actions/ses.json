@@ -11,6 +11,12 @@
         "dependentActions": []
       },
       {
+        "name": "contact-list",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "dedicated-ip-pool",
         "required": false,
         "conditionKeys": [],
@@ -2656,6 +2662,24 @@
     ],
     "dependentActions": []
   },
+  "creatednssetupurl": {
+    "name": "CreateDnsSetupUrl",
+    "description": "Grants permission to create a URL that sets up the DNS records of an email identity at its DNS provider",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "identity",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}",
+      "ses:ApiVersion"
+    ],
+    "dependentActions": []
+  },
   "createemailidentitypolicy": {
     "name": "CreateEmailIdentityPolicy",
     "description": "Grants permission to create the specified sending authorization policy for the given identity",
@@ -3079,6 +3103,16 @@
     ],
     "dependentActions": []
   },
+  "gethealth": {
+    "name": "GetHealth",
+    "description": "Grants permission to get the health score and vitals of your account",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [
+      "ses:ApiVersion"
+    ],
+    "dependentActions": []
+  },
   "getimportjob": {
     "name": "GetImportJob",
     "description": "Grants permission to provide information about an import job",
@@ -3114,6 +3148,30 @@
       {
         "name": "multi-region-endpoint",
         "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}",
+      "ses:ApiVersion"
+    ],
+    "dependentActions": []
+  },
+  "getrecommendation": {
+    "name": "GetRecommendation",
+    "description": "Grants permission to get a recommendation for your account",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "identity",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "tenant",
+        "required": false,
         "conditionKeys": [],
         "dependentActions": []
       }
@@ -3260,6 +3318,30 @@
     "accessLevel": "List",
     "resourceTypes": [],
     "conditionKeys": [
+      "ses:ApiVersion"
+    ],
+    "dependentActions": []
+  },
+  "listrecommendationevents": {
+    "name": "ListRecommendationEvents",
+    "description": "Grants permission to list the history of a recommendation for your account",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "identity",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "tenant",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}",
       "ses:ApiVersion"
     ],
     "dependentActions": []
@@ -3640,6 +3722,12 @@
         "required": true,
         "conditionKeys": [],
         "dependentActions": []
+      },
+      {
+        "name": "contact-list",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
       }
     ],
     "conditionKeys": [
@@ -3711,6 +3799,30 @@
       {
         "name": "template",
         "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}",
+      "ses:ApiVersion"
+    ],
+    "dependentActions": []
+  },
+  "updaterecommendation": {
+    "name": "UpdateRecommendation",
+    "description": "Grants permission to accept, reject, or revert the change that a recommendation for your account proposes",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "identity",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "tenant",
+        "required": false,
         "conditionKeys": [],
         "dependentActions": []
       }

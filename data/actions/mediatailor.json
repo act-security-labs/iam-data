@@ -126,6 +126,21 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "deletefunction": {
+    "name": "DeleteFunction",
+    "description": "Grants permission to delete the function with the specified function ID",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "function",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "deletelivesource": {
     "name": "DeleteLiveSource",
     "description": "Grants permission to delete the live source with the specified live source name on the source location with the specified source location name",
@@ -327,6 +342,21 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "getfunction": {
+    "name": "GetFunction",
+    "description": "Grants permission to retrieve the function with the specified function ID",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "function",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "getplaybackconfiguration": {
     "name": "GetPlaybackConfiguration",
     "description": "Grants permission to retrieve the configuration for the specified name",
@@ -375,6 +405,14 @@
     "name": "ListChannels",
     "description": "Grants permission to retrieve the list of existing channels",
     "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listfunctions": {
+    "name": "ListFunctions",
+    "description": "Grants permission to retrieve the list of existing functions",
+    "accessLevel": "List",
     "resourceTypes": [],
     "conditionKeys": [],
     "dependentActions": []
@@ -430,6 +468,12 @@
         "dependentActions": []
       },
       {
+        "name": "function",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "liveSource",
         "required": false,
         "conditionKeys": [],
@@ -478,6 +522,17 @@
       }
     ],
     "conditionKeys": [],
+    "dependentActions": []
+  },
+  "putfunction": {
+    "name": "PutFunction",
+    "description": "Grants permission to create or update a function",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
     "dependentActions": []
   },
   "putplaybackconfiguration": {
@@ -533,6 +588,12 @@
         "dependentActions": []
       },
       {
+        "name": "function",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "liveSource",
         "required": false,
         "conditionKeys": [],
@@ -570,6 +631,12 @@
     "resourceTypes": [
       {
         "name": "channel",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "function",
         "required": false,
         "conditionKeys": [],
         "dependentActions": []

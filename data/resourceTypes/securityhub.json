@@ -62,5 +62,19 @@
   "product": {
     "key": "product",
     "arn": "arn:${Partition}:securityhub:${Region}:${Account}:product/${Company}/${ProductId}"
+  },
+  "provider-deployment": {
+    "key": "provider-deployment",
+    "arn": "arn:${Partition}:securityhub:${Region}:${Account}:provider-deployment/${DeploymentId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  },
+  "provider-tenant": {
+    "key": "provider-tenant",
+    "arn": "arn:${Partition}:securityhub:${Region}:${Account}:provider-tenant/${TenantId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
   }
 }

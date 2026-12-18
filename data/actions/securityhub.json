@@ -576,6 +576,28 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "createproviderdeployment": {
+    "name": "CreateProviderDeployment",
+    "description": "Grants permission to create a provider deployment",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
+    "dependentActions": []
+  },
+  "createprovidertenant": {
+    "name": "CreateProviderTenant",
+    "description": "Grants permission to create a provider tenant",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
+    "dependentActions": []
+  },
   "createticketv2": {
     "name": "CreateTicketV2",
     "description": "Grants permission to create ticket for a selected OCSF finding",
@@ -749,6 +771,36 @@
       {
         "name": "hub",
         "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deleteproviderdeployment": {
+    "name": "DeleteProviderDeployment",
+    "description": "Grants permission to delete a provider deployment",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "provider-deployment",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deleteprovidertenant": {
+    "name": "DeleteProviderTenant",
+    "description": "Grants permission to delete a provider tenant",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "provider-tenant",
+        "required": true,
         "conditionKeys": [],
         "dependentActions": []
       }
@@ -1333,6 +1385,36 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "getproviderdeployment": {
+    "name": "GetProviderDeployment",
+    "description": "Grants permission to retrieve details for a provider deployment",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "provider-deployment",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getprovidertenant": {
+    "name": "GetProviderTenant",
+    "description": "Grants permission to retrieve details for a provider tenant",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "provider-tenant",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "getrecommendedpolicyv2": {
     "name": "GetRecommendedPolicyV2",
     "description": "Grants permission to retrieve policy recommendations for an OCSF finding",
@@ -1638,6 +1720,22 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "listproviderdeployments": {
+    "name": "ListProviderDeployments",
+    "description": "Grants permission to retrieve a list of provider deployments and their metadata for the calling account",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "listprovidertenants": {
+    "name": "ListProviderTenants",
+    "description": "Grants permission to retrieve a list of provider tenants and their metadata for the calling account",
+    "accessLevel": "List",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "listsecuritycontroldefinitions": {
     "name": "ListSecurityControlDefinitions",
     "description": "Grants permission to retrieve a list of security control definitions, which contain details for security controls in the current region",
@@ -1676,8 +1774,28 @@
         "required": false,
         "conditionKeys": [],
         "dependentActions": []
+      },
+      {
+        "name": "provider-deployment",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "provider-tenant",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
       }
     ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "putproviderparameters": {
+    "name": "PutProviderParameters",
+    "description": "Grants permission to submit provider parameters for a provider provisioning signal",
+    "accessLevel": "Write",
+    "resourceTypes": [],
     "conditionKeys": [],
     "dependentActions": []
   },
@@ -1719,6 +1837,21 @@
       {
         "name": "hubv2",
         "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "startproviderdeployment": {
+    "name": "StartProviderDeployment",
+    "description": "Grants permission to start a provider deployment",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "provider-deployment",
+        "required": true,
         "conditionKeys": [],
         "dependentActions": []
       }
@@ -1778,6 +1911,18 @@
         "required": false,
         "conditionKeys": [],
         "dependentActions": []
+      },
+      {
+        "name": "provider-deployment",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "provider-tenant",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
       }
     ],
     "conditionKeys": [],
@@ -1832,6 +1977,18 @@
       },
       {
         "name": "hubv2",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "provider-deployment",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "provider-tenant",
         "required": false,
         "conditionKeys": [],
         "dependentActions": []
@@ -1983,6 +2140,36 @@
       {
         "name": "hub",
         "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updateproviderdeployment": {
+    "name": "UpdateProviderDeployment",
+    "description": "Grants permission to update the configuration of a provider deployment",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "provider-deployment",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updateprovidertenant": {
+    "name": "UpdateProviderTenant",
+    "description": "Grants permission to update a provider tenant",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "provider-tenant",
+        "required": true,
         "conditionKeys": [],
         "dependentActions": []
       }
