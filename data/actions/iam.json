@@ -2852,6 +2852,14 @@
     ],
     "dependentActions": []
   },
+  "testrequestauthorizationpolicies": {
+    "name": "TestRequestAuthorizationPolicies",
+    "description": "Grants permission to test how replacement policies would affect the authorization outcome of a captured access denied request",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "untaginstanceprofile": {
     "name": "UntagInstanceProfile",
     "description": "Grants permission to remove the specified tags from the instance profile",

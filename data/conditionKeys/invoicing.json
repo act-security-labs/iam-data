@@ -13,5 +13,10 @@
     "key": "aws:TagKeys",
     "description": "Filters access by presence of mandatory tags in the request",
     "type": "ArrayOfString"
+  },
+  "invoicing:contractid": {
+    "key": "invoicing:ContractId",
+    "description": "Filters access by the contract ID associated with the request",
+    "type": "String"
   }
 }

@@ -219,6 +219,11 @@
     "description": "Filters access by stageStatus field in the model life cycle object associated with the model-package resource in the request",
     "type": "String"
   },
+  "sagemaker:modelmonitorjobdefinitionname": {
+    "key": "sagemaker:ModelMonitorJobDefinitionName",
+    "description": "Filters access by the name of the monitoring job definition that a monitoring schedule references in the request",
+    "type": "String"
+  },
   "sagemaker:networkisolation": {
     "key": "sagemaker:NetworkIsolation",
     "description": "Filters access by the network isolation associated with the resource in the request",
