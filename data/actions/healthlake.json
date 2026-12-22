@@ -226,6 +226,21 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "describefhirprovidermembermatchjob": {
+    "name": "DescribeFHIRProviderMemberMatchJob",
+    "description": "Grants permission to describe a FHIR Provider Member Match Job",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "datastore",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "expandvaluesetwithget": {
     "name": "ExpandValueSetWithGet",
     "description": "Grants permission to search and expand ValueSet resource",
@@ -788,6 +803,21 @@
   "startfhirimportjob": {
     "name": "StartFHIRImportJob",
     "description": "Grants permission to begin a FHIR Import job",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "datastore",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "startfhirprovidermembermatchjob": {
+    "name": "StartFHIRProviderMemberMatchJob",
+    "description": "Grants permission to begin a FHIR Provider Member Match Job",
     "accessLevel": "Write",
     "resourceTypes": [
       {

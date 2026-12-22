@@ -741,9 +741,7 @@
         "dependentActions": []
       }
     ],
-    "conditionKeys": [
-      "lambda:Principal"
-    ],
+    "conditionKeys": [],
     "dependentActions": []
   },
   "deleteruntime": {
@@ -1896,12 +1894,6 @@
     "accessLevel": "Write",
     "resourceTypes": [
       {
-        "name": "code signing config",
-        "required": true,
-        "conditionKeys": [],
-        "dependentActions": []
-      },
-      {
         "name": "function",
         "required": true,
         "conditionKeys": [],
@@ -2018,9 +2010,7 @@
         "dependentActions": []
       }
     ],
-    "conditionKeys": [
-      "lambda:Principal"
-    ],
+    "conditionKeys": [],
     "dependentActions": []
   },
   "putruntimemanagementconfig": {
