@@ -19,6 +19,11 @@
     "description": "Filters access by email domain of the target email address",
     "type": "String"
   },
+  "account:mpaapprovalteamarn": {
+    "key": "account:MpaApprovalTeamArn",
+    "description": "Filters access by the Multi-party approval team ARN specified in the request",
+    "type": "ARN"
+  },
   "account:targetregion": {
     "key": "account:TargetRegion",
     "description": "Filters access by a list of Regions. Enables or disables all the Regions specified here",

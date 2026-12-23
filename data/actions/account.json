@@ -69,6 +69,21 @@
     ],
     "dependentActions": []
   },
+  "deletempaconfiguration": {
+    "name": "DeleteMpaConfiguration",
+    "description": "Grants permission to remove MPA protection from the caller's management account",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "account",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "disableregion": {
     "name": "DisableRegion",
     "description": "Grants permission to disable use of a Region",
@@ -193,6 +208,21 @@
       },
       {
         "name": "accountInOrganization",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getmpaconfiguration": {
+    "name": "GetMpaConfiguration",
+    "description": "Grants permission to retrieve the MPA configuration for the caller's management account",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "account",
         "required": false,
         "conditionKeys": [],
         "dependentActions": []
@@ -338,6 +368,23 @@
       }
     ],
     "conditionKeys": [],
+    "dependentActions": []
+  },
+  "putmpaconfiguration": {
+    "name": "PutMpaConfiguration",
+    "description": "Grants permission to enable or update MPA protection for the caller's management account",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "account",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "account:MpaApprovalTeamArn"
+    ],
     "dependentActions": []
   },
   "sendphonenumberverification": {

@@ -13,15 +13,28 @@
   },
   "collectors": {
     "key": "collectors",
-    "arn": "arn:${Partition}:continuum:${Region}:${Account}:collectors/${CollectorId}"
+    "arn": "arn:${Partition}:continuum:${Region}:${Account}:collectors/${CollectorId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
   },
   "environments": {
     "key": "environments",
-    "arn": "arn:${Partition}:continuum:${Region}:${Account}:environments/${EnvironmentId}"
+    "arn": "arn:${Partition}:continuum:${Region}:${Account}:environments/${EnvironmentId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
   },
   "integrations": {
     "key": "integrations",
     "arn": "arn:${Partition}:continuum:${Region}:${Account}:integrations/${IntegrationId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  },
+  "private-connections": {
+    "key": "private-connections",
+    "arn": "arn:${Partition}:continuum:${Region}:${Account}:private-connections/${PrivateConnectionId}",
     "conditionKeys": [
       "aws:ResourceTag/${TagKey}"
     ]

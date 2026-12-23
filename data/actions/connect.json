@@ -878,6 +878,44 @@
     ],
     "dependentActions": []
   },
+  "createanalyticsdashboard": {
+    "name": "CreateAnalyticsDashboard",
+    "description": "Grants permission to create an analytics dashboard in an Amazon Connect instance",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "analytics-dashboard",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys",
+      "connect:InstanceId"
+    ],
+    "dependentActions": []
+  },
+  "createanalyticswidget": {
+    "name": "CreateAnalyticsWidget",
+    "description": "Grants permission to create an analytics widget in an Amazon Connect instance",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "analytics-widget",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys",
+      "connect:InstanceId"
+    ],
+    "dependentActions": []
+  },
   "createattachedfile": {
     "name": "CreateAttachedFile",
     "description": "Grants permission to create an attached file upload in an Amazon Connect instance",
@@ -1780,6 +1818,42 @@
     ],
     "dependentActions": []
   },
+  "deleteanalyticsdashboard": {
+    "name": "DeleteAnalyticsDashboard",
+    "description": "Grants permission to delete an analytics dashboard in an Amazon Connect instance",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "analytics-dashboard",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}",
+      "connect:InstanceId"
+    ],
+    "dependentActions": []
+  },
+  "deleteanalyticswidget": {
+    "name": "DeleteAnalyticsWidget",
+    "description": "Grants permission to delete an analytics widget in an Amazon Connect instance",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "analytics-widget",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}",
+      "connect:InstanceId"
+    ],
+    "dependentActions": []
+  },
   "deleteattachedfile": {
     "name": "DeleteAttachedFile",
     "description": "Grants permission to delete an attached file from an Amazon Connect instance",
@@ -2468,6 +2542,42 @@
     "resourceTypes": [
       {
         "name": "agent-status",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}",
+      "connect:InstanceId"
+    ],
+    "dependentActions": []
+  },
+  "describeanalyticsdashboard": {
+    "name": "DescribeAnalyticsDashboard",
+    "description": "Grants permission to describe an analytics dashboard in an Amazon Connect instance",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "analytics-dashboard",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}",
+      "connect:InstanceId"
+    ],
+    "dependentActions": []
+  },
+  "describeanalyticswidget": {
+    "name": "DescribeAnalyticsWidget",
+    "description": "Grants permission to describe an analytics widget in an Amazon Connect instance",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "analytics-widget",
         "required": true,
         "conditionKeys": [],
         "dependentActions": []
@@ -3913,6 +4023,23 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "listanalyticsdashboards": {
+    "name": "ListAnalyticsDashboards",
+    "description": "Grants permission to list analytics dashboards in an Amazon Connect instance",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "instance",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "connect:InstanceId"
+    ],
+    "dependentActions": []
+  },
   "listanalyticsdataassociations": {
     "name": "ListAnalyticsDataAssociations",
     "description": "Grants permission to list the association status of a dataset for a given Amazon Connect instance",
@@ -3933,6 +4060,23 @@
   "listanalyticsdatalakedatasets": {
     "name": "ListAnalyticsDataLakeDataSets",
     "description": "Grants permission to list data lake datasets available to associate with for a given Amazon Connect instance",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "instance",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "connect:InstanceId"
+    ],
+    "dependentActions": []
+  },
+  "listanalyticswidgets": {
+    "name": "ListAnalyticsWidgets",
+    "description": "Grants permission to list analytics widgets in an Amazon Connect instance",
     "accessLevel": "List",
     "resourceTypes": [
       {
@@ -4910,6 +5054,18 @@
         "dependentActions": []
       },
       {
+        "name": "analytics-dashboard",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "analytics-widget",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "contact-evaluation",
         "required": false,
         "conditionKeys": [],
@@ -5484,6 +5640,42 @@
   "searchagentstatuses": {
     "name": "SearchAgentStatuses",
     "description": "Grants permission to search agent status resources in an Amazon Connect instance",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "instance",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "connect:InstanceId",
+      "connect:SearchTag/${TagKey}"
+    ],
+    "dependentActions": []
+  },
+  "searchanalyticsdashboards": {
+    "name": "SearchAnalyticsDashboards",
+    "description": "Grants permission to search analytics dashboards in an Amazon Connect instance",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "instance",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "connect:InstanceId",
+      "connect:SearchTag/${TagKey}"
+    ],
+    "dependentActions": []
+  },
+  "searchanalyticswidgets": {
+    "name": "SearchAnalyticsWidgets",
+    "description": "Grants permission to search analytics widgets in an Amazon Connect instance",
     "accessLevel": "Read",
     "resourceTypes": [
       {
@@ -6479,6 +6671,18 @@
         "dependentActions": []
       },
       {
+        "name": "analytics-dashboard",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "analytics-widget",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "contact-evaluation",
         "required": false,
         "conditionKeys": [],
@@ -6701,6 +6905,18 @@
         "dependentActions": []
       },
       {
+        "name": "analytics-dashboard",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "analytics-widget",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "contact-evaluation",
         "required": false,
         "conditionKeys": [],
@@ -6863,6 +7079,78 @@
     "resourceTypes": [
       {
         "name": "agent-status",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}",
+      "connect:InstanceId"
+    ],
+    "dependentActions": []
+  },
+  "updateanalyticsdashboardcontent": {
+    "name": "UpdateAnalyticsDashboardContent",
+    "description": "Grants permission to update the content of an analytics dashboard in an Amazon Connect instance",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "analytics-dashboard",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}",
+      "connect:InstanceId"
+    ],
+    "dependentActions": []
+  },
+  "updateanalyticsdashboardmetadata": {
+    "name": "UpdateAnalyticsDashboardMetadata",
+    "description": "Grants permission to update the metadata of an analytics dashboard in an Amazon Connect instance",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "analytics-dashboard",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}",
+      "connect:InstanceId"
+    ],
+    "dependentActions": []
+  },
+  "updateanalyticswidgetcontent": {
+    "name": "UpdateAnalyticsWidgetContent",
+    "description": "Grants permission to update the content of an analytics widget in an Amazon Connect instance",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "analytics-widget",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}",
+      "connect:InstanceId"
+    ],
+    "dependentActions": []
+  },
+  "updateanalyticswidgetmetadata": {
+    "name": "UpdateAnalyticsWidgetMetadata",
+    "description": "Grants permission to update the metadata of an analytics widget in an Amazon Connect instance",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "analytics-widget",
         "required": true,
         "conditionKeys": [],
         "dependentActions": []

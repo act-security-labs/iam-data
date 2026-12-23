@@ -13,6 +13,20 @@
       "aws:ResourceTag/${TagKey}"
     ]
   },
+  "analytics-dashboard": {
+    "key": "analytics-dashboard",
+    "arn": "arn:${Partition}:connect:${Region}:${Account}:instance/${InstanceId}/analytics-dashboard/${AnalyticsDashboardId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  },
+  "analytics-widget": {
+    "key": "analytics-widget",
+    "arn": "arn:${Partition}:connect:${Region}:${Account}:instance/${InstanceId}/analytics-widget/${AnalyticsWidgetId}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
+  },
   "application": {
     "key": "application",
     "arn": "arn:${Partition}:app-integrations:${Region}:${Account}:application/${ApplicationId}",

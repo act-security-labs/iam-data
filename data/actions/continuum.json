@@ -220,7 +220,10 @@
         "dependentActions": []
       }
     ],
-    "conditionKeys": [],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
     "dependentActions": []
   },
   "createenvironment": {
@@ -242,6 +245,8 @@
       }
     ],
     "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys",
       "continuum:RepositoryName"
     ],
     "dependentActions": []
@@ -254,6 +259,12 @@
       {
         "name": "integrations",
         "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "private-connections",
+        "required": false,
         "conditionKeys": [],
         "dependentActions": []
       }
@@ -286,6 +297,24 @@
       }
     ],
     "conditionKeys": [],
+    "dependentActions": []
+  },
+  "createprivateconnection": {
+    "name": "CreatePrivateConnection",
+    "description": "Grants permission to create a private connection",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "private-connections",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
     "dependentActions": []
   },
   "createsupplychainpolicy": {
@@ -379,6 +408,21 @@
     "resourceTypes": [
       {
         "name": "integrations",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deleteprivateconnection": {
+    "name": "DeletePrivateConnection",
+    "description": "Grants permission to delete a private connection",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "private-connections",
         "required": true,
         "conditionKeys": [],
         "dependentActions": []
@@ -576,6 +620,51 @@
     "description": "Grants permission to retrieve a Supply Chain package decision",
     "accessLevel": "Read",
     "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getpentestestimate": {
+    "name": "GetPentestEstimate",
+    "description": "Grants permission to get the estimate for a penetration test",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "environments",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getprivateconnection": {
+    "name": "GetPrivateConnection",
+    "description": "Grants permission to get a private connection",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "private-connections",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "getproviderregistrationmanifest": {
+    "name": "GetProviderRegistrationManifest",
+    "description": "Grants permission to retrieve the provider registration manifest used for browser-based integration registration",
+    "accessLevel": "Read",
+    "resourceTypes": [
+      {
+        "name": "integrations",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
     "conditionKeys": [],
     "dependentActions": []
   },
@@ -963,6 +1052,21 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "listprivateconnections": {
+    "name": "ListPrivateConnections",
+    "description": "Grants permission to list private connections",
+    "accessLevel": "List",
+    "resourceTypes": [
+      {
+        "name": "private-connections",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "listsupplychainpolicies": {
     "name": "ListSupplyChainPolicies",
     "description": "Grants permission to list Supply Chain policies",
@@ -999,7 +1103,25 @@
     "accessLevel": "Read",
     "resourceTypes": [
       {
+        "name": "collectors",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "environments",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "integrations",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "private-connections",
         "required": false,
         "conditionKeys": [],
         "dependentActions": []
@@ -1056,17 +1178,54 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "resumepentestjob": {
+    "name": "ResumePentestJob",
+    "description": "Grants permission to resume a paused or stopped penetration test job",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "environments",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "startintegrationauthorization": {
     "name": "StartIntegrationAuthorization",
     "description": "Grants permission to start an OAuth authorization for a new integration",
     "accessLevel": "Write",
-    "resourceTypes": [],
+    "resourceTypes": [
+      {
+        "name": "private-connections",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
     "conditionKeys": [],
     "dependentActions": []
   },
   "startpentestcoderemediation": {
     "name": "StartPentestCodeRemediation",
     "description": "Grants permission to start code remediation for penetration test findings",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "environments",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "startpentestestimationrun": {
+    "name": "StartPentestEstimationRun",
+    "description": "Grants permission to start an estimation run for a penetration test",
     "accessLevel": "Write",
     "resourceTypes": [
       {
@@ -1124,6 +1283,21 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "stoppentestestimationrun": {
+    "name": "StopPentestEstimationRun",
+    "description": "Grants permission to stop a running estimation run for the penetration test",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "environments",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "stoppentestjob": {
     "name": "StopPentestJob",
     "description": "Grants permission to stop a running penetration test job",
@@ -1160,7 +1334,25 @@
     "accessLevel": "Tagging, Write",
     "resourceTypes": [
       {
+        "name": "collectors",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "environments",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "integrations",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "private-connections",
         "required": false,
         "conditionKeys": [],
         "dependentActions": []
@@ -1196,7 +1388,25 @@
     "accessLevel": "Tagging, Write",
     "resourceTypes": [
       {
+        "name": "collectors",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "environments",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
         "name": "integrations",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "private-connections",
         "required": false,
         "conditionKeys": [],
         "dependentActions": []
@@ -1336,6 +1546,21 @@
       },
       {
         "name": "integrations",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updateprivateconnectioncertificate": {
+    "name": "UpdatePrivateConnectionCertificate",
+    "description": "Grants permission to update the certificate of a private connection",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "private-connections",
         "required": true,
         "conditionKeys": [],
         "dependentActions": []
