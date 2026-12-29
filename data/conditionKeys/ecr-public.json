@@ -13,10 +13,5 @@
     "key": "aws:TagKeys",
     "description": "Filters access by the tag keys that are passed in the request",
     "type": "ArrayOfString"
-  },
-  "ecr-public:resourcetag/${tagkey}": {
-    "key": "ecr-public:ResourceTag/${TagKey}",
-    "description": "Filters access by the tag value associated with the resource",
-    "type": "String"
   }
 }

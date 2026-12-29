@@ -7,8 +7,7 @@
     "key": "premium-repository",
     "arn": "arn:${Partition}:ecr-public::${Account}:premium-repository/${RepositoryName}",
     "conditionKeys": [
-      "aws:ResourceTag/${TagKey}",
-      "ecr-public:ResourceTag/${TagKey}"
+      "aws:ResourceTag/${TagKey}"
     ]
   },
   "registry": {
@@ -19,8 +18,7 @@
     "key": "repository",
     "arn": "arn:${Partition}:ecr-public::${Account}:repository/${RepositoryName}",
     "conditionKeys": [
-      "aws:ResourceTag/${TagKey}",
-      "ecr-public:ResourceTag/${TagKey}"
+      "aws:ResourceTag/${TagKey}"
     ]
   }
 }

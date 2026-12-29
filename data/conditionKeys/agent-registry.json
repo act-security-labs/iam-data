@@ -11,17 +11,17 @@
   },
   "aws:requesttag/${tagkey}": {
     "key": "aws:RequestTag/${TagKey}",
-    "description": "Filters access by creating requests based on the allowed set of values for each of the mandatory tags",
+    "description": "Filters access by a tag's key and value in a request",
     "type": "String"
   },
   "aws:resourcetag/${tagkey}": {
     "key": "aws:ResourceTag/${TagKey}",
-    "description": "Filters access by having actions based on the tag value associated with the resource",
+    "description": "Filters access by the tag key-value pairs attached to the resource",
     "type": "String"
   },
   "aws:tagkeys": {
     "key": "aws:TagKeys",
-    "description": "Filters access by creating requests based on the presence of mandatory tags in the request",
+    "description": "Filters access by the tag keys in a request",
     "type": "ArrayOfString"
   }
 }

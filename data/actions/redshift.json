@@ -1365,7 +1365,14 @@
     "name": "DescribeDataShares",
     "description": "Grants permission to describe datashares created and consumed by your clusters",
     "accessLevel": "Read",
-    "resourceTypes": [],
+    "resourceTypes": [
+      {
+        "name": "datashare",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
     "conditionKeys": [],
     "dependentActions": []
   },

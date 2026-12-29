@@ -202,7 +202,10 @@
         "dependentActions": []
       }
     ],
-    "conditionKeys": [],
+    "conditionKeys": [
+      "agent-registry:RecordCreatorAccount",
+      "agent-registry:RecordSourceAccount"
+    ],
     "dependentActions": []
   },
   "disassociatepublisher": {
@@ -232,7 +235,10 @@
         "dependentActions": []
       }
     ],
-    "conditionKeys": [],
+    "conditionKeys": [
+      "agent-registry:RecordCreatorAccount",
+      "agent-registry:RecordSourceAccount"
+    ],
     "dependentActions": []
   },
   "getpublisher": {
@@ -277,7 +283,10 @@
         "dependentActions": []
       }
     ],
-    "conditionKeys": [],
+    "conditionKeys": [
+      "agent-registry:RecordCreatorAccount",
+      "agent-registry:RecordSourceAccount"
+    ],
     "dependentActions": []
   },
   "invokeregistrymcp": {
@@ -380,7 +389,9 @@
         "dependentActions": []
       }
     ],
-    "conditionKeys": [],
+    "conditionKeys": [
+      "agent-registry:RecordCreatorAccount"
+    ],
     "dependentActions": []
   },
   "quarantineregisteredworkload": {
@@ -395,7 +406,10 @@
         "dependentActions": []
       }
     ],
-    "conditionKeys": [],
+    "conditionKeys": [
+      "agent-registry:RecordCreatorAccount",
+      "agent-registry:RecordSourceAccount"
+    ],
     "dependentActions": []
   },
   "searchdiscoverableregistryrecords": {
@@ -425,7 +439,10 @@
         "dependentActions": []
       }
     ],
-    "conditionKeys": [],
+    "conditionKeys": [
+      "agent-registry:RecordCreatorAccount",
+      "agent-registry:RecordSourceAccount"
+    ],
     "dependentActions": []
   },
   "tagresource": {
@@ -453,7 +470,9 @@
       }
     ],
     "conditionKeys": [
+      "agent-registry:RecordCreatorAccount",
       "aws:RequestTag/${TagKey}",
+      "aws:ResourceTag/${TagKey}",
       "aws:TagKeys"
     ],
     "dependentActions": []
@@ -470,7 +489,10 @@
         "dependentActions": []
       }
     ],
-    "conditionKeys": [],
+    "conditionKeys": [
+      "agent-registry:RecordCreatorAccount",
+      "agent-registry:RecordSourceAccount"
+    ],
     "dependentActions": []
   },
   "untagresource": {
@@ -498,6 +520,8 @@
       }
     ],
     "conditionKeys": [
+      "agent-registry:RecordCreatorAccount",
+      "aws:ResourceTag/${TagKey}",
       "aws:TagKeys"
     ],
     "dependentActions": []
@@ -544,7 +568,10 @@
         "dependentActions": []
       }
     ],
-    "conditionKeys": [],
+    "conditionKeys": [
+      "agent-registry:RecordCreatorAccount",
+      "agent-registry:RecordSourceAccount"
+    ],
     "dependentActions": []
   },
   "updateregistryrecordstatus": {
@@ -559,7 +586,10 @@
         "dependentActions": []
       }
     ],
-    "conditionKeys": [],
+    "conditionKeys": [
+      "agent-registry:RecordCreatorAccount",
+      "agent-registry:RecordSourceAccount"
+    ],
     "dependentActions": []
   },
   "validatepublisher": {

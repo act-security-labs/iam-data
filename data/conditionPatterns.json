@@ -156,9 +156,6 @@
     "ec2:ResourceTag/.+?": "ec2:ResourceTag/${TagKey}",
     "ec2:Attribute/.+?": "ec2:Attribute/${AttributeName}"
   },
-  "ecr-public": {
-    "ecr-public:ResourceTag/.+?": "ecr-public:ResourceTag/${TagKey}"
-  },
   "ecr": {
     "ecr:ResourceTag/.+?": "ecr:ResourceTag/${TagKey}"
   },
