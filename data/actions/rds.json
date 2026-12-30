@@ -3057,7 +3057,8 @@
       }
     ],
     "conditionKeys": [
-      "rds:ManageMasterUserPassword"
+      "rds:ManageMasterUserPassword",
+      "rds:PubliclyAccessible"
     ],
     "dependentActions": []
   },

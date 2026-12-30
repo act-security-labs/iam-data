@@ -117,6 +117,21 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "updateclusterversions": {
+    "name": "UpdateClusterVersions",
+    "description": "Grants permission to start, manage, and cancel a major version upgrade of a cluster",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "Cluster",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "createcluster": {
     "name": "CreateCluster",
     "description": "Grants permission to create new clusters",

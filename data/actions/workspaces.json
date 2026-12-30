@@ -1914,6 +1914,31 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "modifyworkspaceiamproperties": {
+    "name": "ModifyWorkspaceIamProperties",
+    "description": "Grants permission to modify the IAM properties of a WorkSpace or a directory",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "directoryid",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      },
+      {
+        "name": "workspaceid",
+        "required": true,
+        "conditionKeys": [
+          "aws:ResourceTag/${TagKey}"
+        ],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "modifyworkspaceproperties": {
     "name": "ModifyWorkspaceProperties",
     "description": "Grants permission to modify WorkSpace properties, including the running mode and the AutoStop period",
