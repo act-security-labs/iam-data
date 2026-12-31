@@ -94,6 +94,14 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "checksubdomainavailability": {
+    "name": "CheckSubdomainAvailability",
+    "description": "Grants permission to check whether a subdomain name is available and optionally reserve it",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "closeinstancepublicports": {
     "name": "CloseInstancePublicPorts",
     "description": "Grants permission to close a public port of an instance",
@@ -436,6 +444,17 @@
     ],
     "dependentActions": []
   },
+  "createsubdomain": {
+    "name": "CreateSubdomain",
+    "description": "Grants permission to create a subdomain",
+    "accessLevel": "Write",
+    "resourceTypes": [],
+    "conditionKeys": [
+      "aws:RequestTag/${TagKey}",
+      "aws:TagKeys"
+    ],
+    "dependentActions": []
+  },
   "deletealarm": {
     "name": "DeleteAlarm",
     "description": "Grants permission to delete an alarm",
@@ -729,6 +748,21 @@
     "resourceTypes": [
       {
         "name": "RelationalDatabaseSnapshot",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "deletesubdomain": {
+    "name": "DeleteSubdomain",
+    "description": "Grants permission to delete a subdomain",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "Subdomain",
         "required": true,
         "conditionKeys": [],
         "dependentActions": []
@@ -1396,6 +1430,14 @@
     "conditionKeys": [],
     "dependentActions": []
   },
+  "getsubdomains": {
+    "name": "GetSubdomains",
+    "description": "Grants permission to get information about one or more subdomains",
+    "accessLevel": "Read",
+    "resourceTypes": [],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
   "importkeypair": {
     "name": "ImportKeyPair",
     "description": "Grants permission to import a public key from a key pair",
@@ -1804,6 +1846,12 @@
         "required": false,
         "conditionKeys": [],
         "dependentActions": []
+      },
+      {
+        "name": "Subdomain",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
       }
     ],
     "conditionKeys": [
@@ -1932,6 +1980,12 @@
       },
       {
         "name": "StaticIp",
+        "required": false,
+        "conditionKeys": [],
+        "dependentActions": []
+      },
+      {
+        "name": "Subdomain",
         "required": false,
         "conditionKeys": [],
         "dependentActions": []
@@ -2084,6 +2138,21 @@
     "resourceTypes": [
       {
         "name": "RelationalDatabase",
+        "required": true,
+        "conditionKeys": [],
+        "dependentActions": []
+      }
+    ],
+    "conditionKeys": [],
+    "dependentActions": []
+  },
+  "updatesubdomainassociation": {
+    "name": "UpdateSubdomainAssociation",
+    "description": "Grants permission to associate a subdomain with a Lightsail resource, disassociate it, or transfer it to another resource",
+    "accessLevel": "Write",
+    "resourceTypes": [
+      {
+        "name": "Subdomain",
         "required": true,
         "conditionKeys": [],
         "dependentActions": []

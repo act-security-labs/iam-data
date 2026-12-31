@@ -118,5 +118,12 @@
     "conditionKeys": [
       "aws:ResourceTag/${TagKey}"
     ]
+  },
+  "subdomain": {
+    "key": "Subdomain",
+    "arn": "arn:${Partition}:lightsail:${Region}:${Account}:Subdomain/${Id}",
+    "conditionKeys": [
+      "aws:ResourceTag/${TagKey}"
+    ]
   }
 }
