@@ -142,14 +142,7 @@
     "name": "CreateContent",
     "description": "Grants permission to create content",
     "accessLevel": "Write",
-    "resourceTypes": [
-      {
-        "name": "KnowledgeBase",
-        "required": true,
-        "conditionKeys": [],
-        "dependentActions": []
-      }
-    ],
+    "resourceTypes": [],
     "conditionKeys": [
       "aws:RequestTag/${TagKey}",
       "aws:TagKeys"
@@ -160,14 +153,7 @@
     "name": "CreateContentAssociation",
     "description": "Grants permission to create a content association",
     "accessLevel": "Write",
-    "resourceTypes": [
-      {
-        "name": "Content",
-        "required": true,
-        "conditionKeys": [],
-        "dependentActions": []
-      }
-    ],
+    "resourceTypes": [],
     "conditionKeys": [
       "aws:RequestTag/${TagKey}",
       "aws:TagKeys"
@@ -189,14 +175,7 @@
     "name": "CreateMessageTemplate",
     "description": "Grants permission to create a message template",
     "accessLevel": "Write",
-    "resourceTypes": [
-      {
-        "name": "KnowledgeBase",
-        "required": true,
-        "conditionKeys": [],
-        "dependentActions": []
-      }
-    ],
+    "resourceTypes": [],
     "conditionKeys": [
       "aws:RequestTag/${TagKey}",
       "aws:TagKeys"
@@ -411,12 +390,6 @@
     "accessLevel": "Write",
     "resourceTypes": [
       {
-        "name": "Content",
-        "required": true,
-        "conditionKeys": [],
-        "dependentActions": []
-      },
-      {
         "name": "ContentAssociation",
         "required": true,
         "conditionKeys": [],
@@ -596,12 +569,6 @@
     "description": "Grants permission to retrieve information about a content association",
     "accessLevel": "Read",
     "resourceTypes": [
-      {
-        "name": "Content",
-        "required": true,
-        "conditionKeys": [],
-        "dependentActions": []
-      },
       {
         "name": "ContentAssociation",
         "required": true,
@@ -823,14 +790,7 @@
     "name": "ListContentAssociations",
     "description": "Grants permission to list information about content associations",
     "accessLevel": "List",
-    "resourceTypes": [
-      {
-        "name": "Content",
-        "required": true,
-        "conditionKeys": [],
-        "dependentActions": []
-      }
-    ],
+    "resourceTypes": [],
     "conditionKeys": [],
     "dependentActions": []
   },
@@ -838,14 +798,7 @@
     "name": "ListContents",
     "description": "Grants permission to list the content with a knowledge base",
     "accessLevel": "List",
-    "resourceTypes": [
-      {
-        "name": "KnowledgeBase",
-        "required": true,
-        "conditionKeys": [],
-        "dependentActions": []
-      }
-    ],
+    "resourceTypes": [],
     "conditionKeys": [],
     "dependentActions": []
   },
@@ -1111,14 +1064,7 @@
     "name": "SearchContent",
     "description": "Grants permission to search for content referencing a specified knowledge base. Can be used to get a specific content resource by its name",
     "accessLevel": "Read",
-    "resourceTypes": [
-      {
-        "name": "KnowledgeBase",
-        "required": true,
-        "conditionKeys": [],
-        "dependentActions": []
-      }
-    ],
+    "resourceTypes": [],
     "conditionKeys": [],
     "dependentActions": []
   },
@@ -1199,14 +1145,7 @@
     "name": "StartImportJob",
     "description": "Grants permission to create multiple quick responses",
     "accessLevel": "Write",
-    "resourceTypes": [
-      {
-        "name": "KnowledgeBase",
-        "required": true,
-        "conditionKeys": [],
-        "dependentActions": []
-      }
-    ],
+    "resourceTypes": [],
     "conditionKeys": [
       "aws:RequestTag/${TagKey}",
       "aws:TagKeys"
